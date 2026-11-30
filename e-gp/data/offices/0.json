@@ -379,11 +379,15 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Stationary Item Size Gm",
+    "phrase": "Sheets Ream Offset Paper",
     "count": 8
    },
    {
     "phrase": "Item Size Gm Sheets",
+    "count": 8
+   },
+   {
+    "phrase": "Office Stationary Item Size",
     "count": 8
    },
    {
@@ -395,11 +399,7 @@
     "count": 8
    },
    {
-    "phrase": "Office Stationary Item Size",
-    "count": 8
-   },
-   {
-    "phrase": "Sheets Ream Offset Paper",
+    "phrase": "Stationary Item Size Gm",
     "count": 8
    },
    {
@@ -407,7 +407,7 @@
     "count": 7
    },
    {
-    "phrase": "Item Size Offset Paper",
+    "phrase": "Photocopy Machines Laser Printers",
     "count": 4
    }
   ],
@@ -627,11 +627,11 @@
     "count": 4
    },
    {
-    "phrase": "Lift Brand Schindler Switzerland",
+    "phrase": "Passenger Lift Brand Schindler",
     "count": 4
    },
    {
-    "phrase": "Passenger Lift Brand Schindler",
+    "phrase": "Lift Brand Schindler Switzerland",
     "count": 4
    },
    {
@@ -647,7 +647,7 @@
     "count": 3
    },
    {
-    "phrase": "Goods Offset Paper Gsm",
+    "phrase": "Paper Gsm White Paper",
     "count": 3
    }
   ],
@@ -1190,11 +1190,11 @@
     "count": 3
    },
    {
-    "phrase": "Other Equipment Laptop Desktop",
+    "phrase": "Equipment Laptop Desktop Computer",
     "count": 3
    },
    {
-    "phrase": "Equipment Laptop Desktop Computer",
+    "phrase": "Other Equipment Laptop Desktop",
     "count": 3
    },
    {
@@ -3710,16 +3710,16 @@
   ]
  },
  "8282": {
-  "value_bdt": 57960000.0,
-  "count": 3,
+  "value_bdt": 75860000.0,
+  "count": 5,
   "by_year": {
    "2026": {
-    "value_bdt": 57960000.0,
-    "count": 3
+    "value_bdt": 75860000.0,
+    "count": 5
    }
   },
   "by_nature": {
-   "Goods": 1,
+   "Goods": 2,
    "Services": 1
   },
   "top_vendors": [
@@ -3729,8 +3729,18 @@
     "count": 1
    },
    {
+    "company": "Capital Electric and Engineering",
+    "value_bdt": 17120000.0,
+    "count": 1
+   },
+   {
     "company": "Z S Technologies",
     "value_bdt": 1790000.0,
+    "count": 1
+   },
+   {
+    "company": "M/S Rahim Traders",
+    "value_bdt": 780000.0,
     "count": 1
    },
    {
@@ -3742,7 +3752,7 @@
   "top_districts": [
    {
     "district": "Dhaka",
-    "count": 3
+    "count": 5
    }
   ],
   "top_phrases": [],
@@ -3755,11 +3765,25 @@
     "description": "Hiring of Vehicle for SCEM Project"
    },
    {
+    "package_ref": "52.01.0000.000.909.07.009.26.947",
+    "awarded_to": "Capital Electric and Engineering",
+    "value_bdt": 17120000.0,
+    "contract_signing_date": "2026-11-29",
+    "description": "Procurement of office stationery (Folder Pad Paper Envelope markers pens pencils sharpeners etc.)"
+   },
+   {
     "package_ref": "52.01.0000.000.909.07.0001.26.315",
     "awarded_to": "Z S Technologies",
     "value_bdt": 1790000.0,
     "contract_signing_date": "2026-07-27",
     "description": "Supply of Computer Consumables"
+   },
+   {
+    "package_ref": "52.01.0000.000.909.07.0023.26.1715",
+    "awarded_to": "M/S Rahim Traders",
+    "value_bdt": 780000.0,
+    "contract_signing_date": "2026-11-29",
+    "description": "Procurement of Furniture"
    },
    {
     "package_ref": "52.01.0000.000.909.07.0033.26.1582",

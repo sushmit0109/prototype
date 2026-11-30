@@ -1,7 +1,7 @@
 {
  "meta": {
-  "record_count": 878657,
-  "nature_matched": 464671,
+  "record_count": 878823,
+  "nature_matched": 464745,
   "nature_match_rate": 0.529
  },
  "top_offices_by_value": [
@@ -196,6 +196,37 @@
    ]
   },
   {
+   "procuring_entity": "Directorate of Procurement",
+   "ministry": "Ministry of Energy, Power and Mineral Resources",
+   "count": 318,
+   "value_bdt": 50755220000.0,
+   "by_nature": {
+    "Goods": 304
+   },
+   "top_vendors": [
+    {
+     "company": "BRB Cable Industries Ltd.",
+     "value_bdt": 6709590000.0
+    },
+    {
+     "company": "Rangpur Metal Industries Ltd",
+     "value_bdt": 3803680000.0
+    },
+    {
+     "company": "The Bangladesh Machine Tools Factory Limited",
+     "value_bdt": 2911720000.0
+    },
+    {
+     "company": "TECHNO ELECTRICALS LIMITED",
+     "value_bdt": 2251900000.0
+    },
+    {
+     "company": "Trade East West Corporation Ltd",
+     "value_bdt": 2236380000.0
+    }
+   ]
+  },
+  {
    "procuring_entity": "Comilla Zone",
    "ministry": "Ministry of Road Transport and Bridges",
    "count": 191,
@@ -223,37 +254,6 @@
     {
      "company": "M/S Saleh Ahmed",
      "value_bdt": 2411530000.0
-    }
-   ]
-  },
-  {
-   "procuring_entity": "Directorate of Procurement",
-   "ministry": "Ministry of Energy, Power and Mineral Resources",
-   "count": 317,
-   "value_bdt": 50600290000.0,
-   "by_nature": {
-    "Goods": 303
-   },
-   "top_vendors": [
-    {
-     "company": "BRB Cable Industries Ltd.",
-     "value_bdt": 6709590000.0
-    },
-    {
-     "company": "Rangpur Metal Industries Ltd",
-     "value_bdt": 3803680000.0
-    },
-    {
-     "company": "The Bangladesh Machine Tools Factory Limited",
-     "value_bdt": 2756790000.0
-    },
-    {
-     "company": "TECHNO ELECTRICALS LIMITED",
-     "value_bdt": 2251900000.0
-    },
-    {
-     "company": "Trade East West Corporation Ltd",
-     "value_bdt": 2236380000.0
     }
    ]
   },
@@ -953,12 +953,12 @@
  "ministries_by_value": [
   {
    "ministry": "Ministry of Local Government, Rural Development and Co-operatives",
-   "count": 361929,
-   "value_bdt": 3058777360000.0,
+   "count": 361951,
+   "value_bdt": 3059117450000.0,
    "by_nature": {
-    "Works": 139254,
+    "Works": 139267,
     "Goods": 10794,
-    "Goods (Framework Agreement)": 92,
+    "Goods (Framework Agreement)": 93,
     "Services": 18,
     "Physical Services": 14
    },
@@ -987,11 +987,11 @@
   },
   {
    "ministry": "Ministry of Road Transport and Bridges",
-   "count": 49549,
-   "value_bdt": 989305910000.0,
+   "count": 49553,
+   "value_bdt": 989325090000.0,
    "by_nature": {
-    "Works": 29848,
-    "Goods": 15742,
+    "Works": 29851,
+    "Goods": 15743,
     "Goods (Framework Agreement)": 8,
     "Physical Services": 21,
     "Services": 10
@@ -1021,10 +1021,10 @@
   },
   {
    "ministry": "Ministry of Education",
-   "count": 98834,
-   "value_bdt": 742283020000.0,
+   "count": 98850,
+   "value_bdt": 742317320000.0,
    "by_nature": {
-    "Goods": 26399,
+    "Goods": 26402,
     "Works": 18314,
     "Goods (Framework Agreement)": 76,
     "Physical Services": 17,
@@ -1055,10 +1055,10 @@
   },
   {
    "ministry": "Ministry of Water Resources",
-   "count": 32883,
-   "value_bdt": 696813250000.0,
+   "count": 32889,
+   "value_bdt": 696820990000.0,
    "by_nature": {
-    "Works": 22363,
+    "Works": 22365,
     "Goods": 802,
     "Physical Services": 19
    },
@@ -1087,8 +1087,8 @@
   },
   {
    "ministry": "Ministry of Housing and Public Works",
-   "count": 133018,
-   "value_bdt": 621473060000.0,
+   "count": 133024,
+   "value_bdt": 621478810000.0,
    "by_nature": {
     "Works": 47646,
     "Goods": 3129,
@@ -1120,13 +1120,13 @@
   },
   {
    "ministry": "Ministry of Energy, Power and Mineral Resources",
-   "count": 56117,
-   "value_bdt": 302755030000.0,
+   "count": 56142,
+   "value_bdt": 302949010000.0,
    "by_nature": {
-    "Goods": 17772,
-    "Works": 24997,
+    "Goods": 17775,
+    "Works": 24998,
     "Goods (Framework Agreement)": 48,
-    "Physical Services": 192
+    "Physical Services": 195
    },
    "top_vendors": [
     {
@@ -1153,8 +1153,8 @@
   },
   {
    "ministry": "Ministry of Shipping",
-   "count": 13578,
-   "value_bdt": 167515220000.0,
+   "count": 13580,
+   "value_bdt": 167516480000.0,
    "by_nature": {
     "Works": 3657,
     "Goods": 3881,
@@ -1186,12 +1186,12 @@
   },
   {
    "ministry": "Ministry of Health and Family Welfare",
-   "count": 30296,
-   "value_bdt": 156270170000.0,
+   "count": 30324,
+   "value_bdt": 156347860000.0,
    "by_nature": {
-    "Goods": 12290,
+    "Goods": 12311,
     "Works": 4705,
-    "Goods (Framework Agreement)": 992,
+    "Goods (Framework Agreement)": 994,
     "Physical Services": 130,
     "Services": 2
    },
@@ -1220,11 +1220,11 @@
   },
   {
    "ministry": "Ministry of Agriculture",
-   "count": 26097,
-   "value_bdt": 114381520000.0,
+   "count": 26118,
+   "value_bdt": 114475290000.0,
    "by_nature": {
-    "Goods": 4416,
-    "Works": 18856,
+    "Goods": 4417,
+    "Works": 18858,
     "Goods (Framework Agreement)": 15,
     "Physical Services": 47,
     "Services": 1
@@ -1254,10 +1254,10 @@
   },
   {
    "ministry": "Ministry of Home Affairs",
-   "count": 15469,
-   "value_bdt": 91486960000.0,
+   "count": 15473,
+   "value_bdt": 91498060000.0,
    "by_nature": {
-    "Goods": 11640,
+    "Goods": 11644,
     "Works": 1388,
     "Goods (Framework Agreement)": 638,
     "Physical Services": 44
@@ -1320,8 +1320,8 @@
   },
   {
    "ministry": "Ministry of Fisheries & Livestock",
-   "count": 5515,
-   "value_bdt": 54312720000.0,
+   "count": 5518,
+   "value_bdt": 54313530000.0,
    "by_nature": {
     "Works": 1344,
     "Goods": 3515,
@@ -1354,8 +1354,8 @@
   },
   {
    "ministry": "Ministry of Post, Telecommunications & Information Technology",
-   "count": 1728,
-   "value_bdt": 53922380000.0,
+   "count": 1736,
+   "value_bdt": 53924000000.0,
    "by_nature": {
     "Goods": 701,
     "Works": 398,
@@ -1454,11 +1454,11 @@
   },
   {
    "ministry": "Ministry of Food",
-   "count": 2537,
-   "value_bdt": 44002890000.0,
+   "count": 2540,
+   "value_bdt": 44041520000.0,
    "by_nature": {
     "Works": 148,
-    "Goods": 1759,
+    "Goods": 1762,
     "Goods (Framework Agreement)": 6
    },
    "top_vendors": [
@@ -1517,13 +1517,13 @@
   },
   {
    "ministry": "Ministry of Industries",
-   "count": 5126,
-   "value_bdt": 35246930000.0,
+   "count": 5132,
+   "value_bdt": 35263250000.0,
    "by_nature": {
-    "Goods": 2363,
+    "Goods": 2366,
     "Works": 355,
     "Goods (Framework Agreement)": 13,
-    "Physical Services": 76,
+    "Physical Services": 77,
     "Services": 1
    },
    "top_vendors": [
@@ -1584,11 +1584,11 @@
   },
   {
    "ministry": "Prime Minister's Office",
-   "count": 1199,
-   "value_bdt": 33063840000.0,
+   "count": 1201,
+   "value_bdt": 33080360000.0,
    "by_nature": {
     "Goods": 125,
-    "Works": 925,
+    "Works": 927,
     "Goods (Framework Agreement)": 32,
     "Physical Services": 5,
     "Services": 2
@@ -1618,11 +1618,11 @@
   },
   {
    "ministry": "Ministry of Finance",
-   "count": 3035,
-   "value_bdt": 24603000000.0,
+   "count": 3040,
+   "value_bdt": 24629650000.0,
    "by_nature": {
-    "Goods": 1355,
-    "Works": 224,
+    "Goods": 1356,
+    "Works": 226,
     "Goods (Framework Agreement)": 41,
     "Physical Services": 14,
     "Services": 7
@@ -1749,12 +1749,12 @@
   },
   {
    "ministry": "Ministry of Environment, Forest and Climate Change",
-   "count": 3698,
-   "value_bdt": 9015850000.0,
+   "count": 3700,
+   "value_bdt": 9017970000.0,
    "by_nature": {
     "Goods": 1628,
     "Works": 1197,
-    "Physical Services": 43,
+    "Physical Services": 44,
     "Goods (Framework Agreement)": 48,
     "Services": 7
    },
@@ -1816,14 +1816,14 @@
   },
   {
    "ministry": "Ministry of Planning",
-   "count": 555,
-   "value_bdt": 7461240000.0,
+   "count": 557,
+   "value_bdt": 7479140000.0,
    "by_nature": {
     "Goods": 411,
     "Works": 17,
     "Services": 6,
     "Physical Services": 13,
-    "Goods (Framework Agreement)": 9
+    "Goods (Framework Agreement)": 10
    },
    "top_vendors": [
     {
@@ -2141,8 +2141,8 @@
   },
   {
    "ministry": "Ministry of Information And Broadcasting",
-   "count": 549,
-   "value_bdt": 1076340000.0,
+   "count": 550,
+   "value_bdt": 1076420000.0,
    "by_nature": {
     "Goods": 247,
     "Works": 93,
@@ -2660,8 +2660,8 @@
   },
   {
    "company": "Star Tech & Engineering Ltd.",
-   "value_bdt": 2663560000.0,
-   "count": 321,
+   "value_bdt": 2682680000.0,
+   "count": 322,
    "distinct_ministries": 34,
    "ministries": [
     {
@@ -2670,7 +2670,7 @@
     },
     {
      "ministry": "Ministry of Finance",
-     "value_bdt": 643190000.0
+     "value_bdt": 662310000.0
     },
     {
      "ministry": "Ministry of Health and Family Welfare",
@@ -2756,8 +2756,8 @@
   },
   {
    "company": "Hatil Complex Ltd",
-   "value_bdt": 5302260000.0,
-   "count": 385,
+   "value_bdt": 5308260000.0,
+   "count": 386,
    "distinct_ministries": 32,
    "ministries": [
     {
@@ -2766,7 +2766,7 @@
     },
     {
      "ministry": "Ministry of Education",
-     "value_bdt": 1588120000.0
+     "value_bdt": 1594120000.0
     },
     {
      "ministry": "Ministry of Post, Telecommunications & Information Technology",
@@ -3380,8 +3380,8 @@
   },
   {
    "company": "Global Brand PLC.",
-   "value_bdt": 2551800000.0,
-   "count": 123,
+   "value_bdt": 2551880000.0,
+   "count": 124,
    "distinct_ministries": 22,
    "ministries": [
     {
@@ -3398,7 +3398,7 @@
     },
     {
      "ministry": "Ministry of Finance",
-     "value_bdt": 191180000.0
+     "value_bdt": 191260000.0
     },
     {
      "ministry": "Ministry of Land",
@@ -3620,8 +3620,8 @@
   },
   {
    "company": "M/S M M Enterprise",
-   "value_bdt": 3286630000.0,
-   "count": 672,
+   "value_bdt": 3287010000.0,
+   "count": 673,
    "distinct_ministries": 21,
    "ministries": [
     {

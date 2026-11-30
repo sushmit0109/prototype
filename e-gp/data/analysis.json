@@ -1,7 +1,7 @@
 {
  "meta": {
-  "contracts": 878657,
-  "total_value_bdt": 7510505010000.0,
+  "contracts": 878823,
+  "total_value_bdt": 7511410520000.0,
   "years": [
    "2011",
    "2012",
@@ -36,7 +36,7 @@
    "03": {
     "count": 84931,
     "value_bdt": 686944240000.0,
-    "share": 0.0967
+    "share": 0.0966
    },
    "04": {
     "count": 85795,
@@ -74,9 +74,9 @@
     "share": 0.0576
    },
    "11": {
-    "count": 62053,
-    "value_bdt": 629332740000.0,
-    "share": 0.0706
+    "count": 62219,
+    "value_bdt": 630238250000.0,
+    "share": 0.0708
    },
    "12": {
     "count": 75309,
@@ -151,8 +151,8 @@
     "partial_year": false
    },
    "2026": {
-    "share": 0.1931,
-    "total": 98907,
+    "share": 0.1927,
+    "total": 99073,
     "partial_year": true
    }
   }
@@ -160,28 +160,28 @@
  "method_mix": {
   "overall": {
    "OTM": {
-    "count": 450554,
-    "value_bdt": 5638478820000.0
+    "count": 450631,
+    "value_bdt": 5639265000000.0
    },
    "LTM": {
-    "count": 386513,
-    "value_bdt": 1099428450000.0
+    "count": 386553,
+    "value_bdt": 1099520730000.0
    },
    "OSTETM": {
     "count": 14437,
     "value_bdt": 757493240000.0
    },
    "DPM": {
-    "count": 773,
-    "value_bdt": 5169480000.0
+    "count": 777,
+    "value_bdt": 5180780000.0
    },
    "RFQU": {
-    "count": 14849,
-    "value_bdt": 4701950000.0
+    "count": 14858,
+    "value_bdt": 4704790000.0
    },
    "RFQ": {
-    "count": 10255,
-    "value_bdt": 2856420000.0
+    "count": 10287,
+    "value_bdt": 2868630000.0
    },
    "QCBS": {
     "count": 39,
@@ -192,8 +192,8 @@
     "value_bdt": 614930000.0
    },
    "RFQL": {
-    "count": 1097,
-    "value_bdt": 342090000.0
+    "count": 1101,
+    "value_bdt": 342790000.0
    },
    "IC": {
     "count": 86,
@@ -314,13 +314,13 @@
     "DPM": 0.0001
    },
    "2026": {
-    "OTM": 0.7678,
+    "OTM": 0.768,
     "DPM": 0.0071,
     "LTM": 0.1434,
     "RFQL": 0.0004,
     "RFQ": 0.0035,
     "RFQU": 0.0047,
-    "OSTETM": 0.0701,
+    "OSTETM": 0.07,
     "SSS": 0.0009,
     "QCBS": 0.0015,
     "SFB": 0.0001,
@@ -330,7 +330,7 @@
  },
  "concentration": {
   "national": {
-   "vendors": 56794,
+   "vendors": 56802,
    "hhi": 7.6,
    "top10_share": 0.0539
   },
@@ -338,71 +338,71 @@
    {
     "ministry": "Ministry of Local Government, Rural Development and Co-operatives",
     "hhi": 8.1,
-    "vendors": 37245,
-    "value_bdt": 3057129790000.0,
+    "vendors": 37248,
+    "value_bdt": 3057469880000.0,
     "top5_share": 0.039
    },
    {
     "ministry": "Ministry of Road Transport and Bridges",
     "hhi": 77.0,
     "vendors": 5403,
-    "value_bdt": 989120010000.0,
+    "value_bdt": 989139190000.0,
     "top5_share": 0.1341
    },
    {
     "ministry": "Ministry of Education",
     "hhi": 11.5,
-    "vendors": 14631,
-    "value_bdt": 741448250000.0,
+    "vendors": 14633,
+    "value_bdt": 741482550000.0,
     "top5_share": 0.0434
    },
    {
     "ministry": "Ministry of Water Resources",
     "hhi": 67.7,
-    "vendors": 5639,
-    "value_bdt": 696787260000.0,
+    "vendors": 5641,
+    "value_bdt": 696795000000.0,
     "top5_share": 0.1252
    },
    {
     "ministry": "Ministry of Housing and Public Works",
     "hhi": 50.0,
     "vendors": 9707,
-    "value_bdt": 621217740000.0,
+    "value_bdt": 621223490000.0,
     "top5_share": 0.1027
    },
    {
     "ministry": "Ministry of Energy, Power and Mineral Resources",
     "hhi": 75.6,
-    "vendors": 5638,
-    "value_bdt": 302743420000.0,
-    "top5_share": 0.1377
+    "vendors": 5641,
+    "value_bdt": 302937400000.0,
+    "top5_share": 0.1376
    },
    {
     "ministry": "Ministry of Shipping",
     "hhi": 78.9,
     "vendors": 2157,
-    "value_bdt": 167459850000.0,
+    "value_bdt": 167461110000.0,
     "top5_share": 0.1328
    },
    {
     "ministry": "Ministry of Health and Family Welfare",
     "hhi": 40.6,
     "vendors": 4781,
-    "value_bdt": 154136230000.0,
+    "value_bdt": 154213920000.0,
     "top5_share": 0.0879
    },
    {
     "ministry": "Ministry of Agriculture",
-    "hhi": 66.7,
-    "vendors": 3887,
-    "value_bdt": 114342380000.0,
-    "top5_share": 0.1289
+    "hhi": 66.6,
+    "vendors": 3893,
+    "value_bdt": 114436150000.0,
+    "top5_share": 0.1288
    },
    {
     "ministry": "Ministry of Home Affairs",
     "hhi": 115.0,
     "vendors": 2200,
-    "value_bdt": 91409210000.0,
+    "value_bdt": 91420310000.0,
     "top5_share": 0.1799
    },
    {
@@ -415,15 +415,15 @@
    {
     "ministry": "Ministry of Post, Telecommunications & Information Technology",
     "hhi": 229.1,
-    "vendors": 721,
-    "value_bdt": 53921830000.0,
+    "vendors": 722,
+    "value_bdt": 53923450000.0,
     "top5_share": 0.2417
    },
    {
     "ministry": "Ministry of Fisheries & Livestock",
     "hhi": 201.4,
     "vendors": 1176,
-    "value_bdt": 53290090000.0,
+    "value_bdt": 53290900000.0,
     "top5_share": 0.2531
    },
    {
@@ -435,10 +435,10 @@
    },
    {
     "ministry": "Ministry of Food",
-    "hhi": 154.9,
+    "hhi": 154.8,
     "vendors": 612,
-    "value_bdt": 43983350000.0,
-    "top5_share": 0.204
+    "value_bdt": 44021980000.0,
+    "top5_share": 0.2038
    }
   ],
   "office_top_vendor_share_buckets": {
@@ -620,14 +620,14 @@
   "top_price_points": [
    {
     "value_bdt": 290000.0,
-    "count": 17582,
-    "ltm_share": 0.8651,
+    "count": 17584,
+    "ltm_share": 0.865,
     "top_method": "LTM"
    },
    {
     "value_bdt": 950000.0,
-    "count": 16526,
-    "ltm_share": 0.933,
+    "count": 16527,
+    "ltm_share": 0.9329,
     "top_method": "LTM"
    },
    {
@@ -644,67 +644,67 @@
    },
    {
     "value_bdt": 480000.0,
-    "count": 12490,
-    "ltm_share": 0.8665,
+    "count": 12491,
+    "ltm_share": 0.8664,
     "top_method": "LTM"
    },
    {
     "value_bdt": 300000.0,
-    "count": 10697,
+    "count": 10699,
     "ltm_share": 0.3338,
     "top_method": "OTM"
    },
    {
     "value_bdt": 190000.0,
-    "count": 9849,
+    "count": 9850,
     "ltm_share": 0.7776,
     "top_method": "LTM"
    },
    {
     "value_bdt": 380000.0,
-    "count": 9573,
-    "ltm_share": 0.8457,
+    "count": 9574,
+    "ltm_share": 0.8456,
     "top_method": "LTM"
    },
    {
     "value_bdt": 500000.0,
-    "count": 9075,
-    "ltm_share": 0.3563,
+    "count": 9077,
+    "ltm_share": 0.3562,
     "top_method": "OTM"
    },
    {
     "value_bdt": 1420000.0,
-    "count": 8684,
-    "ltm_share": 0.934,
+    "count": 8687,
+    "ltm_share": 0.9339,
     "top_method": "LTM"
    },
    {
     "value_bdt": 200000.0,
-    "count": 8167,
-    "ltm_share": 0.2855,
+    "count": 8170,
+    "ltm_share": 0.2854,
     "top_method": "OTM"
    },
    {
     "value_bdt": 450000.0,
-    "count": 7451,
-    "ltm_share": 0.3248,
+    "count": 7453,
+    "ltm_share": 0.3247,
     "top_method": "OTM"
    },
    {
     "value_bdt": 570000.0,
-    "count": 6880,
-    "ltm_share": 0.8286,
+    "count": 6881,
+    "ltm_share": 0.8285,
     "top_method": "LTM"
    },
    {
     "value_bdt": 760000.0,
-    "count": 6877,
+    "count": 6880,
     "ltm_share": 0.8435,
     "top_method": "LTM"
    },
    {
     "value_bdt": 1900000.0,
-    "count": 6754,
+    "count": 6755,
     "ltm_share": 0.915,
     "top_method": "LTM"
    },
@@ -722,8 +722,8 @@
    },
    {
     "value_bdt": 1140000.0,
-    "count": 5693,
-    "ltm_share": 0.8765,
+    "count": 5695,
+    "ltm_share": 0.8764,
     "top_method": "LTM"
    },
    {
@@ -740,8 +740,8 @@
    },
    {
     "value_bdt": 1000000.0,
-    "count": 4940,
-    "ltm_share": 0.482,
+    "count": 4942,
+    "ltm_share": 0.4818,
     "top_method": "LTM"
    },
    {
@@ -752,76 +752,76 @@
    },
    {
     "value_bdt": 100000.0,
-    "count": 4253,
-    "ltm_share": 0.2913,
+    "count": 4257,
+    "ltm_share": 0.2911,
     "top_method": "OTM"
    },
    {
     "value_bdt": 490000.0,
-    "count": 4235,
+    "count": 4236,
     "ltm_share": 0.3211,
     "top_method": "OTM"
    },
    {
     "value_bdt": 180000.0,
-    "count": 4169,
-    "ltm_share": 0.2437,
+    "count": 4170,
+    "ltm_share": 0.2436,
     "top_method": "OTM"
    }
   ],
   "top20_share_of_all_contracts": 0.2134,
-  "distinct_values": 18562,
+  "distinct_values": 18563,
   "ltm_share_overall": 0.4399,
   "histogram_lakh_bins": {
-   "0": 15200,
-   "1": 36455,
-   "2": 62826,
-   "3": 44683,
-   "4": 58686,
-   "5": 36692,
-   "6": 27077,
-   "7": 26730,
-   "8": 22329,
-   "9": 36473,
-   "10": 20130,
-   "11": 17750,
-   "12": 13077,
+   "0": 15205,
+   "1": 36468,
+   "2": 62836,
+   "3": 44690,
+   "4": 58694,
+   "5": 36698,
+   "6": 27084,
+   "7": 26741,
+   "8": 22335,
+   "9": 36476,
+   "10": 20139,
+   "11": 17757,
+   "12": 13079,
    "13": 13908,
-   "14": 19415,
-   "15": 10237,
-   "16": 8729,
-   "17": 9583,
+   "14": 19418,
+   "15": 10238,
+   "16": 8730,
+   "17": 9585,
    "18": 10628,
-   "19": 14498,
-   "20": 8213,
-   "21": 6787,
-   "22": 7555,
-   "23": 8562,
-   "24": 7130,
+   "19": 14499,
+   "20": 8215,
+   "21": 6789,
+   "22": 7558,
+   "23": 8564,
+   "24": 7133,
    "25": 5892,
    "26": 5960,
    "27": 6229,
-   "28": 7115,
-   "29": 5489,
-   "30": 4810,
-   "31": 4391,
-   "32": 4229,
+   "28": 7116,
+   "29": 5490,
+   "30": 4811,
+   "31": 4392,
+   "32": 4231,
    "33": 4123,
    "34": 3989,
-   "35": 4081,
+   "35": 4082,
    "36": 4090,
    "37": 3611,
-   "38": 4019,
+   "38": 4022,
    "39": 3536,
    "40": 3740,
-   "41": 3039,
+   "41": 3040,
    "42": 3222,
-   "43": 3123,
-   "44": 3930,
+   "43": 3127,
+   "44": 3931,
    "45": 3410,
-   "46": 2761,
-   "47": 3551,
-   "48": 2621,
+   "46": 2762,
+   "47": 3553,
+   "48": 2623,
    "49": 3175,
    "50": 2807,
    "51": 2354,
@@ -855,12 +855,12 @@
    "ltm_share": 0.1707
   },
   "Elected Government (2026–)": {
-   "count": 76551,
-   "value_bdt": 527255480000.0,
-   "observed_span_days": 282,
-   "contracts_per_day": 271.46,
-   "value_bdt_per_day": 1869700283.69,
-   "otm_share": 0.8173,
+   "count": 76717,
+   "value_bdt": 528160990000.0,
+   "observed_span_days": 286,
+   "contracts_per_day": 268.24,
+   "value_bdt_per_day": 1846716748.25,
+   "otm_share": 0.8174,
    "ltm_share": 0.1223
   }
  }

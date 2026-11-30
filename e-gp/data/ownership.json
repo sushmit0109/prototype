@@ -1,9 +1,9 @@
 {
  "meta": {
-  "vendors_sampled": 20107,
-  "vendors_with_owner_data": 8454,
-  "vendors_with_tenderer_id": 8643,
-  "owner_data_coverage": 0.42
+  "vendors_sampled": 20109,
+  "vendors_with_owner_data": 8456,
+  "vendors_with_tenderer_id": 8645,
+  "owner_data_coverage": 0.421
  },
  "shared_owner_groups": [
   {
@@ -2244,6 +2244,33 @@
      "company": "Turna Enterprise (Pvt.) Ltd.- PATOWARI ENTERPRISE JV.",
      "tenderer_id": "1227559",
      "owner_name_as_shown": "Md. Rabiul Alam Babu",
+     "designation": "Proprietor",
+     "ownership_pct": "100.00"
+    }
+   ],
+   "distinct_companies": 3
+  },
+  {
+   "owner_key": "mukty rani sarker",
+   "companies": [
+    {
+     "company": "MBT_MERE (JV)",
+     "tenderer_id": "1241049",
+     "owner_name_as_shown": "Mukty Rani Sarker",
+     "designation": "Proprietor",
+     "ownership_pct": "100.00"
+    },
+    {
+     "company": "MAHB_MERE (JV)",
+     "tenderer_id": "1241941",
+     "owner_name_as_shown": "Mukty Rani Sarker",
+     "designation": "Proprietor",
+     "ownership_pct": "100.00"
+    },
+    {
+     "company": "M/S ERA REAL ENTERPRISE",
+     "tenderer_id": "1090774",
+     "owner_name_as_shown": "Mukty Rani Sarker",
      "designation": "Proprietor",
      "ownership_pct": "100.00"
     }
@@ -5784,26 +5811,6 @@
      "company": "M. H. Arms Co.",
      "tenderer_id": "1043172",
      "owner_name_as_shown": "Md Mukaram Hossain Khan Ripon",
-     "designation": "Proprietor",
-     "ownership_pct": "100.00"
-    }
-   ],
-   "distinct_companies": 2
-  },
-  {
-   "owner_key": "mukty rani sarker",
-   "companies": [
-    {
-     "company": "MBT_MERE (JV)",
-     "tenderer_id": "1241049",
-     "owner_name_as_shown": "Mukty Rani Sarker",
-     "designation": "Proprietor",
-     "ownership_pct": "100.00"
-    },
-    {
-     "company": "MAHB_MERE (JV)",
-     "tenderer_id": "1241941",
-     "owner_name_as_shown": "Mukty Rani Sarker",
      "designation": "Proprietor",
      "ownership_pct": "100.00"
     }
