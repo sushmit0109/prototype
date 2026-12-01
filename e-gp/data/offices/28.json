@@ -468,11 +468,11 @@
     "count": 18
    },
    {
-    "phrase": "Cm X Cm X",
+    "phrase": "Size Cm X Cm",
     "count": 18
    },
    {
-    "phrase": "Size Cm X Cm",
+    "phrase": "Cm X Cm X",
     "count": 18
    },
    {
@@ -1450,15 +1450,15 @@
     "count": 3
    },
    {
-    "phrase": "Examination and Answer Sheets",
-    "count": 3
-   },
-   {
     "phrase": "Sheets for Mental Ability",
     "count": 3
    },
    {
     "phrase": "Answer Sheets for Mental",
+    "count": 3
+   },
+   {
+    "phrase": "Examination and Answer Sheets",
     "count": 3
    },
    {
@@ -1807,7 +1807,7 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Repair Renewal and Modernization",
+    "phrase": "Internal Electrical Repair Renewal",
     "count": 3
    },
    {
@@ -1815,7 +1815,7 @@
     "count": 3
    },
    {
-    "phrase": "Internal Electrical Repair Renewal",
+    "phrase": "Repair Renewal and Modernization",
     "count": 3
    },
    {
@@ -2316,11 +2316,11 @@
     "count": 3
    },
    {
-    "phrase": "Related Equipment",
+    "phrase": "Equipment Etc",
     "count": 3
    },
    {
-    "phrase": "Equipment Etc",
+    "phrase": "Related Equipment",
     "count": 3
    }
   ],
@@ -2426,11 +2426,11 @@
     "count": 3
    },
    {
-    "phrase": "Deputy Commissioner Narail Campus",
+    "phrase": "Buildings and Installations Office",
     "count": 3
    },
    {
-    "phrase": "Buildings and Installations Office",
+    "phrase": "Deputy Commissioner Narail Campus",
     "count": 3
    },
    {
@@ -2899,20 +2899,20 @@
   ]
  },
  "7249": {
-  "value_bdt": 230760000.0,
-  "count": 38,
+  "value_bdt": 250300000.0,
+  "count": 39,
   "by_year": {
    "2025": {
     "value_bdt": 7900000.0,
     "count": 2
    },
    "2026": {
-    "value_bdt": 222860000.0,
-    "count": 36
+    "value_bdt": 242400000.0,
+    "count": 37
    }
   },
   "by_nature": {
-   "Goods": 23
+   "Goods": 24
   },
   "top_vendors": [
    {
@@ -2931,26 +2931,26 @@
     "count": 3
    },
    {
-    "company": "Biotech Services",
-    "value_bdt": 19360000.0,
+    "company": "Medi Graphic Trading Ltd.",
+    "value_bdt": 19540000.0,
     "count": 1
    },
    {
-    "company": "MEDIKIT CORPORATION",
-    "value_bdt": 13760000.0,
+    "company": "Biotech Services",
+    "value_bdt": 19360000.0,
     "count": 1
    }
   ],
   "top_districts": [
    {
     "district": "Dhaka",
-    "count": 38
+    "count": 39
    }
   ],
   "top_phrases": [
    {
     "phrase": "Sarkari Karmachari Hospital",
-    "count": 18
+    "count": 19
    },
    {
     "phrase": "Computer Accessories",
@@ -2973,6 +2973,13 @@
     "description": "Procurement of MSR Reagent (Immunological test for lab) for Sarkari Karmachari Hospital."
    },
    {
+    "package_ref": "05.87.0000.000.015.007.200.26-645",
+    "awarded_to": "Medi Graphic Trading Ltd.",
+    "value_bdt": 19540000.0,
+    "contract_signing_date": "2026-11-30",
+    "description": "Procurement of X-ray CT Scan and MRI films for Sarkari Karmachari Hospital Fulbaria Dhaka."
+   },
+   {
     "package_ref": "05.87.0000.015.007.133.25-213",
     "awarded_to": "S A Surgicals",
     "value_bdt": 19400000.0,
@@ -2985,13 +2992,6 @@
     "value_bdt": 19360000.0,
     "contract_signing_date": "2026-04-12",
     "description": "MSR Re-agent for CBC Test"
-   },
-   {
-    "package_ref": "05.87.0000.015.007.163.25-274",
-    "awarded_to": "Modern Digitech Limited",
-    "value_bdt": 18740000.0,
-    "contract_signing_date": "2026-06-11",
-    "description": "Procurement of MSR Reagent (Biochemistry test for lab) for Sarkari Karmachari Hospital."
    }
   ]
  },
@@ -5787,6 +5787,42 @@
     "value_bdt": 710000.0,
     "contract_signing_date": "2026-04-02",
     "description": "Civil Sanitary and other repair works of the Pouro/union land offices Shailkupa Jhenaidah under the Ministry of Land."
+   }
+  ]
+ },
+ "10176": {
+  "value_bdt": 2720000.0,
+  "count": 1,
+  "by_year": {
+   "2026": {
+    "value_bdt": 2720000.0,
+    "count": 1
+   }
+  },
+  "by_nature": {
+   "Goods": 1
+  },
+  "top_vendors": [
+   {
+    "company": "M/S. M.N. Construction",
+    "value_bdt": 2720000.0,
+    "count": 1
+   }
+  ],
+  "top_districts": [
+   {
+    "district": "Faridpur",
+    "count": 1
+   }
+  ],
+  "top_phrases": [],
+  "top_contracts": [
+   {
+    "package_ref": "05.12.2900.000.008.18.0006.26-672/Date: 06.10.2026",
+    "awarded_to": "M/S. M.N. Construction",
+    "value_bdt": 2720000.0,
+    "contract_signing_date": "2026-11-30",
+    "description": "Supply of stationery items (including paper pens and other office stationery) and electrical equipment (including bulbs fan heater and other items) for office o"
    }
   ]
  }

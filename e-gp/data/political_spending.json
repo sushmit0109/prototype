@@ -31,7 +31,8 @@
    "2026-08",
    "2026-09",
    "2026-10",
-   "2026-11"
+   "2026-11",
+   "2026-12"
   ],
   "interim_months": [
    "2024-08",
@@ -63,52 +64,53 @@
    "2026-08",
    "2026-09",
    "2026-10",
-   "2026-11"
+   "2026-11",
+   "2026-12"
   ],
   "placebo_split_month": "2025-11",
   "placebo_midpoint_split_month": "2025-05"
  },
  "main": {
   "bnp_won": {
-   "coefficient": -0.0527,
-   "std_error": 0.1181,
-   "t_stat": -0.447,
-   "p_value": 0.6567,
+   "coefficient": -0.0513,
+   "std_error": 0.1145,
+   "t_stat": -0.448,
+   "p_value": 0.6558,
    "df": 63,
-   "n_obs": 1792,
+   "n_obs": 1856,
    "n_districts": 64,
-   "n_periods": 28,
-   "approx_proportional_effect": -0.0514,
+   "n_periods": 29,
+   "approx_proportional_effect": -0.05,
    "division_controlled": false,
    "n_divisions": null,
    "rank_deficient": false,
    "denominator": "total_voters"
   },
   "bnp_vote_share": {
-   "coefficient": 0.2312,
-   "std_error": 0.8577,
-   "t_stat": 0.27,
-   "p_value": 0.7884,
+   "coefficient": 0.1467,
+   "std_error": 0.86,
+   "t_stat": 0.171,
+   "p_value": 0.8651,
    "df": 63,
-   "n_obs": 1792,
+   "n_obs": 1856,
    "n_districts": 64,
-   "n_periods": 28,
-   "approx_proportional_effect": 0.2601,
+   "n_periods": 29,
+   "approx_proportional_effect": 0.158,
    "division_controlled": false,
    "n_divisions": null,
    "rank_deficient": false,
    "denominator": "total_voters"
   },
   "bnp_seat_share": {
-   "coefficient": 0.1692,
-   "std_error": 0.243,
-   "t_stat": 0.696,
-   "p_value": 0.4888,
+   "coefficient": 0.1557,
+   "std_error": 0.2441,
+   "t_stat": 0.638,
+   "p_value": 0.5259,
    "df": 63,
-   "n_obs": 1792,
+   "n_obs": 1856,
    "n_districts": 64,
-   "n_periods": 28,
-   "approx_proportional_effect": 0.1843,
+   "n_periods": 29,
+   "approx_proportional_effect": 0.1685,
    "division_controlled": false,
    "n_divisions": null,
    "rank_deficient": false,
@@ -118,9 +120,9 @@
  "main_simple": {
   "cell_means_bdt_per_voter": {
    "bnp_won=0_post=0": 434.12,
-   "bnp_won=0_post=1": 394.23,
+   "bnp_won=0_post=1": 355.61,
    "bnp_won=1_post=0": 477.02,
-   "bnp_won=1_post=1": 390.37
+   "bnp_won=1_post=1": 351.76
   },
   "did_bdt_per_voter": -46.75
  },
@@ -240,45 +242,45 @@
   "note": "Same regressions with two independent checks a real district-level political effect should survive: (1) scaling spending by 2022 census population instead of registered voters (census_population.py); (2) adding a division x period fixed effect so a region rolling out its own unrelated programme on its own schedule isn't mistaken for a district-level political effect (district_divisions.py). Population-scaled results sit here as main_population/placebo_population; the division-controlled regression sits alongside each category result as regression_division_controlled.",
   "main_population": {
    "bnp_won": {
-    "coefficient": -0.0523,
-    "std_error": 0.1173,
+    "coefficient": -0.0501,
+    "std_error": 0.1124,
     "t_stat": -0.446,
-    "p_value": 0.6574,
+    "p_value": 0.6573,
     "df": 63,
-    "n_obs": 1792,
+    "n_obs": 1856,
     "n_districts": 64,
-    "n_periods": 28,
-    "approx_proportional_effect": -0.0509,
+    "n_periods": 29,
+    "approx_proportional_effect": -0.0489,
     "division_controlled": false,
     "n_divisions": null,
     "rank_deficient": false,
     "denominator": "population"
    },
    "bnp_vote_share": {
-    "coefficient": 0.2332,
-    "std_error": 0.8516,
-    "t_stat": 0.274,
-    "p_value": 0.7851,
+    "coefficient": 0.1603,
+    "std_error": 0.8316,
+    "t_stat": 0.193,
+    "p_value": 0.8478,
     "df": 63,
-    "n_obs": 1792,
+    "n_obs": 1856,
     "n_districts": 64,
-    "n_periods": 28,
-    "approx_proportional_effect": 0.2627,
+    "n_periods": 29,
+    "approx_proportional_effect": 0.1739,
     "division_controlled": false,
     "n_divisions": null,
     "rank_deficient": false,
     "denominator": "population"
    },
    "bnp_seat_share": {
-    "coefficient": 0.167,
-    "std_error": 0.2403,
-    "t_stat": 0.695,
-    "p_value": 0.4898,
+    "coefficient": 0.1573,
+    "std_error": 0.2361,
+    "t_stat": 0.666,
+    "p_value": 0.5076,
     "df": 63,
-    "n_obs": 1792,
+    "n_obs": 1856,
     "n_districts": 64,
-    "n_periods": 28,
-    "approx_proportional_effect": 0.1817,
+    "n_periods": 29,
+    "approx_proportional_effect": 0.1704,
     "division_controlled": false,
     "n_divisions": null,
     "rank_deficient": false,
@@ -338,7 +340,7 @@
    "treatment": "bnp_won",
    "reference_period": "2024-08",
    "n_districts": 64,
-   "n_periods": 28,
+   "n_periods": 29,
    "df": 63,
    "rank_deficient": false,
    "points": [
@@ -352,190 +354,197 @@
     {
      "period": "2024-09",
      "coefficient": -0.7223,
-     "std_error": 0.2823,
+     "std_error": 0.2822,
      "p_value": 0.0129,
      "is_reference": false
     },
     {
      "period": "2024-10",
      "coefficient": -0.1458,
-     "std_error": 0.2322,
-     "p_value": 0.5324,
+     "std_error": 0.2321,
+     "p_value": 0.5322,
      "is_reference": false
     },
     {
      "period": "2024-11",
      "coefficient": -0.2053,
-     "std_error": 0.2397,
-     "p_value": 0.395,
+     "std_error": 0.2396,
+     "p_value": 0.3947,
      "is_reference": false
     },
     {
      "period": "2024-12",
      "coefficient": -0.4103,
-     "std_error": 0.2079,
-     "p_value": 0.0528,
+     "std_error": 0.2078,
+     "p_value": 0.0527,
      "is_reference": false
     },
     {
      "period": "2025-01",
      "coefficient": -0.4913,
-     "std_error": 0.2104,
-     "p_value": 0.0228,
+     "std_error": 0.2103,
+     "p_value": 0.0227,
      "is_reference": false
     },
     {
      "period": "2025-02",
      "coefficient": -0.5003,
-     "std_error": 0.2186,
+     "std_error": 0.2184,
      "p_value": 0.0254,
      "is_reference": false
     },
     {
      "period": "2025-03",
      "coefficient": -0.4613,
-     "std_error": 0.2109,
-     "p_value": 0.0324,
+     "std_error": 0.2107,
+     "p_value": 0.0323,
      "is_reference": false
     },
     {
      "period": "2025-04",
      "coefficient": -0.5682,
-     "std_error": 0.2299,
-     "p_value": 0.0162,
+     "std_error": 0.2298,
+     "p_value": 0.0161,
      "is_reference": false
     },
     {
      "period": "2025-05",
      "coefficient": -0.4182,
-     "std_error": 0.181,
-     "p_value": 0.0241,
+     "std_error": 0.1808,
+     "p_value": 0.024,
      "is_reference": false
     },
     {
      "period": "2025-06",
      "coefficient": -0.5179,
-     "std_error": 0.2674,
-     "p_value": 0.0573,
+     "std_error": 0.2673,
+     "p_value": 0.0571,
      "is_reference": false
     },
     {
      "period": "2025-07",
      "coefficient": -0.4557,
-     "std_error": 0.2941,
-     "p_value": 0.1262,
+     "std_error": 0.2939,
+     "p_value": 0.126,
      "is_reference": false
     },
     {
      "period": "2025-08",
      "coefficient": -0.1902,
-     "std_error": 0.2958,
-     "p_value": 0.5227,
+     "std_error": 0.2956,
+     "p_value": 0.5224,
      "is_reference": false
     },
     {
      "period": "2025-09",
      "coefficient": -0.1514,
-     "std_error": 0.2311,
-     "p_value": 0.5149,
+     "std_error": 0.231,
+     "p_value": 0.5147,
      "is_reference": false
     },
     {
      "period": "2025-10",
      "coefficient": -0.3266,
-     "std_error": 0.2889,
-     "p_value": 0.2625,
+     "std_error": 0.2887,
+     "p_value": 0.2622,
      "is_reference": false
     },
     {
      "period": "2025-11",
      "coefficient": -0.1883,
-     "std_error": 0.3006,
-     "p_value": 0.5334,
+     "std_error": 0.3004,
+     "p_value": 0.5331,
      "is_reference": false
     },
     {
      "period": "2025-12",
      "coefficient": -0.2617,
-     "std_error": 0.35,
-     "p_value": 0.4574,
+     "std_error": 0.3497,
+     "p_value": 0.4571,
      "is_reference": false
     },
     {
      "period": "2026-01",
      "coefficient": -0.4002,
-     "std_error": 0.2332,
-     "p_value": 0.091,
+     "std_error": 0.233,
+     "p_value": 0.0908,
      "is_reference": false
     },
     {
      "period": "2026-02",
      "coefficient": -0.4502,
-     "std_error": 0.2323,
-     "p_value": 0.057,
+     "std_error": 0.2321,
+     "p_value": 0.0569,
      "is_reference": false
     },
     {
      "period": "2026-03",
      "coefficient": -0.3281,
-     "std_error": 0.2097,
-     "p_value": 0.1227,
+     "std_error": 0.2096,
+     "p_value": 0.1225,
      "is_reference": false
     },
     {
      "period": "2026-04",
      "coefficient": -0.2381,
-     "std_error": 0.2402,
-     "p_value": 0.3253,
+     "std_error": 0.24,
+     "p_value": 0.3249,
      "is_reference": false
     },
     {
      "period": "2026-05",
      "coefficient": -0.2863,
-     "std_error": 0.243,
-     "p_value": 0.2431,
+     "std_error": 0.2428,
+     "p_value": 0.2428,
      "is_reference": false
     },
     {
      "period": "2026-06",
      "coefficient": -0.3789,
-     "std_error": 0.2293,
-     "p_value": 0.1034,
+     "std_error": 0.2292,
+     "p_value": 0.1032,
      "is_reference": false
     },
     {
      "period": "2026-07",
      "coefficient": -0.5905,
-     "std_error": 0.2846,
-     "p_value": 0.0421,
+     "std_error": 0.2844,
+     "p_value": 0.0419,
      "is_reference": false
     },
     {
      "period": "2026-08",
      "coefficient": -0.275,
-     "std_error": 0.343,
-     "p_value": 0.4257,
+     "std_error": 0.3428,
+     "p_value": 0.4255,
      "is_reference": false
     },
     {
      "period": "2026-09",
      "coefficient": -0.6312,
-     "std_error": 0.4142,
-     "p_value": 0.1325,
+     "std_error": 0.4139,
+     "p_value": 0.1323,
      "is_reference": false
     },
     {
      "period": "2026-10",
      "coefficient": -0.5951,
-     "std_error": 0.3992,
-     "p_value": 0.141,
+     "std_error": 0.3989,
+     "p_value": 0.1407,
      "is_reference": false
     },
     {
      "period": "2026-11",
-     "coefficient": -0.4034,
-     "std_error": 0.3878,
-     "p_value": 0.3022,
+     "coefficient": -0.3801,
+     "std_error": 0.3872,
+     "p_value": 0.33,
+     "is_reference": false
+    },
+    {
+     "period": "2026-12",
+     "coefficient": -0.4229,
+     "std_error": 0.2747,
+     "p_value": 0.1286,
      "is_reference": false
     }
    ]
@@ -544,7 +553,7 @@
    "treatment": "bnp_seat_share",
    "reference_period": "2024-08",
    "n_districts": 64,
-   "n_periods": 28,
+   "n_periods": 29,
    "df": 63,
    "rank_deficient": false,
    "points": [
@@ -558,190 +567,197 @@
     {
      "period": "2024-09",
      "coefficient": -1.0985,
-     "std_error": 0.5008,
-     "p_value": 0.032,
+     "std_error": 0.5005,
+     "p_value": 0.0319,
      "is_reference": false
     },
     {
      "period": "2024-10",
      "coefficient": -0.3576,
-     "std_error": 0.3972,
-     "p_value": 0.3713,
+     "std_error": 0.3969,
+     "p_value": 0.371,
      "is_reference": false
     },
     {
      "period": "2024-11",
      "coefficient": -0.5872,
-     "std_error": 0.4316,
-     "p_value": 0.1785,
+     "std_error": 0.4313,
+     "p_value": 0.1782,
      "is_reference": false
     },
     {
      "period": "2024-12",
      "coefficient": -0.6439,
-     "std_error": 0.3321,
-     "p_value": 0.057,
+     "std_error": 0.3319,
+     "p_value": 0.0569,
      "is_reference": false
     },
     {
      "period": "2025-01",
      "coefficient": -0.7564,
-     "std_error": 0.3621,
-     "p_value": 0.0408,
+     "std_error": 0.3619,
+     "p_value": 0.0407,
      "is_reference": false
     },
     {
      "period": "2025-02",
      "coefficient": -1.1475,
-     "std_error": 0.3497,
+     "std_error": 0.3494,
      "p_value": 0.0017,
      "is_reference": false
     },
     {
      "period": "2025-03",
      "coefficient": -0.5909,
-     "std_error": 0.4011,
-     "p_value": 0.1456,
+     "std_error": 0.4008,
+     "p_value": 0.1454,
      "is_reference": false
     },
     {
      "period": "2025-04",
      "coefficient": -1.027,
-     "std_error": 0.4552,
-     "p_value": 0.0275,
+     "std_error": 0.4549,
+     "p_value": 0.0274,
      "is_reference": false
     },
     {
      "period": "2025-05",
      "coefficient": -0.499,
-     "std_error": 0.3251,
-     "p_value": 0.1298,
+     "std_error": 0.3249,
+     "p_value": 0.1296,
      "is_reference": false
     },
     {
      "period": "2025-06",
      "coefficient": -1.0209,
-     "std_error": 0.4852,
-     "p_value": 0.0394,
+     "std_error": 0.4849,
+     "p_value": 0.0393,
      "is_reference": false
     },
     {
      "period": "2025-07",
      "coefficient": -0.7465,
-     "std_error": 0.5776,
-     "p_value": 0.2009,
+     "std_error": 0.5772,
+     "p_value": 0.2006,
      "is_reference": false
     },
     {
      "period": "2025-08",
      "coefficient": -1.1155,
-     "std_error": 0.5457,
-     "p_value": 0.0451,
+     "std_error": 0.5453,
+     "p_value": 0.045,
      "is_reference": false
     },
     {
      "period": "2025-09",
      "coefficient": -0.4403,
-     "std_error": 0.4371,
-     "p_value": 0.3177,
+     "std_error": 0.4369,
+     "p_value": 0.3174,
      "is_reference": false
     },
     {
      "period": "2025-10",
      "coefficient": -0.94,
-     "std_error": 0.6463,
-     "p_value": 0.1508,
+     "std_error": 0.6459,
+     "p_value": 0.1505,
      "is_reference": false
     },
     {
      "period": "2025-11",
      "coefficient": -0.7481,
-     "std_error": 0.6072,
-     "p_value": 0.2225,
+     "std_error": 0.6069,
+     "p_value": 0.2222,
      "is_reference": false
     },
     {
      "period": "2025-12",
      "coefficient": -1.3777,
-     "std_error": 0.8215,
-     "p_value": 0.0985,
+     "std_error": 0.821,
+     "p_value": 0.0983,
      "is_reference": false
     },
     {
      "period": "2026-01",
      "coefficient": -0.8368,
-     "std_error": 0.3969,
-     "p_value": 0.039,
+     "std_error": 0.3967,
+     "p_value": 0.0389,
      "is_reference": false
     },
     {
      "period": "2026-02",
      "coefficient": -0.7227,
-     "std_error": 0.4366,
-     "p_value": 0.1028,
+     "std_error": 0.4363,
+     "p_value": 0.1026,
      "is_reference": false
     },
     {
      "period": "2026-03",
      "coefficient": -0.6429,
-     "std_error": 0.3634,
-     "p_value": 0.0818,
+     "std_error": 0.3632,
+     "p_value": 0.0816,
      "is_reference": false
     },
     {
      "period": "2026-04",
      "coefficient": -0.414,
-     "std_error": 0.378,
-     "p_value": 0.2776,
+     "std_error": 0.3777,
+     "p_value": 0.2773,
      "is_reference": false
     },
     {
      "period": "2026-05",
      "coefficient": 0.0292,
-     "std_error": 0.3723,
+     "std_error": 0.3721,
      "p_value": 0.9376,
      "is_reference": false
     },
     {
      "period": "2026-06",
      "coefficient": -0.6108,
-     "std_error": 0.3657,
-     "p_value": 0.0999,
+     "std_error": 0.3655,
+     "p_value": 0.0997,
      "is_reference": false
     },
     {
      "period": "2026-07",
      "coefficient": -0.6357,
-     "std_error": 0.5247,
-     "p_value": 0.2303,
+     "std_error": 0.5244,
+     "p_value": 0.23,
      "is_reference": false
     },
     {
      "period": "2026-08",
      "coefficient": -1.3134,
-     "std_error": 0.6436,
-     "p_value": 0.0455,
+     "std_error": 0.6432,
+     "p_value": 0.0453,
      "is_reference": false
     },
     {
      "period": "2026-09",
      "coefficient": -0.0005,
-     "std_error": 0.8793,
+     "std_error": 0.8787,
      "p_value": 0.9996,
      "is_reference": false
     },
     {
      "period": "2026-10",
      "coefficient": -1.1955,
-     "std_error": 0.722,
-     "p_value": 0.1027,
+     "std_error": 0.7216,
+     "p_value": 0.1025,
      "is_reference": false
     },
     {
      "period": "2026-11",
-     "coefficient": -0.6368,
-     "std_error": 0.958,
-     "p_value": 0.5087,
+     "coefficient": -0.5717,
+     "std_error": 0.9587,
+     "p_value": 0.5531,
+     "is_reference": false
+    },
+    {
+     "period": "2026-12",
+     "coefficient": -0.8016,
+     "std_error": 0.4848,
+     "p_value": 0.1032,
      "is_reference": false
     }
    ]
@@ -751,14 +767,14 @@
   "note": "Herfindahl-Hirschman Index (sum of squared vendor value-shares, 0-1 scale) per district per calendar month, vendor identity via entity.normalize_company. Cells with fewer than 3 contracts are dropped as too thin to produce a meaningful concentration estimate (a single contract is HHI=1.0 by construction, regardless of anything about the district). Same district+month fixed effects, real/placebo split months, and treatment definitions as the spending test above; outcome is the HHI level directly (0-1 scale), not asinh-transformed.",
   "main": {
    "bnp_won": {
-    "coefficient": 0.0156,
-    "std_error": 0.0162,
-    "t_stat": 0.965,
-    "p_value": 0.3382,
+    "coefficient": 0.0181,
+    "std_error": 0.016,
+    "t_stat": 1.131,
+    "p_value": 0.2623,
     "df": 63,
-    "n_obs": 1782,
+    "n_obs": 1790,
     "n_districts": 64,
-    "n_periods": 28,
+    "n_periods": 29,
     "approx_proportional_effect": null,
     "division_controlled": false,
     "n_divisions": null,
@@ -766,14 +782,14 @@
     "denominator": "hhi"
    },
    "bnp_vote_share": {
-    "coefficient": 0.0702,
-    "std_error": 0.1153,
-    "t_stat": 0.609,
-    "p_value": 0.5449,
+    "coefficient": 0.0619,
+    "std_error": 0.1147,
+    "t_stat": 0.54,
+    "p_value": 0.5911,
     "df": 63,
-    "n_obs": 1782,
+    "n_obs": 1790,
     "n_districts": 64,
-    "n_periods": 28,
+    "n_periods": 29,
     "approx_proportional_effect": null,
     "division_controlled": false,
     "n_divisions": null,
@@ -781,14 +797,14 @@
     "denominator": "hhi"
    },
    "bnp_seat_share": {
-    "coefficient": 0.0409,
-    "std_error": 0.0348,
-    "t_stat": 1.175,
-    "p_value": 0.2444,
+    "coefficient": 0.0411,
+    "std_error": 0.0351,
+    "t_stat": 1.171,
+    "p_value": 0.2458,
     "df": 63,
-    "n_obs": 1782,
+    "n_obs": 1790,
     "n_districts": 64,
-    "n_periods": 28,
+    "n_periods": 29,
     "approx_proportional_effect": null,
     "division_controlled": false,
     "n_divisions": null,
@@ -905,8 +921,8 @@
      "Satkhira"
     ],
     "avg_interim_value_per_voter_bdt": 6009.76,
-    "avg_elected_value_per_voter_bdt": 2048.39,
-    "avg_change_bdt_per_voter": -3961.37
+    "avg_elected_value_per_voter_bdt": 2051.55,
+    "avg_change_bdt_per_voter": -3958.2
    },
    "some": {
     "n_districts": 54,
@@ -967,8 +983,8 @@
      "Thakurgaon"
     ],
     "avg_interim_value_per_voter_bdt": 8156.83,
-    "avg_elected_value_per_voter_bdt": 3834.67,
-    "avg_change_bdt_per_voter": -4322.16
+    "avg_elected_value_per_voter_bdt": 3841.59,
+    "avg_change_bdt_per_voter": -4315.24
    },
    "all": {
     "n_districts": 3,
@@ -978,8 +994,8 @@
      "Bhola"
     ],
     "avg_interim_value_per_voter_bdt": 16526.12,
-    "avg_elected_value_per_voter_bdt": 6539.96,
-    "avg_change_bdt_per_voter": -9986.15
+    "avg_elected_value_per_voter_bdt": 6545.43,
+    "avg_change_bdt_per_voter": -9980.69
    }
   },
   "main": {
@@ -987,101 +1003,101 @@
     "n_districts": 61,
     "n_some": 54,
     "regression": {
-     "coefficient": 0.154,
-     "std_error": 0.113,
-     "t_stat": 1.362,
-     "p_value": 0.1783,
+     "coefficient": 0.1576,
+     "std_error": 0.107,
+     "t_stat": 1.473,
+     "p_value": 0.146,
      "df": 60,
-     "n_obs": 1708,
+     "n_obs": 1769,
      "n_districts": 61,
-     "n_periods": 28,
-     "approx_proportional_effect": 0.1665,
+     "n_periods": 29,
+     "approx_proportional_effect": 0.1707,
      "division_controlled": false,
      "n_divisions": null,
      "rank_deficient": false,
      "denominator": "total_voters"
     },
     "regression_division_controlled": {
-     "coefficient": 0.157,
-     "std_error": 0.1697,
-     "t_stat": 0.925,
-     "p_value": 0.3587,
+     "coefficient": 0.1533,
+     "std_error": 0.1678,
+     "t_stat": 0.914,
+     "p_value": 0.3644,
      "df": 60,
-     "n_obs": 1708,
+     "n_obs": 1769,
      "n_districts": 61,
-     "n_periods": 28,
-     "approx_proportional_effect": 0.17,
+     "n_periods": 29,
+     "approx_proportional_effect": 0.1657,
      "division_controlled": true,
      "n_divisions": 8,
      "rank_deficient": false,
      "denominator": "total_voters"
     },
     "regression_population_denominator": {
-     "coefficient": 0.1481,
-     "std_error": 0.1101,
-     "t_stat": 1.345,
-     "p_value": 0.1836,
+     "coefficient": 0.1476,
+     "std_error": 0.1029,
+     "t_stat": 1.435,
+     "p_value": 0.1565,
      "df": 60,
-     "n_obs": 1708,
+     "n_obs": 1769,
      "n_districts": 61,
-     "n_periods": 28,
-     "approx_proportional_effect": 0.1597,
+     "n_periods": 29,
+     "approx_proportional_effect": 0.159,
      "division_controlled": false,
      "n_divisions": null,
      "rank_deficient": false,
      "denominator": "population"
     },
-    "simple_did_bdt_per_voter": 73.85
+    "simple_did_bdt_per_voter": 55.15
    },
    "all_vs_none": {
     "n_districts": 10,
     "n_all": 3,
     "regression": {
-     "coefficient": 0.0452,
-     "std_error": 0.5084,
-     "t_stat": 0.089,
-     "p_value": 0.9311,
+     "coefficient": 0.0163,
+     "std_error": 0.5202,
+     "t_stat": 0.031,
+     "p_value": 0.9757,
      "df": 9,
-     "n_obs": 280,
+     "n_obs": 290,
      "n_districts": 10,
-     "n_periods": 28,
-     "approx_proportional_effect": 0.0462,
+     "n_periods": 29,
+     "approx_proportional_effect": 0.0164,
      "division_controlled": false,
      "n_divisions": null,
      "rank_deficient": false,
      "denominator": "total_voters"
     },
     "regression_division_controlled": {
-     "coefficient": -0.7877,
-     "std_error": 0.6727,
-     "t_stat": -1.171,
-     "p_value": 0.2717,
+     "coefficient": -0.9182,
+     "std_error": 0.5256,
+     "t_stat": -1.747,
+     "p_value": 0.1146,
      "df": 9,
-     "n_obs": 280,
+     "n_obs": 290,
      "n_districts": 10,
-     "n_periods": 28,
-     "approx_proportional_effect": -0.5451,
+     "n_periods": 29,
+     "approx_proportional_effect": -0.6008,
      "division_controlled": true,
      "n_divisions": 5,
      "rank_deficient": true,
      "denominator": "total_voters"
     },
     "regression_population_denominator": {
-     "coefficient": 0.0414,
-     "std_error": 0.5038,
-     "t_stat": 0.082,
-     "p_value": 0.9363,
+     "coefficient": 0.0175,
+     "std_error": 0.4996,
+     "t_stat": 0.035,
+     "p_value": 0.9729,
      "df": 9,
-     "n_obs": 280,
+     "n_obs": 290,
      "n_districts": 10,
-     "n_periods": 28,
-     "approx_proportional_effect": 0.0423,
+     "n_periods": 29,
+     "approx_proportional_effect": 0.0176,
      "division_controlled": false,
      "n_divisions": null,
      "rank_deficient": false,
      "denominator": "population"
     },
-    "simple_did_bdt_per_voter": -82.0
+    "simple_did_bdt_per_voter": -130.14
    }
   },
   "placebo": {
@@ -1292,15 +1308,15 @@
  "legacy": {
   "note": "The original design: 2015-2025 (or 2015-2023 for the placebo) averaged as the pre-period. Confounded by e-GP's own decade-long coverage expansion (hybrid, partial platform support before the interim government mandated its use) -- kept here for transparency about the correction, not as evidence for anything.",
   "main_did": {
-   "coefficient": 0.187,
-   "std_error": 0.1389,
-   "t_stat": 1.346,
-   "p_value": 0.1831,
+   "coefficient": 0.1863,
+   "std_error": 0.1386,
+   "t_stat": 1.344,
+   "p_value": 0.1839,
    "df": 63,
    "n_obs": 768,
    "n_districts": 64,
    "n_periods": 12,
-   "approx_proportional_effect": 0.2056,
+   "approx_proportional_effect": 0.2047,
    "division_controlled": false,
    "n_divisions": null,
    "rank_deficient": false,
@@ -1309,11 +1325,11 @@
   "main_did_simple": {
    "cell_means_bdt_per_voter": {
     "bnp_won=0_post=0": 4691.87,
-    "bnp_won=0_post=1": 3769.94,
+    "bnp_won=0_post=1": 3777.97,
     "bnp_won=1_post=0": 4497.8,
-    "bnp_won=1_post=1": 3760.85
+    "bnp_won=1_post=1": 3765.11
    },
-   "did_bdt_per_voter": 184.98
+   "did_bdt_per_voter": 181.21
   },
   "placebo_did": {
    "coefficient": 0.161,
@@ -1347,7 +1363,7 @@
    "bnp_seat_share": 0.2,
    "bnp_won": 0,
    "interim_value_per_voter_bdt": 11946.88,
-   "elected_value_per_voter_bdt": 5269.32,
+   "elected_value_per_voter_bdt": 5269.9,
    "total_voters": 1236632
   },
   {
@@ -1365,7 +1381,7 @@
    "bnp_seat_share": 0.5,
    "bnp_won": 0,
    "interim_value_per_voter_bdt": 5493.52,
-   "elected_value_per_voter_bdt": 3786.78,
+   "elected_value_per_voter_bdt": 3788.62,
    "total_voters": 721767
   },
   {
@@ -1374,7 +1390,7 @@
    "bnp_seat_share": 1.0,
    "bnp_won": 1,
    "interim_value_per_voter_bdt": 8077.46,
-   "elected_value_per_voter_bdt": 6755.27,
+   "elected_value_per_voter_bdt": 6756.89,
    "total_voters": 2121539
   },
   {
@@ -1383,7 +1399,7 @@
    "bnp_seat_share": 1.0,
    "bnp_won": 1,
    "interim_value_per_voter_bdt": 4239.12,
-   "elected_value_per_voter_bdt": 1270.72,
+   "elected_value_per_voter_bdt": 1285.51,
    "total_voters": 1557049
   },
   {
@@ -1392,7 +1408,7 @@
    "bnp_seat_share": 0.7,
    "bnp_won": 1,
    "interim_value_per_voter_bdt": 5586.32,
-   "elected_value_per_voter_bdt": 3757.77,
+   "elected_value_per_voter_bdt": 3765.38,
    "total_voters": 2817684
   },
   {
@@ -1401,7 +1417,7 @@
    "bnp_seat_share": 0.5556,
    "bnp_won": 1,
    "interim_value_per_voter_bdt": 4672.81,
-   "elected_value_per_voter_bdt": 2616.75,
+   "elected_value_per_voter_bdt": 2620.07,
    "total_voters": 2513754
   },
   {
@@ -1410,7 +1426,7 @@
    "bnp_seat_share": 0.5714,
    "bnp_won": 1,
    "interim_value_per_voter_bdt": 7346.09,
-   "elected_value_per_voter_bdt": 1750.95,
+   "elected_value_per_voter_bdt": 1758.35,
    "total_voters": 2176531
   },
   {
@@ -1419,7 +1435,7 @@
    "bnp_seat_share": 0.7059,
    "bnp_won": 1,
    "interim_value_per_voter_bdt": 11290.6,
-   "elected_value_per_voter_bdt": 4201.75,
+   "elected_value_per_voter_bdt": 4225.5,
    "total_voters": 5332742
   },
   {
@@ -1437,7 +1453,7 @@
    "bnp_seat_share": 0.8,
    "bnp_won": 1,
    "interim_value_per_voter_bdt": 13690.36,
-   "elected_value_per_voter_bdt": 5966.49,
+   "elected_value_per_voter_bdt": 5971.93,
    "total_voters": 1663540
   },
   {
@@ -1446,7 +1462,7 @@
    "bnp_seat_share": 0.5333,
    "bnp_won": 1,
    "interim_value_per_voter_bdt": 7441.72,
-   "elected_value_per_voter_bdt": 2933.44,
+   "elected_value_per_voter_bdt": 2933.78,
    "total_voters": 4573807
   },
   {
@@ -1455,7 +1471,7 @@
    "bnp_seat_share": 0.4062,
    "bnp_won": 0,
    "interim_value_per_voter_bdt": 43026.92,
-   "elected_value_per_voter_bdt": 23446.95,
+   "elected_value_per_voter_bdt": 23494.07,
    "total_voters": 7899388
   },
   {
@@ -1464,7 +1480,7 @@
    "bnp_seat_share": 0.625,
    "bnp_won": 1,
    "interim_value_per_voter_bdt": 4505.77,
-   "elected_value_per_voter_bdt": 1977.19,
+   "elected_value_per_voter_bdt": 1982.05,
    "total_voters": 2471386
   },
   {
@@ -1473,7 +1489,7 @@
    "bnp_seat_share": 0.5,
    "bnp_won": 0,
    "interim_value_per_voter_bdt": 5440.28,
-   "elected_value_per_voter_bdt": 3279.05,
+   "elected_value_per_voter_bdt": 3282.8,
    "total_voters": 1686453
   },
   {
@@ -1500,7 +1516,7 @@
    "bnp_seat_share": 0.5,
    "bnp_won": 0,
    "interim_value_per_voter_bdt": 8788.48,
-   "elected_value_per_voter_bdt": 5137.46,
+   "elected_value_per_voter_bdt": 5151.24,
    "total_voters": 2538136
   },
   {
@@ -1518,7 +1534,7 @@
    "bnp_seat_share": 0.6,
    "bnp_won": 1,
    "interim_value_per_voter_bdt": 9025.7,
-   "elected_value_per_voter_bdt": 3392.51,
+   "elected_value_per_voter_bdt": 3393.75,
    "total_voters": 1742930
   },
   {
@@ -1527,7 +1543,7 @@
    "bnp_seat_share": 0.4545,
    "bnp_won": 0,
    "interim_value_per_voter_bdt": 5369.18,
-   "elected_value_per_voter_bdt": 1879.0,
+   "elected_value_per_voter_bdt": 1884.98,
    "total_voters": 2029757
   },
   {
@@ -1554,7 +1570,7 @@
    "bnp_seat_share": 0.125,
    "bnp_won": 0,
    "interim_value_per_voter_bdt": 4758.03,
-   "elected_value_per_voter_bdt": 2004.57,
+   "elected_value_per_voter_bdt": 2004.9,
    "total_voters": 1493773
   },
   {
@@ -1563,7 +1579,7 @@
    "bnp_seat_share": 0.5,
    "bnp_won": 0,
    "interim_value_per_voter_bdt": 7196.89,
-   "elected_value_per_voter_bdt": 2111.36,
+   "elected_value_per_voter_bdt": 2111.76,
    "total_voters": 752146
   },
   {
@@ -1581,7 +1597,7 @@
    "bnp_seat_share": 0.4444,
    "bnp_won": 0,
    "interim_value_per_voter_bdt": 11574.9,
-   "elected_value_per_voter_bdt": 3410.96,
+   "elected_value_per_voter_bdt": 3419.33,
    "total_voters": 1931217
   },
   {
@@ -1599,7 +1615,7 @@
    "bnp_seat_share": 0.0,
    "bnp_won": 0,
    "interim_value_per_voter_bdt": 6232.39,
-   "elected_value_per_voter_bdt": 1644.73,
+   "elected_value_per_voter_bdt": 1645.0,
    "total_voters": 1769886
   },
   {
@@ -1608,7 +1624,7 @@
    "bnp_seat_share": 0.1429,
    "bnp_won": 0,
    "interim_value_per_voter_bdt": 6638.64,
-   "elected_value_per_voter_bdt": 2150.95,
+   "elected_value_per_voter_bdt": 2151.76,
    "total_voters": 1692058
   },
   {
@@ -1617,7 +1633,7 @@
    "bnp_seat_share": 0.5714,
    "bnp_won": 1,
    "interim_value_per_voter_bdt": 12245.6,
-   "elected_value_per_voter_bdt": 5519.85,
+   "elected_value_per_voter_bdt": 5526.68,
    "total_voters": 1440668
   },
   {
@@ -1626,7 +1642,7 @@
    "bnp_seat_share": 0.5,
    "bnp_won": 0,
    "interim_value_per_voter_bdt": 4802.36,
-   "elected_value_per_voter_bdt": 1995.11,
+   "elected_value_per_voter_bdt": 1995.78,
    "total_voters": 1093492
   },
   {
@@ -1635,7 +1651,7 @@
    "bnp_seat_share": 0.3333,
    "bnp_won": 0,
    "interim_value_per_voter_bdt": 4634.8,
-   "elected_value_per_voter_bdt": 1112.89,
+   "elected_value_per_voter_bdt": 1113.41,
    "total_voters": 1129719
   },
   {
@@ -1644,7 +1660,7 @@
    "bnp_seat_share": 0.5,
    "bnp_won": 0,
    "interim_value_per_voter_bdt": 6169.23,
-   "elected_value_per_voter_bdt": 2640.89,
+   "elected_value_per_voter_bdt": 2661.07,
    "total_voters": 816956
   },
   {
@@ -1653,7 +1669,7 @@
    "bnp_seat_share": 0.6,
    "bnp_won": 1,
    "interim_value_per_voter_bdt": 5646.19,
-   "elected_value_per_voter_bdt": 2920.42,
+   "elected_value_per_voter_bdt": 2921.43,
    "total_voters": 1243487
   },
   {
@@ -1689,7 +1705,7 @@
    "bnp_seat_share": 0.5333,
    "bnp_won": 1,
    "interim_value_per_voter_bdt": 4186.04,
-   "elected_value_per_voter_bdt": 2237.06,
+   "elected_value_per_voter_bdt": 2244.8,
    "total_voters": 4397116
   },
   {
@@ -1698,7 +1714,7 @@
    "bnp_seat_share": 0.5,
    "bnp_won": 0,
    "interim_value_per_voter_bdt": 5076.4,
-   "elected_value_per_voter_bdt": 2653.15,
+   "elected_value_per_voter_bdt": 2666.08,
    "total_voters": 2132948
   },
   {
@@ -1716,7 +1732,7 @@
    "bnp_seat_share": 0.2857,
    "bnp_won": 0,
    "interim_value_per_voter_bdt": 4300.11,
-   "elected_value_per_voter_bdt": 2323.51,
+   "elected_value_per_voter_bdt": 2324.8,
    "total_voters": 2316810
   },
   {
@@ -1725,7 +1741,7 @@
    "bnp_seat_share": 0.4167,
    "bnp_won": 0,
    "interim_value_per_voter_bdt": 4930.18,
-   "elected_value_per_voter_bdt": 1840.06,
+   "elected_value_per_voter_bdt": 1840.21,
    "total_voters": 1878016
   },
   {
@@ -1734,7 +1750,7 @@
    "bnp_seat_share": 0.8,
    "bnp_won": 1,
    "interim_value_per_voter_bdt": 4113.04,
-   "elected_value_per_voter_bdt": 2611.64,
+   "elected_value_per_voter_bdt": 2614.17,
    "total_voters": 1511809
   },
   {
@@ -1752,7 +1768,7 @@
    "bnp_seat_share": 0.5714,
    "bnp_won": 1,
    "interim_value_per_voter_bdt": 6723.6,
-   "elected_value_per_voter_bdt": 2610.55,
+   "elected_value_per_voter_bdt": 2612.24,
    "total_voters": 1871114
   },
   {
@@ -1770,7 +1786,7 @@
    "bnp_seat_share": 0.5556,
    "bnp_won": 1,
    "interim_value_per_voter_bdt": 6621.3,
-   "elected_value_per_voter_bdt": 4251.34,
+   "elected_value_per_voter_bdt": 4251.63,
    "total_voters": 2648499
   },
   {
@@ -1779,7 +1795,7 @@
    "bnp_seat_share": 0.25,
    "bnp_won": 0,
    "interim_value_per_voter_bdt": 4401.43,
-   "elected_value_per_voter_bdt": 1807.78,
+   "elected_value_per_voter_bdt": 1869.33,
    "total_voters": 2207755
   },
   {
@@ -1797,7 +1813,7 @@
    "bnp_seat_share": 0.4286,
    "bnp_won": 0,
    "interim_value_per_voter_bdt": 8339.2,
-   "elected_value_per_voter_bdt": 2990.29,
+   "elected_value_per_voter_bdt": 3004.58,
    "total_voters": 1454885
   },
   {
@@ -1824,7 +1840,7 @@
    "bnp_seat_share": 0.5714,
    "bnp_won": 1,
    "interim_value_per_voter_bdt": 11551.92,
-   "elected_value_per_voter_bdt": 4606.16,
+   "elected_value_per_voter_bdt": 4621.75,
    "total_voters": 2227705
   },
   {
@@ -1833,7 +1849,7 @@
    "bnp_seat_share": 0.3333,
    "bnp_won": 0,
    "interim_value_per_voter_bdt": 21060.74,
-   "elected_value_per_voter_bdt": 17247.03,
+   "elected_value_per_voter_bdt": 17249.59,
    "total_voters": 485727
   },
   {
@@ -1842,7 +1858,7 @@
    "bnp_seat_share": 0.0,
    "bnp_won": 0,
    "interim_value_per_voter_bdt": 5722.8,
-   "elected_value_per_voter_bdt": 2060.26,
+   "elected_value_per_voter_bdt": 2067.68,
    "total_voters": 2433482
   },
   {
@@ -1851,7 +1867,7 @@
    "bnp_seat_share": 0.0,
    "bnp_won": 0,
    "interim_value_per_voter_bdt": 8800.24,
-   "elected_value_per_voter_bdt": 2899.91,
+   "elected_value_per_voter_bdt": 2914.37,
    "total_voters": 1761571
   },
   {
@@ -1869,7 +1885,7 @@
    "bnp_seat_share": 0.5,
    "bnp_won": 0,
    "interim_value_per_voter_bdt": 4415.87,
-   "elected_value_per_voter_bdt": 1195.77,
+   "elected_value_per_voter_bdt": 1195.91,
    "total_voters": 854221
   },
   {
@@ -1878,7 +1894,7 @@
    "bnp_seat_share": 0.5455,
    "bnp_won": 1,
    "interim_value_per_voter_bdt": 4240.53,
-   "elected_value_per_voter_bdt": 1627.3,
+   "elected_value_per_voter_bdt": 1635.63,
    "total_voters": 2120394
   },
   {
@@ -1887,7 +1903,7 @@
    "bnp_seat_share": 0.5,
    "bnp_won": 0,
    "interim_value_per_voter_bdt": 14631.28,
-   "elected_value_per_voter_bdt": 4016.96,
+   "elected_value_per_voter_bdt": 4017.37,
    "total_voters": 1888440
   },
   {
@@ -1896,7 +1912,7 @@
    "bnp_seat_share": 0.4545,
    "bnp_won": 0,
    "interim_value_per_voter_bdt": 11109.81,
-   "elected_value_per_voter_bdt": 5339.87,
+   "elected_value_per_voter_bdt": 5417.19,
    "total_voters": 2730610
   },
   {
@@ -1905,7 +1921,7 @@
    "bnp_seat_share": 0.7,
    "bnp_won": 1,
    "interim_value_per_voter_bdt": 3382.37,
-   "elected_value_per_voter_bdt": 1962.58,
+   "elected_value_per_voter_bdt": 1962.95,
    "total_voters": 3223557
   },
   {
@@ -1914,7 +1930,7 @@
    "bnp_seat_share": 0.75,
    "bnp_won": 1,
    "interim_value_per_voter_bdt": 4652.0,
-   "elected_value_per_voter_bdt": 3701.47,
+   "elected_value_per_voter_bdt": 3701.64,
    "total_voters": 1131414
   }
  ]

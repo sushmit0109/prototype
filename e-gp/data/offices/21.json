@@ -1083,11 +1083,11 @@
     "count": 9
    },
    {
-    "phrase": "Factory Building Having Foundation",
+    "phrase": "Standard Factory Building Having",
     "count": 8
    },
    {
-    "phrase": "Standard Factory Building Having",
+    "phrase": "Factory Building Having Foundation",
     "count": 8
    },
    {
@@ -1107,7 +1107,7 @@
     "count": 3
    },
    {
-    "phrase": "Having Foundation for Six",
+    "phrase": "Foundation for Six Storied",
     "count": 3
    }
   ],
@@ -1385,8 +1385,8 @@
   ]
  },
  "2560": {
-  "value_bdt": 73180000.0,
-  "count": 43,
+  "value_bdt": 77960000.0,
+  "count": 44,
   "by_year": {
    "2018": {
     "value_bdt": 4820000.0,
@@ -1409,13 +1409,13 @@
     "count": 14
    },
    "2026": {
-    "value_bdt": 28130000.0,
-    "count": 14
+    "value_bdt": 32910000.0,
+    "count": 15
    }
   },
   "by_nature": {
    "Goods": 12,
-   "Works": 27
+   "Works": 28
   },
   "top_vendors": [
    {
@@ -1429,6 +1429,11 @@
     "count": 1
    },
    {
+    "company": "Suchana Bahumukhi Nirman Sangstha",
+    "value_bdt": 4780000.0,
+    "count": 1
+   },
+   {
     "company": "M/S.JAMS ENGINEERING",
     "value_bdt": 4730000.0,
     "count": 3
@@ -1437,17 +1442,12 @@
     "company": "Deltek Engineering Limited",
     "value_bdt": 4710000.0,
     "count": 1
-   },
-   {
-    "company": "M/S. Z R Enterprise",
-    "value_bdt": 4650000.0,
-    "count": 3
    }
   ],
   "top_districts": [
    {
     "district": "Chattogram",
-    "count": 36
+    "count": 37
    },
    {
     "district": "Chittagong",
@@ -1457,7 +1457,7 @@
   "top_phrases": [
    {
     "phrase": "Karnaphuli North Patenga Chattogram",
-    "count": 24
+    "count": 25
    },
    {
     "phrase": "Split Type Air Cooler",
@@ -1497,6 +1497,13 @@
     "description": "Replacement of 11KV overhead ACSR dog conductor by insulated merlin conductor at Karnaphuli EPZ"
    },
    {
+    "package_ref": "03.06.1565.325.18.1074.26",
+    "awarded_to": "Suchana Bahumukhi Nirman Sangstha",
+    "value_bdt": 4780000.0,
+    "contract_signing_date": "2026-11-30",
+    "description": "Grass cutting brooming removing & cleaning of wastage tree leaves branches & debrish from road gutter footpath & green space of Karnaphuli EPZ North Patenga Cha"
+   },
+   {
     "package_ref": "03.06.1565.327.18.983.25",
     "awarded_to": "Deltek Engineering Limited",
     "value_bdt": 4710000.0,
@@ -1516,13 +1523,6 @@
     "value_bdt": 4170000.0,
     "contract_signing_date": "2026-07-16",
     "description": "Repair and painting of security barrack and staff dormitory building at Karnaphuli EPZ North Patenga Chattogram."
-   },
-   {
-    "package_ref": "03.06.1565.327.18.992.25",
-    "awarded_to": "H.A ENGINEERING",
-    "value_bdt": 4030000.0,
-    "contract_signing_date": "2026-03-10",
-    "description": "Supply of electrical goods for repair & maintenance of different types of infrastructures at Karnaphuli EPZ North Patenga Chattogram under framework contract."
    }
   ]
  },
@@ -4005,19 +4005,19 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Sheikh Mujib Shilpa Nagar",
-    "count": 3
-   },
-   {
-    "phrase": "Bangabandhu Sheikh Mujib Shilpa",
-    "count": 3
-   },
-   {
     "phrase": "Mujib Shilpa Nagar Development",
     "count": 3
    },
    {
     "phrase": "Shilpa Nagar Development Project",
+    "count": 3
+   },
+   {
+    "phrase": "Sheikh Mujib Shilpa Nagar",
+    "count": 3
+   },
+   {
+    "phrase": "Bangabandhu Sheikh Mujib Shilpa",
     "count": 3
    }
   ],
@@ -4173,11 +4173,11 @@
     "count": 4
    },
    {
-    "phrase": "Steel Window Along",
+    "phrase": "Window Along Repair-painting",
     "count": 3
    },
    {
-    "phrase": "Window Along Repair-painting",
+    "phrase": "Steel Window Along",
     "count": 3
    },
    {
@@ -4811,15 +4811,15 @@
     "count": 4
    },
    {
-    "phrase": "Distribution Network Group Patuakhali",
-    "count": 3
-   },
-   {
     "phrase": "Network Group Patuakhali Project",
     "count": 3
    },
    {
-    "phrase": "Treated Water Distribution Network",
+    "phrase": "Water Distribution Network Group",
+    "count": 3
+   },
+   {
+    "phrase": "Distribution Network Group Patuakhali",
     "count": 3
    }
   ],
@@ -4916,11 +4916,11 @@
     "count": 8
    },
    {
-    "phrase": "Plot Sector Karnaphuli North",
+    "phrase": "Sector Karnaphuli North Patenga",
     "count": 4
    },
    {
-    "phrase": "Sector Karnaphuli North Patenga",
+    "phrase": "Plot Sector Karnaphuli North",
     "count": 4
    },
    {
@@ -4932,15 +4932,15 @@
     "count": 3
    },
    {
-    "phrase": "Carpeting Plot Sector Karnaphuli",
-    "count": 3
-   },
-   {
-    "phrase": "Bituminous Carpeting Plot Sector",
-    "count": 3
-   },
-   {
     "phrase": "Dense Bituminous Carpeting Plot",
+    "count": 3
+   },
+   {
+    "phrase": "Road Dense Bituminous Carpeting",
+    "count": 3
+   },
+   {
+    "phrase": "Carpeting Plot Sector Karnaphuli",
     "count": 3
    }
   ],
