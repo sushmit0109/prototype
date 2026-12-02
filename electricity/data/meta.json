@@ -1,10 +1,10 @@
 {
- "built_at":"2026-12-01T19:24:02+00:00",
+ "built_at":"2026-12-02T16:11:41+00:00",
  "coverage":{
   "hourly":{
    "from":"2015-04-17T00:00",
-   "to":"2026-12-01T23:00",
-   "rows":100831,
+   "to":"2026-12-02T20:00",
+   "rows":100852,
    "months":[
     "2015-04",
     "2015-05",
@@ -151,13 +151,13 @@
   },
   "daily":{
    "from":"2015-04-17",
-   "to":"2026-12-01",
-   "days":4226
+   "to":"2026-12-02",
+   "days":4227
   },
   "bpdb":{
-   "days":824,
+   "days":825,
    "from":"2024-07-04",
-   "to":"2026-11-30"
+   "to":"2026-12-01"
   },
   "areawise":{
    "days":4220,
@@ -171,14 +171,14 @@
    "name_en":"PGCB / NLDC hourly demand-supply-loadshed",
    "name_bn":"পিজিসিবি / এনএলডিসি ঘণ্টাভিত্তিক চাহিদা-সরবরাহ-লোডশেড",
    "url":"https://erp.powergrid.gov.bd/web/generations/view_demand_supply_loadshed_bn",
-   "latest":"2026-12-01"
+   "latest":"2026-12-02"
   },
   {
    "id":"bpdb_archive",
    "name_en":"BPDB daily generation archive (NLDC PDF reports)",
    "name_bn":"বিপিডিবি দৈনিক উৎপাদন আর্কাইভ (এনএলডিসি পিডিএফ প্রতিবেদন)",
    "url":"https://misc.bpdb.gov.bd/daily-generation-archive",
-   "latest":"2026-11-30"
+   "latest":"2026-12-01"
   },
   {
    "id":"bpdb_area",
@@ -192,7 +192,7 @@
    "name_en":"PGCB daily workbook (NLDC reports, digitised)",
    "name_bn":"পিজিসিবির দৈনিক ওয়ার্কবুক (এনএলডিসি প্রতিবেদন, ডিজিটাইজড)",
    "url":"https://erp.powergrid.gov.bd/",
-   "latest":"2026-11-30"
+   "latest":"2026-12-01"
   },
   {
    "id":"osm",
