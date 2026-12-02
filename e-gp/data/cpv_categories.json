@@ -1,12 +1,12 @@
 {
  "meta": {
   "source": "https://www.eprocure.gov.bd/resources/common/AllTenders.jsp (Category tree)",
-  "generated_at": "2026-12-01T10:42:44.135852+00:00",
-  "all_tenders": 646788,
+  "generated_at": "2026-12-02T17:04:51.286376+00:00",
+  "all_tenders": 647370,
   "all_tenders_by_era": {
    "Awami League (2009–2024)": 490491,
    "Interim Government (2024–2026)": 97555,
-   "Elected Government (2026–)": 58742
+   "Elected Government (2026–)": 59324
   },
   "categories_tracked": 61,
   "note": "A tender can carry more than one CPV category, so category counts overlap and do not sum to all_tenders. value_bdt is the sum of awarded contract value for that category's tenders that were actually awarded -- see awarded_match_rate per category."
@@ -14,303 +14,303 @@
  "top_categories": [
   {
    "name": "Construction work",
-   "count": 344761,
+   "count": 345010,
    "by_era": {
-    "Elected Government (2026–)": 16222,
+    "Elected Government (2026–)": 16471,
     "Interim Government (2024–2026)": 36955,
     "Awami League (2009–2024)": 291584
    },
-   "value_bdt": 5052443290000.0,
-   "awarded_matched": 256655,
-   "awarded_match_rate": 0.7444
+   "value_bdt": 5055335500000.0,
+   "awarded_matched": 256701,
+   "awarded_match_rate": 0.744
   },
   {
    "name": "Repair, maintenance and installation services",
-   "count": 59660,
+   "count": 59708,
    "by_era": {
     "Interim Government (2024–2026)": 10233,
-    "Elected Government (2026–)": 7030,
+    "Elected Government (2026–)": 7078,
     "Awami League (2009–2024)": 42397
    },
-   "value_bdt": 179525780000.0,
-   "awarded_matched": 43833,
-   "awarded_match_rate": 0.7347
+   "value_bdt": 179542180000.0,
+   "awarded_matched": 43856,
+   "awarded_match_rate": 0.7345
   },
   {
    "name": "Electrical machinery, apparatus, equipment and consumables",
-   "count": 43018,
+   "count": 43060,
    "by_era": {
-    "Elected Government (2026–)": 5029,
+    "Elected Government (2026–)": 5071,
     "Interim Government (2024–2026)": 7837,
     "Awami League (2009–2024)": 30152
    },
-   "value_bdt": 306126200000.0,
-   "awarded_matched": 29714,
-   "awarded_match_rate": 0.6907
+   "value_bdt": 305842590000.0,
+   "awarded_matched": 29734,
+   "awarded_match_rate": 0.6905
   },
   {
    "name": "Machinery, equipment, appliances, apparatus and associated products",
-   "count": 30341,
+   "count": 30366,
    "by_era": {
-    "Elected Government (2026–)": 3915,
+    "Elected Government (2026–)": 3940,
     "Interim Government (2024–2026)": 6653,
     "Awami League (2009–2024)": 19773
    },
-   "value_bdt": 129842070000.0,
-   "awarded_matched": 20267,
+   "value_bdt": 129943950000.0,
+   "awarded_matched": 20284,
    "awarded_match_rate": 0.668
   },
   {
    "name": "Manufactured goods, furniture, handicrafts, special-purpose products and associated consumables",
-   "count": 20300,
+   "count": 20314,
    "by_era": {
     "Interim Government (2024–2026)": 3814,
-    "Elected Government (2026–)": 2506,
+    "Elected Government (2026–)": 2520,
     "Awami League (2009–2024)": 13980
    },
-   "value_bdt": 49868410000.0,
-   "awarded_matched": 13655,
-   "awarded_match_rate": 0.6727
+   "value_bdt": 49850460000.0,
+   "awarded_matched": 13659,
+   "awarded_match_rate": 0.6724
   },
   {
    "name": "Medical and laboratory devices, optical and precision devices, watches and clocks, pharmaceuticals and related medical consumables",
-   "count": 15859,
+   "count": 15884,
    "by_era": {
-    "Elected Government (2026–)": 3960,
     "Interim Government (2024–2026)": 6416,
+    "Elected Government (2026–)": 3985,
     "Awami League (2009–2024)": 5483
    },
-   "value_bdt": 60051700000.0,
-   "awarded_matched": 9756,
-   "awarded_match_rate": 0.6152
+   "value_bdt": 60072040000.0,
+   "awarded_matched": 9759,
+   "awarded_match_rate": 0.6144
   },
   {
    "name": "Office and computing machinery, equipment and supplies",
-   "count": 15139,
+   "count": 15154,
    "by_era": {
     "Interim Government (2024–2026)": 3647,
-    "Elected Government (2026–)": 2674,
+    "Elected Government (2026–)": 2689,
     "Awami League (2009–2024)": 8818
    },
-   "value_bdt": 59656270000.0,
-   "awarded_matched": 9616,
-   "awarded_match_rate": 0.6349
+   "value_bdt": 59732130000.0,
+   "awarded_matched": 9622,
+   "awarded_match_rate": 0.6347
   },
   {
    "name": "Public utilities",
-   "count": 13654,
+   "count": 13656,
    "by_era": {
-    "Elected Government (2026–)": 1081,
+    "Elected Government (2026–)": 1083,
     "Interim Government (2024–2026)": 1490,
     "Awami League (2009–2024)": 11083
    },
-   "value_bdt": 107819040000.0,
-   "awarded_matched": 9719,
+   "value_bdt": 107846260000.0,
+   "awarded_matched": 9721,
    "awarded_match_rate": 0.7118
   },
   {
    "name": "Motor vehicles, trailers and vehicle parts",
-   "count": 13358,
+   "count": 13379,
    "by_era": {
+    "Elected Government (2026–)": 1719,
     "Interim Government (2024–2026)": 2746,
-    "Elected Government (2026–)": 1698,
     "Awami League (2009–2024)": 8914
    },
-   "value_bdt": 42785450000.0,
-   "awarded_matched": 9036,
+   "value_bdt": 42797980000.0,
+   "awarded_matched": 9049,
    "awarded_match_rate": 0.6764
   },
   {
    "name": "Food products and beverages",
-   "count": 13311,
+   "count": 13335,
    "by_era": {
-    "Elected Government (2026–)": 4668,
+    "Elected Government (2026–)": 4692,
     "Interim Government (2024–2026)": 4934,
     "Awami League (2009–2024)": 3709
    },
-   "value_bdt": 53662800000.0,
-   "awarded_matched": 8384,
-   "awarded_match_rate": 0.6299
+   "value_bdt": 53669620000.0,
+   "awarded_matched": 8385,
+   "awarded_match_rate": 0.6288
   },
   {
    "name": "Printing, publishing and related services",
-   "count": 9809,
+   "count": 9816,
    "by_era": {
+    "Elected Government (2026–)": 1714,
     "Interim Government (2024–2026)": 2983,
-    "Elected Government (2026–)": 1707,
     "Awami League (2009–2024)": 5119
    },
-   "value_bdt": 74384430000.0,
-   "awarded_matched": 6484,
-   "awarded_match_rate": 0.661
+   "value_bdt": 74457130000.0,
+   "awarded_matched": 6486,
+   "awarded_match_rate": 0.6608
   },
   {
    "name": "Various types of printed matter and articles for printing",
-   "count": 9489,
+   "count": 9497,
    "by_era": {
+    "Elected Government (2026–)": 1868,
     "Interim Government (2024–2026)": 3030,
-    "Elected Government (2026–)": 1860,
     "Awami League (2009–2024)": 4599
    },
-   "value_bdt": 72563490000.0,
-   "awarded_matched": 6020,
-   "awarded_match_rate": 0.6344
+   "value_bdt": 73089810000.0,
+   "awarded_matched": 6023,
+   "awarded_match_rate": 0.6342
   },
   {
    "name": "Chemicals, chemical products and man-made fibres",
-   "count": 8654,
+   "count": 8676,
    "by_era": {
     "Interim Government (2024–2026)": 2488,
-    "Elected Government (2026–)": 1620,
+    "Elected Government (2026–)": 1642,
     "Awami League (2009–2024)": 4546
    },
-   "value_bdt": 30892110000.0,
-   "awarded_matched": 5865,
-   "awarded_match_rate": 0.6776
+   "value_bdt": 30907650000.0,
+   "awarded_matched": 5868,
+   "awarded_match_rate": 0.6763
   },
   {
    "name": "Computer and related services",
-   "count": 8338,
+   "count": 8350,
    "by_era": {
     "Interim Government (2024–2026)": 1862,
-    "Elected Government (2026–)": 1531,
+    "Elected Government (2026–)": 1543,
     "Awami League (2009–2024)": 4945
    },
-   "value_bdt": 44178210000.0,
-   "awarded_matched": 5032,
-   "awarded_match_rate": 0.6029
+   "value_bdt": 44279740000.0,
+   "awarded_matched": 5037,
+   "awarded_match_rate": 0.6026
   },
   {
    "name": "Electricity, gas, nuclear energy and fuels, steam, hot water and other sources of energy",
-   "count": 7747,
+   "count": 7759,
    "by_era": {
     "Interim Government (2024–2026)": 1507,
-    "Elected Government (2026–)": 1010,
+    "Elected Government (2026–)": 1022,
     "Awami League (2009–2024)": 5230
    },
-   "value_bdt": 59933360000.0,
-   "awarded_matched": 5660,
-   "awarded_match_rate": 0.7306
+   "value_bdt": 59951480000.0,
+   "awarded_matched": 5674,
+   "awarded_match_rate": 0.7313
   },
   {
    "name": "Miscellaneous services",
-   "count": 7643,
+   "count": 7654,
    "by_era": {
+    "Elected Government (2026–)": 1967,
     "Interim Government (2024–2026)": 1613,
-    "Elected Government (2026–)": 1956,
     "Awami League (2009–2024)": 4074
    },
-   "value_bdt": 25383990000.0,
-   "awarded_matched": 5200,
-   "awarded_match_rate": 0.6804
+   "value_bdt": 25400660000.0,
+   "awarded_matched": 5202,
+   "awarded_match_rate": 0.6796
   },
   {
    "name": "Transport equipment",
-   "count": 6623,
+   "count": 6625,
    "by_era": {
-    "Elected Government (2026–)": 1041,
     "Interim Government (2024–2026)": 1264,
+    "Elected Government (2026–)": 1043,
     "Awami League (2009–2024)": 4318
    },
    "value_bdt": 27784710000.0,
    "awarded_matched": 4241,
-   "awarded_match_rate": 0.6403
+   "awarded_match_rate": 0.6402
   },
   {
    "name": "Radio, television, communication, telecommunication and related equipment and apparatus",
-   "count": 6264,
+   "count": 6268,
    "by_era": {
-    "Elected Government (2026–)": 911,
     "Interim Government (2024–2026)": 1576,
+    "Elected Government (2026–)": 915,
     "Awami League (2009–2024)": 3777
    },
-   "value_bdt": 33498970000.0,
-   "awarded_matched": 3992,
-   "awarded_match_rate": 0.6373
+   "value_bdt": 33501090000.0,
+   "awarded_matched": 3993,
+   "awarded_match_rate": 0.637
   },
   {
    "name": "Agricultural, horticultural, hunting and related products",
-   "count": 5357,
+   "count": 5395,
    "by_era": {
     "Interim Government (2024–2026)": 1202,
-    "Elected Government (2026–)": 1402,
+    "Elected Government (2026–)": 1440,
     "Awami League (2009–2024)": 2753
    },
-   "value_bdt": 39478120000.0,
+   "value_bdt": 39500040000.0,
    "awarded_matched": 3443,
-   "awarded_match_rate": 0.6409
+   "awarded_match_rate": 0.6382
   },
   {
    "name": "Health and social work services",
-   "count": 5131,
+   "count": 5149,
    "by_era": {
+    "Elected Government (2026–)": 1314,
     "Interim Government (2024–2026)": 2625,
-    "Elected Government (2026–)": 1296,
     "Awami League (2009–2024)": 1210
    },
-   "value_bdt": 10845910000.0,
+   "value_bdt": 10845060000.0,
    "awarded_matched": 3224,
-   "awarded_match_rate": 0.6283
+   "awarded_match_rate": 0.6261
   },
   {
    "name": "Collected and purified water",
-   "count": 4966,
+   "count": 4973,
    "by_era": {
     "Interim Government (2024–2026)": 678,
-    "Elected Government (2026–)": 253,
+    "Elected Government (2026–)": 260,
     "Awami League (2009–2024)": 4035
    },
    "value_bdt": 45359890000.0,
    "awarded_matched": 3286,
-   "awarded_match_rate": 0.6617
+   "awarded_match_rate": 0.6608
   },
   {
    "name": "Clothing and accessories",
-   "count": 4745,
+   "count": 4754,
    "by_era": {
-    "Elected Government (2026–)": 1058,
+    "Elected Government (2026–)": 1067,
     "Interim Government (2024–2026)": 1522,
     "Awami League (2009–2024)": 2165
    },
-   "value_bdt": 11184860000.0,
-   "awarded_matched": 3213,
-   "awarded_match_rate": 0.677
+   "value_bdt": 11186150000.0,
+   "awarded_matched": 3215,
+   "awarded_match_rate": 0.6763
   },
   {
    "name": "Basic metals and associated products",
-   "count": 4135,
+   "count": 4143,
    "by_era": {
     "Interim Government (2024–2026)": 956,
-    "Elected Government (2026–)": 579,
+    "Elected Government (2026–)": 587,
     "Awami League (2009–2024)": 2600
    },
    "value_bdt": 31249290000.0,
    "awarded_matched": 2855,
-   "awarded_match_rate": 0.6904
+   "awarded_match_rate": 0.6891
   },
   {
    "name": "Rubber, plastic and film products",
-   "count": 3941,
+   "count": 3942,
    "by_era": {
-    "Elected Government (2026–)": 594,
     "Interim Government (2024–2026)": 1013,
+    "Elected Government (2026–)": 595,
     "Awami League (2009–2024)": 2334
    },
-   "value_bdt": 19039540000.0,
-   "awarded_matched": 2668,
-   "awarded_match_rate": 0.677
+   "value_bdt": 19048730000.0,
+   "awarded_matched": 2670,
+   "awarded_match_rate": 0.6773
   },
   {
    "name": "Fabricated products and materials",
-   "count": 3879,
+   "count": 3885,
    "by_era": {
+    "Elected Government (2026–)": 750,
     "Interim Government (2024–2026)": 921,
-    "Elected Government (2026–)": 744,
     "Awami League (2009–2024)": 2214
    },
-   "value_bdt": 22903560000.0,
+   "value_bdt": 22903520000.0,
    "awarded_matched": 2664,
-   "awarded_match_rate": 0.6868
+   "awarded_match_rate": 0.6857
   }
  ]
 }

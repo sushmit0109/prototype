@@ -95,11 +95,11 @@
     "count": 4
    },
    {
-    "phrase": "Including Civil Sanitary Electrical",
+    "phrase": "Lonjoni Para Borua Khilkhet",
     "count": 4
    },
    {
-    "phrase": "Lonjoni Para Borua Khilkhet",
+    "phrase": "Including Civil Sanitary Electrical",
     "count": 4
    },
    {
@@ -107,15 +107,15 @@
     "count": 4
    },
    {
-    "phrase": "Welfare Board Lonjoni Para",
-    "count": 3
-   },
-   {
     "phrase": "Work Including Civil Sanitary",
     "count": 3
    },
    {
-    "phrase": "Earners Welfare Board Lonjoni",
+    "phrase": "Welfare Board Lonjoni Para",
+    "count": 3
+   },
+   {
+    "phrase": "Board Lonjoni Para Borua",
     "count": 3
    }
   ],
@@ -366,11 +366,11 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Select Manpower Providing Firm",
+    "phrase": "Manpower the Outsourcing Process",
     "count": 3
    },
    {
-    "phrase": "Manpower the Outsourcing Process",
+    "phrase": "Select Manpower Providing Firm",
     "count": 3
    },
    {
@@ -503,6 +503,10 @@
     "count": 3
    },
    {
+    "phrase": "Center Printer Toner Photocopier",
+    "count": 3
+   },
+   {
     "phrase": "Photocopier Toner Keyboard Mouse",
     "count": 3
    },
@@ -511,11 +515,7 @@
     "count": 3
    },
    {
-    "phrase": "Keyboard Mouse Pen Drive",
-    "count": 3
-   },
-   {
-    "phrase": "Center Printer Toner Photocopier",
+    "phrase": "Consumables for and Field",
     "count": 3
    }
   ],
@@ -616,19 +616,19 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Services for Technical Training",
-    "count": 14
-   },
-   {
-    "phrase": "Related Services for Technical",
-    "count": 14
-   },
-   {
     "phrase": "Training Equipment and Related",
     "count": 14
    },
    {
+    "phrase": "Services for Technical Training",
+    "count": 14
+   },
+   {
     "phrase": "Equipment and Related Services",
+    "count": 14
+   },
+   {
+    "phrase": "Related Services for Technical",
     "count": 14
    },
    {
@@ -1714,20 +1714,24 @@
   ]
  },
  "7180": {
-  "value_bdt": 2290000.0,
-  "count": 5,
+  "value_bdt": 2790000.0,
+  "count": 6,
   "by_year": {
    "2025": {
     "value_bdt": 2290000.0,
     "count": 5
+   },
+   "2026": {
+    "value_bdt": 500000.0,
+    "count": 1
    }
   },
   "by_nature": {},
   "top_vendors": [
    {
     "company": "FIET TECHNOLOGY HOMES",
-    "value_bdt": 1300000.0,
-    "count": 3
+    "value_bdt": 1800000.0,
+    "count": 4
    },
    {
     "company": "MIDAS TECHNICAL NETWORK",
@@ -1743,21 +1747,21 @@
   "top_districts": [
    {
     "district": "Kushtia",
-    "count": 5
+    "count": 6
    }
   ],
   "top_phrases": [
    {
-    "phrase": "Materials and Spare Parts",
-    "count": 4
+    "phrase": "Raw Materials and Spare",
+    "count": 5
    },
    {
-    "phrase": "Raw Materials and Spare",
-    "count": 4
+    "phrase": "Materials and Spare Parts",
+    "count": 5
    },
    {
     "phrase": "Trade Kushtia",
-    "count": 5
+    "count": 6
    }
   ],
   "top_contracts": [
@@ -1767,6 +1771,13 @@
     "value_bdt": 500000.0,
     "contract_signing_date": "2025-12-21",
     "description": "Procurement of Tools & Machinery for Various Trade at TTC Kushtia"
+   },
+   {
+    "package_ref": "49.01.5079.003.07.015.26.01",
+    "awarded_to": "FIET TECHNOLOGY HOMES",
+    "value_bdt": 500000.0,
+    "contract_signing_date": "2026-12-02",
+    "description": "Supply of Raw Materials and Spare Parts for EIMTDMPlumbing and Beautification Trade at TTC Kushtia."
    },
    {
     "package_ref": "49.01.5079.003.07.013.25.04",
@@ -1788,13 +1799,6 @@
     "value_bdt": 430000.0,
     "contract_signing_date": "2025-11-30",
     "description": "Procurement of Raw Materials And Spare Parts for Sewing Machine Operation And Computer Trade at TTC Kushtia."
-   },
-   {
-    "package_ref": "49.01.5079.003.07.011.25.02",
-    "awarded_to": "FIET TECHNOLOGY HOMES",
-    "value_bdt": 390000.0,
-    "contract_signing_date": "2025-11-30",
-    "description": "Procurement of Raw Materials And Spare Parts for PlumbingScreen Care And Beautification Trade at TTC Kushtia."
    }
   ]
  },
@@ -2378,11 +2382,11 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Raw Materials for Different",
+    "phrase": "Materials for Different Trades",
     "count": 3
    },
    {
-    "phrase": "Materials for Different Trades",
+    "phrase": "Raw Materials for Different",
     "count": 3
    },
    {
@@ -2472,10 +2476,6 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Masonry and Graphics Occupation",
-    "count": 3
-   },
-   {
     "phrase": "Material for Training Masonry",
     "count": 3
    },
@@ -2484,15 +2484,19 @@
     "count": 3
    },
    {
+    "phrase": "Masonry and Graphics Occupation",
+    "count": 3
+   },
+   {
     "phrase": "Training Masonry and Graphics",
     "count": 3
    },
    {
-    "phrase": "Batch Consumable Material",
+    "phrase": "Graphics Occupation Satkhira",
     "count": 3
    },
    {
-    "phrase": "Graphics Occupation Satkhira",
+    "phrase": "Batch Consumable Material",
     "count": 3
    },
    {
@@ -2593,15 +2597,15 @@
   ],
   "top_phrases": [
    {
+    "phrase": "Spare Parts for Different",
+    "count": 4
+   },
+   {
     "phrase": "Raw Materials Spare Parts",
     "count": 4
    },
    {
     "phrase": "Parts for Different Trade",
-    "count": 4
-   },
-   {
-    "phrase": "Spare Parts for Different",
     "count": 4
    },
    {
@@ -2786,11 +2790,11 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Equipment and Raw Materials",
+    "phrase": "Tools Equipment and Raw",
     "count": 4
    },
    {
-    "phrase": "Tools Equipment and Raw",
+    "phrase": "Equipment and Raw Materials",
     "count": 4
    },
    {
@@ -3093,11 +3097,11 @@
     "count": 4
    },
    {
-    "phrase": "Tools Machinery for Various",
+    "phrase": "Machinery for Various Trade",
     "count": 3
    },
    {
-    "phrase": "Machinery for Various Trade",
+    "phrase": "Tools Machinery for Various",
     "count": 3
    },
    {
@@ -3217,16 +3221,16 @@
   ]
  },
  "7408": {
-  "value_bdt": 1080000.0,
-  "count": 3,
+  "value_bdt": 1570000.0,
+  "count": 4,
   "by_year": {
    "2025": {
     "value_bdt": 280000.0,
     "count": 1
    },
    "2026": {
-    "value_bdt": 800000.0,
-    "count": 2
+    "value_bdt": 1290000.0,
+    "count": 3
    }
   },
   "by_nature": {},
@@ -3237,6 +3241,11 @@
     "count": 2
    },
    {
+    "company": "MIDAS TECHNICAL NETWORK",
+    "value_bdt": 490000.0,
+    "count": 1
+   },
+   {
     "company": "BISMILLAH CONSTRUCTION",
     "value_bdt": 280000.0,
     "count": 1
@@ -3245,7 +3254,7 @@
   "top_districts": [
    {
     "district": "Rajbari",
-    "count": 3
+    "count": 4
    }
   ],
   "top_phrases": [],
@@ -3256,6 +3265,13 @@
     "value_bdt": 500000.0,
     "contract_signing_date": "2026-11-15",
     "description": "Supply of Raw Materials and Spare Parts for Various Trade at TTC Rajbari."
+   },
+   {
+    "package_ref": "49.01.8267.006.07.012.26.01",
+    "awarded_to": "MIDAS TECHNICAL NETWORK",
+    "value_bdt": 490000.0,
+    "contract_signing_date": "2026-12-01",
+    "description": "Supply of Tools & Machinery for Various Trade at TTC Rajbari."
    },
    {
     "package_ref": "49.01.7700.003.07.010.2026.01",
@@ -3554,11 +3570,11 @@
     "count": 5
    },
    {
-    "phrase": "Raw Materials for Different",
+    "phrase": "Materials for Different Trades",
     "count": 3
    },
    {
-    "phrase": "Materials for Different Trades",
+    "phrase": "Raw Materials for Different",
     "count": 3
    },
    {
@@ -4290,11 +4306,11 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Lite Equipment for Trades",
+    "phrase": "Raw Materials Lite Equipment",
     "count": 3
    },
    {
-    "phrase": "Raw Materials Lite Equipment",
+    "phrase": "Lite Equipment for Trades",
     "count": 3
    },
    {
@@ -4760,11 +4776,11 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Spare Parts",
+    "phrase": "Trade Madaripur",
     "count": 3
    },
    {
-    "phrase": "Trade Madaripur",
+    "phrase": "Spare Parts",
     "count": 3
    }
   ],
@@ -5133,11 +5149,11 @@
     "count": 3
    },
    {
-    "phrase": "Electrical Installation Maintenance",
+    "phrase": "Machine Shop Practice",
     "count": 3
    },
    {
-    "phrase": "Machine Shop Practice",
+    "phrase": "Electrical Installation Maintenance",
     "count": 3
    },
    {

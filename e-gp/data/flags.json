@@ -1,14 +1,14 @@
 {
  "meta": {
-  "generated_at": "2026-12-01T10:38:25.907609+00:00",
-  "contracts_scanned": 879085,
+  "generated_at": "2026-12-02T17:01:23.895288+00:00",
+  "contracts_scanned": 879334,
   "debarment_records": 1029,
-  "flag_count": 1985,
+  "flag_count": 1988,
   "by_type": {
-   "active_debarment_violation": 246,
+   "active_debarment_violation": 249,
    "post_debarment_award": 1739
   },
-  "value_at_risk_bdt_active_violations": 698590000.0,
+  "value_at_risk_bdt_active_violations": 703400000.0,
   "company_names_excluded_as_generic": 346,
   "active_violations_by_era": [
    {
@@ -23,8 +23,8 @@
    },
    {
     "era": "Elected Government (2026–)",
-    "count": 4,
-    "value_bdt": 14230000.0
+    "count": 7,
+    "value_bdt": 19040000.0
    }
   ]
  },
@@ -959,6 +959,63 @@
    "debarment_reason": "You have participated in the e-GP Tender ID No.66691 of Executive Engineer's Office, LGED, Munshiganj and submitted the work experience certificate from the office of Upazila Engineer, LGED, Tongibari, Munshiganj [Memo No. LGED/UE/Tong/Munshi/2015/170, Date : 07/05/2015 and LGED/UE/Tong/Munshi/2015/171, Date : 07/05/2015 ]. But submitted this documents are not issued by the concerned office. So, it is treated as fradulent practice as per Regulation 127(3) & 127(4) of PPR-2008 and ITT Clause No.3.2. So please submit your clarififation why not recommend to higher officials to debar against your company.",
    "debarment_scope": "Unspecified",
    "era": "Awami League (2009–2024)"
+  },
+  {
+   "flag_type": "active_debarment_violation",
+   "severity": "critical",
+   "company": "Eastern Printing & Packaging",
+   "company_key": "eastern printing & packaging",
+   "tender_id": "1240860",
+   "pkg_lot_id": "1975575",
+   "procuring_entity": "Procurement Department",
+   "ministry": "Ministry of Finance",
+   "district": "Dhaka",
+   "contract_signing_date": "2026-06-15",
+   "value_bdt": 3590000.0,
+   "debar_start": "02-Jun-2026",
+   "debar_end": "01-Nov-2026",
+   "debarred_by": "PE Office Name: Maternal Neonatal Child & Adolescent Health (MNC & AH , OP) , DGHS ;",
+   "debarment_reason": "According to the procurement (PPA 2006 and PPR 2008) and Financial rules and regulations this tenderer will be debarred for 2 years.",
+   "debarment_scope": "Unspecified",
+   "era": "Elected Government (2026–)"
+  },
+  {
+   "flag_type": "active_debarment_violation",
+   "severity": "critical",
+   "company": "Eastern Printing & Packaging",
+   "company_key": "eastern printing & packaging",
+   "tender_id": "1314582",
+   "pkg_lot_id": "2083204",
+   "procuring_entity": "Procurement Department",
+   "ministry": "Ministry of Finance",
+   "district": "Dhaka",
+   "contract_signing_date": "2026-09-24",
+   "value_bdt": 630000.0,
+   "debar_start": "02-Jun-2026",
+   "debar_end": "01-Nov-2026",
+   "debarred_by": "PE Office Name: Maternal Neonatal Child & Adolescent Health (MNC & AH , OP) , DGHS ;",
+   "debarment_reason": "According to the procurement (PPA 2006 and PPR 2008) and Financial rules and regulations this tenderer will be debarred for 2 years.",
+   "debarment_scope": "Unspecified",
+   "era": "Elected Government (2026–)"
+  },
+  {
+   "flag_type": "active_debarment_violation",
+   "severity": "critical",
+   "company": "Eastern Printing & Packaging",
+   "company_key": "eastern printing & packaging",
+   "tender_id": "1326197",
+   "pkg_lot_id": "2157578",
+   "procuring_entity": "Procurement Department",
+   "ministry": "Ministry of Finance",
+   "district": "Dhaka",
+   "contract_signing_date": "2026-11-01",
+   "value_bdt": 590000.0,
+   "debar_start": "02-Jun-2026",
+   "debar_end": "01-Nov-2026",
+   "debarred_by": "PE Office Name: Maternal Neonatal Child & Adolescent Health (MNC & AH , OP) , DGHS ;",
+   "debarment_reason": "According to the procurement (PPA 2006 and PPR 2008) and Financial rules and regulations this tenderer will be debarred for 2 years.",
+   "debarment_scope": "Unspecified",
+   "era": "Elected Government (2026–)"
   },
   {
    "flag_type": "active_debarment_violation",
