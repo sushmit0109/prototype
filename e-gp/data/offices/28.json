@@ -468,11 +468,11 @@
     "count": 18
    },
    {
-    "phrase": "Size Cm X Cm",
+    "phrase": "Cm X Cm X",
     "count": 18
    },
    {
-    "phrase": "Cm X Cm X",
+    "phrase": "Size Cm X Cm",
     "count": 18
    },
    {
@@ -818,11 +818,11 @@
     "count": 23
    },
    {
-    "phrase": "Hili Pourashava Area Dist",
+    "phrase": "Pourashava Area Dist Dinajpur",
     "count": 5
    },
    {
-    "phrase": "Pourashava Area Dist Dinajpur",
+    "phrase": "Hili Pourashava Area Dist",
     "count": 5
    },
    {
@@ -1368,8 +1368,8 @@
   ]
  },
  "4595": {
-  "value_bdt": 121890000.0,
-  "count": 62,
+  "value_bdt": 121910000.0,
+  "count": 63,
   "by_year": {
    "2021": {
     "value_bdt": 5040000.0,
@@ -1392,12 +1392,12 @@
     "count": 17
    },
    "2026": {
-    "value_bdt": 18790000.0,
-    "count": 10
+    "value_bdt": 18810000.0,
+    "count": 11
    }
   },
   "by_nature": {
-   "Goods": 62
+   "Goods": 63
   },
   "top_vendors": [
    {
@@ -1429,7 +1429,7 @@
   "top_districts": [
    {
     "district": "Dhaka",
-    "count": 62
+    "count": 63
    }
   ],
   "top_phrases": [
@@ -1442,11 +1442,15 @@
     "count": 3
    },
    {
+    "phrase": "Color Printer Spare Parts",
+    "count": 3
+   },
+   {
     "phrase": "Lexmark Color Printer Spare",
     "count": 3
    },
    {
-    "phrase": "Color Printer Spare Parts",
+    "phrase": "Answer Sheets for Mental",
     "count": 3
    },
    {
@@ -1455,10 +1459,6 @@
    },
    {
     "phrase": "Sheets for Mental Ability",
-    "count": 3
-   },
-   {
-    "phrase": "Answer Sheets for Mental",
     "count": 3
    },
    {
@@ -2190,11 +2190,11 @@
     "count": 5
    },
    {
-    "phrase": "Regional Center Bogura",
+    "phrase": "Foundation Regional Center",
     "count": 4
    },
    {
-    "phrase": "Foundation Regional Center",
+    "phrase": "Regional Center Bogura",
     "count": 4
    },
    {
@@ -2316,11 +2316,11 @@
     "count": 3
    },
    {
-    "phrase": "Equipment Etc",
+    "phrase": "Related Equipment",
     "count": 3
    },
    {
-    "phrase": "Related Equipment",
+    "phrase": "Equipment Etc",
     "count": 3
    }
   ],
@@ -3331,26 +3331,33 @@
   ]
  },
  "8481": {
-  "value_bdt": 1460000.0,
-  "count": 1,
+  "value_bdt": 1880000.0,
+  "count": 2,
   "by_year": {
    "2026": {
-    "value_bdt": 1460000.0,
-    "count": 1
+    "value_bdt": 1880000.0,
+    "count": 2
    }
   },
-  "by_nature": {},
+  "by_nature": {
+   "Goods": 1
+  },
   "top_vendors": [
    {
     "company": "Rancon Infrastructures & Engineering Limited",
     "value_bdt": 1460000.0,
+    "count": 1
+   },
+   {
+    "company": "M/s. Saleha Enterprise",
+    "value_bdt": 420000.0,
     "count": 1
    }
   ],
   "top_districts": [
    {
     "district": "Chapai Nawabganj",
-    "count": 1
+    "count": 2
    }
   ],
   "top_phrases": [],
@@ -3361,6 +3368,13 @@
     "value_bdt": 1460000.0,
     "contract_signing_date": "2026-06-29",
     "description": "SupplyInstallation Testing & Commisioning of 30 kWp Grid Tied Rooftop Solar PV Net Metering System at DC Office Chapainawabganj."
+   },
+   {
+    "package_ref": "Photocopier",
+    "awarded_to": "M/s. Saleha Enterprise",
+    "value_bdt": 420000.0,
+    "contract_signing_date": "2026-12-03",
+    "description": "Supplying Photocopier at Office of the Deputy Commissioner Chapainawabganj."
    }
   ]
  },
@@ -4952,16 +4966,16 @@
   ]
  },
  "8929": {
-  "value_bdt": 9680000.0,
-  "count": 7,
+  "value_bdt": 11070000.0,
+  "count": 8,
   "by_year": {
    "2026": {
-    "value_bdt": 9680000.0,
-    "count": 7
+    "value_bdt": 11070000.0,
+    "count": 8
    }
   },
   "by_nature": {
-   "Goods": 2
+   "Goods": 3
   },
   "top_vendors": [
    {
@@ -4975,6 +4989,11 @@
     "count": 1
    },
    {
+    "company": "ARAF International",
+    "value_bdt": 1690000.0,
+    "count": 2
+   },
+   {
     "company": "Aayat Corporation",
     "value_bdt": 480000.0,
     "count": 1
@@ -4983,27 +5002,22 @@
     "company": "Jalshiree Printing & Packaging",
     "value_bdt": 420000.0,
     "count": 1
-   },
-   {
-    "company": "MIS SOLUTION",
-    "value_bdt": 310000.0,
-    "count": 1
    }
   ],
   "top_districts": [
    {
     "district": "Dhaka",
-    "count": 7
+    "count": 8
    }
   ],
   "top_phrases": [
    {
-    "phrase": "National Academy for Development",
-    "count": 6
+    "phrase": "Academy for Development Administration",
+    "count": 7
    },
    {
-    "phrase": "Academy for Development Administration",
-    "count": 6
+    "phrase": "National Academy for Development",
+    "count": 7
    },
    {
     "phrase": "Equipment for National Academy",
@@ -5026,6 +5040,13 @@
     "description": "Procurement of Computer Accessories (Printer Photocopier Scanner portable hard disk etc.) for National Academy for Development Administration (NADA)."
    },
    {
+    "package_ref": "05.07.0000.000.034.07.0027.26.58",
+    "awarded_to": "ARAF International",
+    "value_bdt": 1390000.0,
+    "contract_signing_date": "2026-12-03",
+    "description": "Procurement of LED Smart Television for National Academy for Development Administration (NADA)."
+   },
+   {
     "package_ref": "05.07.0000.000.034.07.0054.26.318",
     "awarded_to": "Aayat Corporation",
     "value_bdt": 480000.0,
@@ -5038,13 +5059,6 @@
     "value_bdt": 420000.0,
     "contract_signing_date": "2026-06-08",
     "description": "Procurement of Envelope Note Book etc.(Printing and Binding Material) For National Academy for Development Administration."
-   },
-   {
-    "package_ref": "05.07.0000.000.034.07.0047.26.291",
-    "awarded_to": "MIS SOLUTION",
-    "value_bdt": 310000.0,
-    "contract_signing_date": "2026-04-30",
-    "description": "Procurement of (Interior Decoration) brass engraved name plate of National Academy for Development Administration."
    }
   ]
  },
