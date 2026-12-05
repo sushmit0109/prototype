@@ -1,9 +1,9 @@
 {
  "meta": {
   "method": "Herfindahl-Hirschman Index (sum of squared vendor value-shares, 0-1 scale) per district per calendar month, vendor identity via entity.normalize_company. Cells with fewer than 3 contracts are dropped as too thin to produce a meaningful concentration estimate (a single contract is HHI=1.0 by construction, regardless of anything about the district).",
-  "total_contracts": 879481,
+  "total_contracts": 879483,
   "district_month_cells_total": 10223,
-  "district_month_cells_kept": 9800,
+  "district_month_cells_kept": 9801,
   "min_contracts_for_hhi": 3,
   "unmatched_district_strings": {}
  },
@@ -40833,6 +40833,14 @@
      "total_value_bdt": 260400000.0,
      "top_vendor_share": 0.3026,
      "top_vendor_display": "M/S Lutfor Rahman"
+    },
+    "2026-12": {
+     "hhi": 0.5139,
+     "n_vendors": 2,
+     "n_contracts": 3,
+     "total_value_bdt": 1080000.0,
+     "top_vendor_share": 0.5833,
+     "top_vendor_display": "Md.Osman Gani"
     }
    }
   },

@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated_office_count": 10220,
+  "generated_office_count": 10221,
   "ministry_count": 48,
   "division_count": 30,
-  "contracts_scanned": 879481,
+  "contracts_scanned": 879483,
   "nature_matched": 465003,
   "nature_match_rate": 0.5287
  },
@@ -67,9 +67,9 @@
   {
    "id": 13,
    "name": "Ministry of Agriculture",
-   "value_bdt": 115535550000.0,
-   "count": 26175,
-   "office_count": 625
+   "value_bdt": 115536000000.0,
+   "count": 26177,
+   "office_count": 626
   },
   {
    "id": 26,
@@ -78096,6 +78096,14 @@
    "id": 10199,
    "name": "Office of Central News Organization, Bangladesh Betar, Dhaka",
    "ministry_id": 46,
+   "division_id": null,
+   "value_bdt": 450000.0,
+   "count": 2
+  },
+  {
+   "id": 10220,
+   "name": "Horticulture center, Solakia, Kishoreganj",
+   "ministry_id": 13,
    "division_id": null,
    "value_bdt": 450000.0,
    "count": 2
