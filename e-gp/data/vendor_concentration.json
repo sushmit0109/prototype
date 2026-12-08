@@ -1,9 +1,9 @@
 {
  "meta": {
   "method": "Herfindahl-Hirschman Index (sum of squared vendor value-shares, 0-1 scale) per district per calendar month, vendor identity via entity.normalize_company. Cells with fewer than 3 contracts are dropped as too thin to produce a meaningful concentration estimate (a single contract is HHI=1.0 by construction, regardless of anything about the district).",
-  "total_contracts": 879484,
-  "district_month_cells_total": 10223,
-  "district_month_cells_kept": 9801,
+  "total_contracts": 880158,
+  "district_month_cells_total": 10230,
+  "district_month_cells_kept": 9814,
   "min_contracts_for_hhi": 3,
   "unmatched_district_strings": {}
  },
@@ -1299,12 +1299,12 @@
      "top_vendor_display": "A.R. TRADERS"
     },
     "2026-12": {
-     "hhi": 0.5219,
-     "n_vendors": 4,
-     "n_contracts": 4,
-     "total_value_bdt": 4050000.0,
-     "top_vendor_share": 0.7012,
-     "top_vendor_display": "Micro Engineering Aid"
+     "hhi": 0.8615,
+     "n_vendors": 12,
+     "n_contracts": 13,
+     "total_value_bdt": 113110000.0,
+     "top_vendor_share": 0.9275,
+     "top_vendor_display": "The Bangladesh Machine Tools Factory Limited"
     }
    }
   },
@@ -2605,6 +2605,14 @@
      "total_value_bdt": 58750000.0,
      "top_vendor_share": 0.6659,
      "top_vendor_display": "ZARA ENTERPRISE"
+    },
+    "2026-12": {
+     "hhi": 0.4151,
+     "n_vendors": 5,
+     "n_contracts": 7,
+     "total_value_bdt": 2600000.0,
+     "top_vendor_share": 0.6038,
+     "top_vendor_display": "M/s Ahat Trade Builders"
     }
    }
   },
@@ -5055,11 +5063,11 @@
      "top_vendor_display": "SM JV"
     },
     "2026-12": {
-     "hhi": 0.0787,
-     "n_vendors": 15,
-     "n_contracts": 17,
-     "total_value_bdt": 22230000.0,
-     "top_vendor_share": 0.1278,
+     "hhi": 0.0685,
+     "n_vendors": 19,
+     "n_contracts": 21,
+     "total_value_bdt": 24280000.0,
+     "top_vendor_share": 0.117,
      "top_vendor_display": "M/S DIPU ENTERPRISE"
     }
    }
@@ -6323,11 +6331,11 @@
      "top_vendor_display": "Rimi Nirman Ltd."
     },
     "2026-12": {
-     "hhi": 0.4222,
-     "n_vendors": 6,
-     "n_contracts": 14,
-     "total_value_bdt": 16870000.0,
-     "top_vendor_share": 0.6117,
+     "hhi": 0.3202,
+     "n_vendors": 9,
+     "n_contracts": 18,
+     "total_value_bdt": 19730000.0,
+     "top_vendor_share": 0.5231,
      "top_vendor_display": "M/S GAZI PHARMACY"
     }
    }
@@ -7575,11 +7583,11 @@
      "top_vendor_display": "ABDULLAH AND FATEMA TRADERS"
     },
     "2026-12": {
-     "hhi": 0.2986,
-     "n_vendors": 5,
-     "n_contracts": 5,
-     "total_value_bdt": 49370000.0,
-     "top_vendor_share": 0.3267,
+     "hhi": 0.1559,
+     "n_vendors": 10,
+     "n_contracts": 10,
+     "total_value_bdt": 95650000.0,
+     "top_vendor_share": 0.1686,
      "top_vendor_display": "M/S TANU TRADERS"
     }
    }
@@ -10095,11 +10103,11 @@
      "top_vendor_display": "SMART METER"
     },
     "2026-12": {
-     "hhi": 0.4491,
-     "n_vendors": 83,
-     "n_contracts": 97,
-     "total_value_bdt": 1452520000.0,
-     "top_vendor_share": 0.6647,
+     "hhi": 0.1866,
+     "n_vendors": 190,
+     "n_contracts": 221,
+     "total_value_bdt": 3144910000.0,
+     "top_vendor_share": 0.307,
      "top_vendor_display": "Popular Pharmaceuticals PLC."
     }
    }
@@ -11355,12 +11363,12 @@
      "top_vendor_display": "M/S TAHIRA ENTERPRISE"
     },
     "2026-12": {
-     "hhi": 0.3596,
-     "n_vendors": 3,
-     "n_contracts": 8,
-     "total_value_bdt": 3710000.0,
-     "top_vendor_share": 0.4447,
-     "top_vendor_display": "Lia Enterprise"
+     "hhi": 0.2438,
+     "n_vendors": 16,
+     "n_contracts": 22,
+     "total_value_bdt": 34370000.0,
+     "top_vendor_share": 0.4644,
+     "top_vendor_display": "M/S. MAYER CHARAN ENTERPRISE"
     }
    }
   },
@@ -12599,11 +12607,11 @@
      "top_vendor_display": "NOBI PHARMACY"
     },
     "2026-12": {
-     "hhi": 0.2067,
-     "n_vendors": 13,
-     "n_contracts": 24,
-     "total_value_bdt": 32390000.0,
-     "top_vendor_share": 0.3992,
+     "hhi": 0.1754,
+     "n_vendors": 15,
+     "n_contracts": 26,
+     "total_value_bdt": 35710000.0,
+     "top_vendor_share": 0.3621,
      "top_vendor_display": "Shah Md. Anwar Hossain"
     }
    }
@@ -13867,12 +13875,12 @@
      "top_vendor_display": "PROPERTY DEVELOPMENT LIMITED"
     },
     "2026-12": {
-     "hhi": 0.2326,
-     "n_vendors": 17,
-     "n_contracts": 21,
-     "total_value_bdt": 86180000.0,
-     "top_vendor_share": 0.3642,
-     "top_vendor_display": "M/S Parvej Hanif Enterprise"
+     "hhi": 0.1277,
+     "n_vendors": 52,
+     "n_contracts": 68,
+     "total_value_bdt": 253020000.0,
+     "top_vendor_share": 0.2849,
+     "top_vendor_display": "SQUARE PHARMACEUTICALS PLC."
     }
    }
   },
@@ -16225,6 +16233,14 @@
      "total_value_bdt": 22040000.0,
      "top_vendor_share": 0.4174,
      "top_vendor_display": "M/S Alif Traders"
+    },
+    "2026-12": {
+     "hhi": 0.7901,
+     "n_vendors": 3,
+     "n_contracts": 3,
+     "total_value_bdt": 18540000.0,
+     "top_vendor_share": 0.8819,
+     "top_vendor_display": "M/S NUR TRADERS"
     }
    }
   },
@@ -17471,12 +17487,12 @@
      "top_vendor_display": "The Bangladesh Machine Tools Factory Limited"
     },
     "2026-12": {
-     "hhi": 0.3127,
-     "n_vendors": 5,
-     "n_contracts": 9,
-     "total_value_bdt": 10600000.0,
-     "top_vendor_share": 0.4009,
-     "top_vendor_display": "Empex Trade International"
+     "hhi": 0.1592,
+     "n_vendors": 18,
+     "n_contracts": 29,
+     "total_value_bdt": 244690000.0,
+     "top_vendor_share": 0.303,
+     "top_vendor_display": "Darbar Trading Corporation"
     }
    }
   },
@@ -18723,11 +18739,11 @@
      "top_vendor_display": "M/S Durga Enterprise"
     },
     "2026-12": {
-     "hhi": 0.784,
-     "n_vendors": 7,
-     "n_contracts": 7,
-     "total_value_bdt": 13750000.0,
-     "top_vendor_share": 0.8836,
+     "hhi": 0.1281,
+     "n_vendors": 19,
+     "n_contracts": 26,
+     "total_value_bdt": 43830000.0,
+     "top_vendor_share": 0.2772,
      "top_vendor_display": "SHAIKH CONSTRUCTION"
     }
    }
@@ -19975,12 +19991,12 @@
      "top_vendor_display": "Md. Abdul Hakim Kaligonj Satkhira"
     },
     "2026-12": {
-     "hhi": 0.9167,
-     "n_vendors": 3,
-     "n_contracts": 3,
-     "total_value_bdt": 15060000.0,
-     "top_vendor_share": 0.9568,
-     "top_vendor_display": "M/S RAKIB ENTERPRISE"
+     "hhi": 0.4714,
+     "n_vendors": 15,
+     "n_contracts": 17,
+     "total_value_bdt": 69580000.0,
+     "top_vendor_share": 0.6531,
+     "top_vendor_display": "Md.Iqbal Jamader"
     }
    }
   },
@@ -21251,11 +21267,11 @@
      "top_vendor_display": "M/S. Amir Engineering Corporation"
     },
     "2026-12": {
-     "hhi": 0.6869,
-     "n_vendors": 3,
-     "n_contracts": 6,
-     "total_value_bdt": 13230000.0,
-     "top_vendor_share": 0.8118,
+     "hhi": 0.1416,
+     "n_vendors": 22,
+     "n_contracts": 26,
+     "total_value_bdt": 42940000.0,
+     "top_vendor_share": 0.2501,
      "top_vendor_display": "JUMA ENTERPRISE"
     }
    }
@@ -23707,11 +23723,11 @@
      "top_vendor_display": "M/S Oliullah Traders"
     },
     "2026-12": {
-     "hhi": 0.8956,
-     "n_vendors": 4,
-     "n_contracts": 4,
-     "total_value_bdt": 20760000.0,
-     "top_vendor_share": 0.9456,
+     "hhi": 0.8472,
+     "n_vendors": 6,
+     "n_contracts": 6,
+     "total_value_bdt": 21350000.0,
+     "top_vendor_share": 0.9194,
      "top_vendor_display": "M/S M. T & CO."
     }
    }
@@ -24949,6 +24965,14 @@
      "total_value_bdt": 325520000.0,
      "top_vendor_share": 0.2213,
      "top_vendor_display": "MARS Syndicate Ltd."
+    },
+    "2026-12": {
+     "hhi": 0.354,
+     "n_vendors": 4,
+     "n_contracts": 4,
+     "total_value_bdt": 2190000.0,
+     "top_vendor_share": 0.4932,
+     "top_vendor_display": "M/S. Bashir Enterprise"
     }
    }
   },
@@ -28537,6 +28561,14 @@
      "total_value_bdt": 142380000.0,
      "top_vendor_share": 0.8897,
      "top_vendor_display": "M/S Nirman Prokausholy and M/S Emmu Construction (JV)"
+    },
+    "2026-12": {
+     "hhi": 0.275,
+     "n_vendors": 6,
+     "n_contracts": 6,
+     "total_value_bdt": 5690000.0,
+     "top_vendor_share": 0.4499,
+     "top_vendor_display": "M/S. Asif Enterprise"
     }
    }
   },
@@ -29717,6 +29749,14 @@
      "total_value_bdt": 203240000.0,
      "top_vendor_share": 0.2683,
      "top_vendor_display": "JBL - MRT (JV)."
+    },
+    "2026-12": {
+     "hhi": 0.5246,
+     "n_vendors": 3,
+     "n_contracts": 13,
+     "total_value_bdt": 108550000.0,
+     "top_vendor_share": 0.6897,
+     "top_vendor_display": "M/S. Dawn Corporation"
     }
    }
   },
@@ -30923,11 +30963,11 @@
      "top_vendor_display": "Oyster Construction and Shipping Company Ltd."
     },
     "2026-12": {
-     "hhi": 0.5696,
-     "n_vendors": 5,
-     "n_contracts": 9,
-     "total_value_bdt": 19680000.0,
-     "top_vendor_share": 0.7078,
+     "hhi": 0.2505,
+     "n_vendors": 16,
+     "n_contracts": 20,
+     "total_value_bdt": 30550000.0,
+     "top_vendor_share": 0.456,
      "top_vendor_display": "M/S JIBON ENTERPRISE"
     }
    }
@@ -32223,12 +32263,12 @@
      "top_vendor_display": "m/s mizan enterprice"
     },
     "2026-12": {
-     "hhi": 0.2104,
-     "n_vendors": 11,
-     "n_contracts": 13,
-     "total_value_bdt": 132850000.0,
-     "top_vendor_share": 0.2834,
-     "top_vendor_display": "M/S LANDMARK BUILDERS"
+     "hhi": 0.0896,
+     "n_vendors": 28,
+     "n_contracts": 44,
+     "total_value_bdt": 309540000.0,
+     "top_vendor_share": 0.1518,
+     "top_vendor_display": "M/s Insaf Enterprise"
     }
    }
   },
@@ -33483,12 +33523,12 @@
      "top_vendor_display": "Sazin Construction Ltd."
     },
     "2026-12": {
-     "hhi": 0.1803,
-     "n_vendors": 9,
-     "n_contracts": 9,
-     "total_value_bdt": 5860000.0,
-     "top_vendor_share": 0.2901,
-     "top_vendor_display": "AL- FALAH ENTERPRISE"
+     "hhi": 0.1217,
+     "n_vendors": 19,
+     "n_contracts": 22,
+     "total_value_bdt": 25010000.0,
+     "top_vendor_share": 0.2239,
+     "top_vendor_display": "BISMILLAH CONSTRUCTION"
     }
    }
   },
@@ -34735,12 +34775,12 @@
      "top_vendor_display": "Md. Khairul Kabir Rana"
     },
     "2026-12": {
-     "hhi": 0.1624,
-     "n_vendors": 8,
-     "n_contracts": 9,
-     "total_value_bdt": 71900000.0,
-     "top_vendor_share": 0.2274,
-     "top_vendor_display": "M/S AFIFA ENTERPRISE"
+     "hhi": 0.0686,
+     "n_vendors": 17,
+     "n_contracts": 19,
+     "total_value_bdt": 187570000.0,
+     "top_vendor_share": 0.0935,
+     "top_vendor_display": "G Mowla Enterprise"
     }
    }
   },
@@ -36017,6 +36057,14 @@
      "total_value_bdt": 118580000.0,
      "top_vendor_share": 0.2199,
      "top_vendor_display": "A.K.M.BHUIYAN ELECTRIC & SANITARY"
+    },
+    "2026-12": {
+     "hhi": 0.9036,
+     "n_vendors": 6,
+     "n_contracts": 8,
+     "total_value_bdt": 134690000.0,
+     "top_vendor_share": 0.9502,
+     "top_vendor_display": "M/S. Nipa Enterprise"
     }
    }
   },
@@ -37237,6 +37285,14 @@
      "total_value_bdt": 434350000.0,
      "top_vendor_share": 0.4483,
      "top_vendor_display": "FLORA TELECOM LIMITED"
+    },
+    "2026-12": {
+     "hhi": 0.7568,
+     "n_vendors": 8,
+     "n_contracts": 10,
+     "total_value_bdt": 122460000.0,
+     "top_vendor_share": 0.8642,
+     "top_vendor_display": "M/s. H & F ENGINEERING CONSTRUCTION"
     }
    }
   },
@@ -38451,12 +38507,12 @@
      "top_vendor_display": "M/S. Krishna Studio"
     },
     "2026-12": {
-     "hhi": 0.6288,
-     "n_vendors": 3,
-     "n_contracts": 3,
-     "total_value_bdt": 2090000.0,
-     "top_vendor_share": 0.7703,
-     "top_vendor_display": "M/S. Shema Enterprise"
+     "hhi": 0.4646,
+     "n_vendors": 10,
+     "n_contracts": 12,
+     "total_value_bdt": 192130000.0,
+     "top_vendor_share": 0.4906,
+     "top_vendor_display": "M/S DOEEL HEALTH WATER & SANITATION"
     }
    }
   },
@@ -39613,6 +39669,14 @@
      "total_value_bdt": 25320000.0,
      "top_vendor_share": 0.5304,
      "top_vendor_display": "Masud Engineering Workshop"
+    },
+    "2026-12": {
+     "hhi": 0.376,
+     "n_vendors": 3,
+     "n_contracts": 5,
+     "total_value_bdt": 1140000.0,
+     "top_vendor_share": 0.5,
+     "top_vendor_display": "M/S SHIHAB ENGINEERING & CONSTRUCTION"
     }
    }
   },
@@ -40835,12 +40899,12 @@
      "top_vendor_display": "M/S Lutfor Rahman"
     },
     "2026-12": {
-     "hhi": 0.5139,
-     "n_vendors": 2,
-     "n_contracts": 3,
-     "total_value_bdt": 1080000.0,
-     "top_vendor_share": 0.5833,
-     "top_vendor_display": "Md.Osman Gani"
+     "hhi": 0.2556,
+     "n_vendors": 5,
+     "n_contracts": 7,
+     "total_value_bdt": 3770000.0,
+     "top_vendor_share": 0.4085,
+     "top_vendor_display": "M/S BANGLA ENTERPRISE"
     }
    }
   },
@@ -42103,12 +42167,12 @@
      "top_vendor_display": "M/S SARDER INTERNATIONAL"
     },
     "2026-12": {
-     "hhi": 0.5355,
-     "n_vendors": 3,
-     "n_contracts": 3,
-     "total_value_bdt": 13920000.0,
-     "top_vendor_share": 0.6545,
-     "top_vendor_display": "RFL Plastics Limited"
+     "hhi": 0.2822,
+     "n_vendors": 8,
+     "n_contracts": 8,
+     "total_value_bdt": 41630000.0,
+     "top_vendor_share": 0.4088,
+     "top_vendor_display": "MD.IMAM HOSSAIN"
     }
    }
   },
@@ -43355,12 +43419,12 @@
      "top_vendor_display": "MISSION POWER LAND LTD."
     },
     "2026-12": {
-     "hhi": 0.3861,
-     "n_vendors": 9,
-     "n_contracts": 13,
-     "total_value_bdt": 42380000.0,
-     "top_vendor_share": 0.5529,
-     "top_vendor_display": "SONEX INTERNATIONAL"
+     "hhi": 0.4184,
+     "n_vendors": 18,
+     "n_contracts": 26,
+     "total_value_bdt": 149730000.0,
+     "top_vendor_share": 0.6207,
+     "top_vendor_display": "M/S. Nipa Enterprise"
     }
    }
   },
@@ -44599,12 +44663,12 @@
      "top_vendor_display": "Bdcalling IT Ltd."
     },
     "2026-12": {
-     "hhi": 0.3659,
-     "n_vendors": 3,
-     "n_contracts": 3,
-     "total_value_bdt": 1450000.0,
-     "top_vendor_share": 0.4621,
-     "top_vendor_display": "M/S. Shadi And Brothers"
+     "hhi": 0.2512,
+     "n_vendors": 16,
+     "n_contracts": 19,
+     "total_value_bdt": 85000000.0,
+     "top_vendor_share": 0.4612,
+     "top_vendor_display": "M/S PADMA TRANSPORT AGENCY"
     }
    }
   },
@@ -45875,12 +45939,12 @@
      "top_vendor_display": "ANAMUL HAQUE"
     },
     "2026-12": {
-     "hhi": 0.5909,
-     "n_vendors": 5,
-     "n_contracts": 10,
-     "total_value_bdt": 15050000.0,
-     "top_vendor_share": 0.7542,
-     "top_vendor_display": "M/S. Choa Enterprise"
+     "hhi": 0.1915,
+     "n_vendors": 18,
+     "n_contracts": 24,
+     "total_value_bdt": 136310000.0,
+     "top_vendor_share": 0.345,
+     "top_vendor_display": "MSE & MSSE ( JV )"
     }
    }
   },
@@ -47143,12 +47207,12 @@
      "top_vendor_display": "DIENCO LIMITED"
     },
     "2026-12": {
-     "hhi": 0.5073,
-     "n_vendors": 6,
-     "n_contracts": 13,
-     "total_value_bdt": 39380000.0,
-     "top_vendor_share": 0.679,
-     "top_vendor_display": "m/s united mechatronics engineers"
+     "hhi": 0.0973,
+     "n_vendors": 27,
+     "n_contracts": 39,
+     "total_value_bdt": 231970000.0,
+     "top_vendor_share": 0.2248,
+     "top_vendor_display": "M/S. NIZAM ENTERPRISE"
     }
    }
   },
@@ -48403,11 +48467,11 @@
      "top_vendor_display": "Ms Setu Enterprise and Ms Habib Construction JV"
     },
     "2026-12": {
-     "hhi": 0.3667,
-     "n_vendors": 6,
-     "n_contracts": 7,
-     "total_value_bdt": 114720000.0,
-     "top_vendor_share": 0.5031,
+     "hhi": 0.3331,
+     "n_vendors": 14,
+     "n_contracts": 15,
+     "total_value_bdt": 120440000.0,
+     "top_vendor_share": 0.4792,
      "top_vendor_display": "M/S Lutfor Rahman"
     }
    }
@@ -49671,11 +49735,11 @@
      "top_vendor_display": "M/s. Engineer Builders & M/s Kalai Mollah Construction (JV)"
     },
     "2026-12": {
-     "hhi": 0.7633,
-     "n_vendors": 12,
-     "n_contracts": 14,
-     "total_value_bdt": 41010000.0,
-     "top_vendor_share": 0.8715,
+     "hhi": 0.2356,
+     "n_vendors": 25,
+     "n_contracts": 31,
+     "total_value_bdt": 81100000.0,
+     "top_vendor_share": 0.4407,
      "top_vendor_display": "SIAM ENTERPRISE"
     }
    }
@@ -50971,12 +51035,12 @@
      "top_vendor_display": "Power System Development Company Limited"
     },
     "2026-12": {
-     "hhi": 0.1683,
-     "n_vendors": 9,
-     "n_contracts": 10,
-     "total_value_bdt": 6880000.0,
-     "top_vendor_share": 0.2573,
-     "top_vendor_display": "M/s.Suraim Enterprise"
+     "hhi": 0.2797,
+     "n_vendors": 25,
+     "n_contracts": 32,
+     "total_value_bdt": 146010000.0,
+     "top_vendor_share": 0.447,
+     "top_vendor_display": "M/S ALHAZ A RAHMAN & SONS"
     }
    }
   },
@@ -52239,12 +52303,12 @@
      "top_vendor_display": "M/S. Bappy Traders"
     },
     "2026-12": {
-     "hhi": 0.3538,
-     "n_vendors": 15,
-     "n_contracts": 18,
-     "total_value_bdt": 45270000.0,
-     "top_vendor_share": 0.4619,
-     "top_vendor_display": "M/S ERA REAL ENTERPRISE"
+     "hhi": 0.1017,
+     "n_vendors": 34,
+     "n_contracts": 40,
+     "total_value_bdt": 145120000.0,
+     "top_vendor_share": 0.1504,
+     "top_vendor_display": "SHYMOL KUMAR GHOSE"
     }
    }
   },
@@ -53499,11 +53563,11 @@
      "top_vendor_display": "M/S. DIPU LAL KARMAKAR"
     },
     "2026-12": {
-     "hhi": 0.3326,
-     "n_vendors": 7,
-     "n_contracts": 8,
-     "total_value_bdt": 91150000.0,
-     "top_vendor_share": 0.4111,
+     "hhi": 0.2871,
+     "n_vendors": 11,
+     "n_contracts": 13,
+     "total_value_bdt": 98860000.0,
+     "top_vendor_share": 0.379,
      "top_vendor_display": "RS-SUYAB-JV-1347446"
     }
    }
@@ -54735,11 +54799,11 @@
      "top_vendor_display": "M/S Hafiz Enterprise"
     },
     "2026-12": {
-     "hhi": 0.0915,
-     "n_vendors": 12,
-     "n_contracts": 15,
-     "total_value_bdt": 20630000.0,
-     "top_vendor_share": 0.1362,
+     "hhi": 0.09,
+     "n_vendors": 13,
+     "n_contracts": 16,
+     "total_value_bdt": 20800000.0,
+     "top_vendor_share": 0.1351,
      "top_vendor_display": "M/S Dhara Enterprise"
     }
    }
@@ -55843,11 +55907,11 @@
      "top_vendor_display": "Green Dot Limited"
     },
     "2026-12": {
-     "hhi": 0.6349,
-     "n_vendors": 2,
-     "n_contracts": 3,
-     "total_value_bdt": 1540000.0,
-     "top_vendor_share": 0.7597,
+     "hhi": 0.5636,
+     "n_vendors": 3,
+     "n_contracts": 4,
+     "total_value_bdt": 1640000.0,
+     "top_vendor_share": 0.7134,
      "top_vendor_display": "KOJOLI CONSTRUCTION"
     }
    }
@@ -57095,12 +57159,12 @@
      "top_vendor_display": "MD. SHOHIDUL ISLAM"
     },
     "2026-12": {
-     "hhi": 0.5352,
-     "n_vendors": 3,
-     "n_contracts": 3,
-     "total_value_bdt": 4770000.0,
-     "top_vendor_share": 0.6981,
-     "top_vendor_display": "MD. MOTIUR RAHMAN"
+     "hhi": 0.205,
+     "n_vendors": 8,
+     "n_contracts": 8,
+     "total_value_bdt": 12700000.0,
+     "top_vendor_share": 0.2969,
+     "top_vendor_display": "M/S ABDUR RAHIM ENTERPRISE"
     }
    }
   },
@@ -58347,12 +58411,12 @@
      "top_vendor_display": "M. S. Motors"
     },
     "2026-12": {
-     "hhi": 0.2336,
-     "n_vendors": 5,
-     "n_contracts": 10,
-     "total_value_bdt": 2050000.0,
-     "top_vendor_share": 0.3512,
-     "top_vendor_display": "M/S S.K Enterprise"
+     "hhi": 0.3159,
+     "n_vendors": 10,
+     "n_contracts": 16,
+     "total_value_bdt": 26640000.0,
+     "top_vendor_share": 0.4775,
+     "top_vendor_display": "B. F. International Limited"
     }
    }
   },
@@ -59557,6 +59621,14 @@
      "total_value_bdt": 3100000.0,
      "top_vendor_share": 0.7581,
      "top_vendor_display": "M/S BULBUL TRADERS"
+    },
+    "2026-12": {
+     "hhi": 0.3948,
+     "n_vendors": 5,
+     "n_contracts": 6,
+     "total_value_bdt": 5840000.0,
+     "top_vendor_share": 0.5856,
+     "top_vendor_display": "M/s. Town Medical Service"
     }
    }
   },
@@ -62015,12 +62087,12 @@
      "top_vendor_display": "M/S SONY TRADERS"
     },
     "2026-12": {
-     "hhi": 0.5516,
-     "n_vendors": 3,
-     "n_contracts": 3,
-     "total_value_bdt": 4320000.0,
-     "top_vendor_share": 0.713,
-     "top_vendor_display": "M/S MAZED TRADERS"
+     "hhi": 0.3513,
+     "n_vendors": 10,
+     "n_contracts": 12,
+     "total_value_bdt": 50080000.0,
+     "top_vendor_share": 0.4427,
+     "top_vendor_display": "MEHEDI ENTERPRISE"
     }
    }
   },
@@ -63251,12 +63323,12 @@
      "top_vendor_display": "NURANI CONSTRUCTION"
     },
     "2026-12": {
-     "hhi": 0.4564,
-     "n_vendors": 3,
-     "n_contracts": 3,
-     "total_value_bdt": 9870000.0,
-     "top_vendor_share": 0.5502,
-     "top_vendor_display": "MONOSPOOL BANGLADESH PLC"
+     "hhi": 0.3424,
+     "n_vendors": 7,
+     "n_contracts": 7,
+     "total_value_bdt": 21540000.0,
+     "top_vendor_share": 0.4958,
+     "top_vendor_display": "Md. Zakir Hossain"
     }
    }
   },
@@ -64405,6 +64477,14 @@
      "total_value_bdt": 13670000.0,
      "top_vendor_share": 0.3497,
      "top_vendor_display": "Security Paper & Converting Ltd."
+    },
+    "2026-12": {
+     "hhi": 0.6039,
+     "n_vendors": 3,
+     "n_contracts": 3,
+     "total_value_bdt": 780000.0,
+     "top_vendor_share": 0.7564,
+     "top_vendor_display": "Mehedi Engineering"
     }
    }
   },
@@ -69023,12 +69103,12 @@
      "top_vendor_display": "M. N. Enterprise"
     },
     "2026-12": {
-     "hhi": 0.4346,
-     "n_vendors": 3,
-     "n_contracts": 6,
-     "total_value_bdt": 1990000.0,
-     "top_vendor_share": 0.593,
-     "top_vendor_display": "M/S Hadi Food Traders"
+     "hhi": 0.4029,
+     "n_vendors": 6,
+     "n_contracts": 9,
+     "total_value_bdt": 6960000.0,
+     "top_vendor_share": 0.5991,
+     "top_vendor_display": "Galaxy Associates"
     }
    }
   },
@@ -70227,11 +70307,11 @@
      "top_vendor_display": "Baset Prokousholi Limited-M/S Mominul Hoque JV"
     },
     "2026-12": {
-     "hhi": 0.9859,
-     "n_vendors": 4,
-     "n_contracts": 6,
-     "total_value_bdt": 360380000.0,
-     "top_vendor_share": 0.9929,
+     "hhi": 0.7524,
+     "n_vendors": 13,
+     "n_contracts": 16,
+     "total_value_bdt": 413740000.0,
+     "top_vendor_share": 0.8648,
      "top_vendor_display": "M/S. Mostafa Kamal"
     }
    }
@@ -71479,12 +71559,12 @@
      "top_vendor_display": "Md.Fazlul Haque Hazan"
     },
     "2026-12": {
-     "hhi": 0.2389,
-     "n_vendors": 7,
-     "n_contracts": 7,
-     "total_value_bdt": 6740000.0,
-     "top_vendor_share": 0.4006,
-     "top_vendor_display": "HASAN ENGINEERING & CONSTRUCTION"
+     "hhi": 0.1607,
+     "n_vendors": 14,
+     "n_contracts": 15,
+     "total_value_bdt": 12540000.0,
+     "top_vendor_share": 0.2887,
+     "top_vendor_display": "M/S Maya Enterprise"
     }
    }
   },
@@ -72593,6 +72673,14 @@
      "total_value_bdt": 47970000.0,
      "top_vendor_share": 0.1822,
      "top_vendor_display": "M/S. S. A Construction"
+    },
+    "2026-12": {
+     "hhi": 0.2544,
+     "n_vendors": 4,
+     "n_contracts": 4,
+     "total_value_bdt": 52920000.0,
+     "top_vendor_share": 0.3048,
+     "top_vendor_display": "M/S A.S Bricks"
     }
    }
   },
@@ -73815,12 +73903,12 @@
      "top_vendor_display": "M/S Al-Jubayer Traders"
     },
     "2026-12": {
-     "hhi": 0.1308,
-     "n_vendors": 11,
-     "n_contracts": 16,
-     "total_value_bdt": 21480000.0,
-     "top_vendor_share": 0.21,
-     "top_vendor_display": "M/S. MK Enterprise"
+     "hhi": 0.2183,
+     "n_vendors": 18,
+     "n_contracts": 25,
+     "total_value_bdt": 40770000.0,
+     "top_vendor_share": 0.426,
+     "top_vendor_display": "M/S Adeela Construction"
     }
    }
   },
@@ -75043,12 +75131,12 @@
      "top_vendor_display": "MMC-MSPT JV"
     },
     "2026-12": {
-     "hhi": 0.2547,
-     "n_vendors": 4,
-     "n_contracts": 4,
-     "total_value_bdt": 1970000.0,
-     "top_vendor_share": 0.2944,
-     "top_vendor_display": "MEGA TRADERS"
+     "hhi": 0.1452,
+     "n_vendors": 13,
+     "n_contracts": 15,
+     "total_value_bdt": 12330000.0,
+     "top_vendor_share": 0.2303,
+     "top_vendor_display": "M/s. Nabila Enterprise"
     }
    }
   },
@@ -76261,6 +76349,14 @@
      "total_value_bdt": 226490000.0,
      "top_vendor_share": 0.1571,
      "top_vendor_display": "SONEX INTERNATIONAL"
+    },
+    "2026-12": {
+     "hhi": 0.2719,
+     "n_vendors": 14,
+     "n_contracts": 27,
+     "total_value_bdt": 60950000.0,
+     "top_vendor_share": 0.3918,
+     "top_vendor_display": "Md.Mejanur Rahman"
     }
    }
   },
@@ -77457,6 +77553,14 @@
      "total_value_bdt": 170800000.0,
      "top_vendor_share": 0.1163,
      "top_vendor_display": "ROZA ENTERPRISE"
+    },
+    "2026-12": {
+     "hhi": 0.3103,
+     "n_vendors": 5,
+     "n_contracts": 6,
+     "total_value_bdt": 3140000.0,
+     "top_vendor_share": 0.4745,
+     "top_vendor_display": "Palki Traders"
     }
    }
   },
@@ -78663,11 +78767,11 @@
      "top_vendor_display": "M/s. Abdul Hakim"
     },
     "2026-12": {
-     "hhi": 0.3425,
-     "n_vendors": 3,
-     "n_contracts": 5,
-     "total_value_bdt": 2650000.0,
-     "top_vendor_share": 0.3849,
+     "hhi": 0.1611,
+     "n_vendors": 8,
+     "n_contracts": 10,
+     "total_value_bdt": 4540000.0,
+     "top_vendor_share": 0.2247,
      "top_vendor_display": "Md. Ruhul Amin"
     }
    }

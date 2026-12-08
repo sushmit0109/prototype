@@ -151,15 +151,7 @@
     "count": 4
    },
    {
-    "phrase": "Supply Installation Testing Commissioning",
-    "count": 3
-   },
-   {
     "phrase": "Office Cum Factory Building",
-    "count": 3
-   },
-   {
-    "phrase": "Storied Office Cum Factory",
     "count": 3
    },
    {
@@ -168,6 +160,14 @@
    },
    {
     "phrase": "Cum Factory Building Light",
+    "count": 3
+   },
+   {
+    "phrase": "Storied Office Cum Factory",
+    "count": 3
+   },
+   {
+    "phrase": "Supply Installation Testing Commissioning",
     "count": 3
    },
    {
@@ -218,8 +218,8 @@
   ]
  },
  "2132": {
-  "value_bdt": 60210000.0,
-  "count": 42,
+  "value_bdt": 67180000.0,
+  "count": 43,
   "by_year": {
    "2017": {
     "value_bdt": 4280000.0,
@@ -258,8 +258,8 @@
     "count": 3
    },
    "2026": {
-    "value_bdt": 14080000.0,
-    "count": 9
+    "value_bdt": 21050000.0,
+    "count": 10
    }
   },
   "by_nature": {
@@ -270,6 +270,11 @@
   "top_vendors": [
    {
     "company": "Binimoy Security Services Ltd.",
+    "value_bdt": 6970000.0,
+    "count": 1
+   },
+   {
+    "company": "Infrastructure Investment Facilitation Company",
     "value_bdt": 6970000.0,
     "count": 1
    },
@@ -287,17 +292,12 @@
     "company": "F & F Traders",
     "value_bdt": 4150000.0,
     "count": 1
-   },
-   {
-    "company": "Sadia Traders",
-    "value_bdt": 3880000.0,
-    "count": 3
    }
   ],
   "top_districts": [
    {
     "district": "Dhaka",
-    "count": 42
+    "count": 43
    }
   ],
   "top_phrases": [
@@ -331,6 +331,13 @@
     "description": "Supply of Outsourcing Manpower (12 persons)"
    },
    {
+    "package_ref": "1348871",
+    "awarded_to": "Infrastructure Investment Facilitation Company",
+    "value_bdt": 6970000.0,
+    "contract_signing_date": "2026-12-07",
+    "description": "Supply of Outsourcing Manpower (12 persons)"
+   },
+   {
     "package_ref": "36.07.0000.006.07.002.23.1",
     "awarded_to": "Star Tech & Engineering Ltd.",
     "value_bdt": 4290000.0,
@@ -350,13 +357,6 @@
     "value_bdt": 3030000.0,
     "contract_signing_date": "2019-04-17",
     "description": "Renovation of 6-storied Academic Building"
-   },
-   {
-    "package_ref": "36.07.0000.006.07.005.24.2",
-    "awarded_to": "Walton Digi-Tech Industries Limited",
-    "value_bdt": 2690000.0,
-    "contract_signing_date": "2025-05-18",
-    "description": "Supply and Installation of SMART Boards and Computer Accessories"
    }
   ]
  },
@@ -549,31 +549,31 @@
     "count": 7
    },
    {
-    "phrase": "Roads the Barge Wagon",
-    "count": 6
-   },
-   {
-    "phrase": "Necessary Sacks for Different",
-    "count": 6
-   },
-   {
-    "phrase": "Discharge and Retransport All",
-    "count": 6
-   },
-   {
-    "phrase": "Unloading Packaged Urea Fertilizer",
-    "count": 6
-   },
-   {
     "phrase": "Wagon and Trucks Are",
     "count": 6
    },
    {
-    "phrase": "Barge Wagon and Trucks",
+    "phrase": "Stack Depending the Roads",
     "count": 6
    },
    {
-    "phrase": "Transportation Authorized Ratio Bag",
+    "phrase": "Ratio Bag Factories Bag",
+    "count": 6
+   },
+   {
+    "phrase": "Bag Factories Bag Godown",
+    "count": 6
+   },
+   {
+    "phrase": "Truck Wagons and Barge",
+    "count": 6
+   },
+   {
+    "phrase": "Produced Through Truck Wagons",
+    "count": 6
+   },
+   {
+    "phrase": "Barge Discharge and Retransport",
     "count": 6
    }
   ],
@@ -788,12 +788,16 @@
     "count": 19
    },
    {
+    "phrase": "Housing Colony Tarakandi Sarishabari",
+    "count": 9
+   },
+   {
     "phrase": "Colony Tarakandi Sarishabari Jamalpur",
     "count": 9
    },
    {
-    "phrase": "Housing Colony Tarakandi Sarishabari",
-    "count": 9
+    "phrase": "Plumbing Carpentry Works Housing",
+    "count": 6
    },
    {
     "phrase": "Maintenance Plumbing Carpentry Works",
@@ -801,10 +805,6 @@
    },
    {
     "phrase": "Annual Maintenance Plumbing Carpentry",
-    "count": 6
-   },
-   {
-    "phrase": "Plumbing Carpentry Works Housing",
     "count": 6
    },
    {
@@ -984,8 +984,8 @@
   ]
  },
  "2355": {
-  "value_bdt": 154360000.0,
-  "count": 136,
+  "value_bdt": 167410000.0,
+  "count": 140,
   "by_year": {
    "2018": {
     "value_bdt": 12750000.0,
@@ -1016,12 +1016,12 @@
     "count": 17
    },
    "2026": {
-    "value_bdt": 73090000.0,
-    "count": 38
+    "value_bdt": 86140000.0,
+    "count": 42
    }
   },
   "by_nature": {
-   "Goods": 98,
+   "Goods": 101,
    "Services": 8
   },
   "top_vendors": [
@@ -1041,20 +1041,20 @@
     "count": 2
    },
    {
-    "company": "CITY ENGINEERING WORKS",
-    "value_bdt": 8350000.0,
-    "count": 1
+    "company": "S. K. TRADING AGENCY",
+    "value_bdt": 8610000.0,
+    "count": 3
    },
    {
-    "company": "M/S Shah Traders",
-    "value_bdt": 7170000.0,
+    "company": "CITY ENGINEERING WORKS",
+    "value_bdt": 8350000.0,
     "count": 1
    }
   ],
   "top_districts": [
    {
     "district": "Jamalpur",
-    "count": 136
+    "count": 140
    }
   ],
   "top_phrases": [
@@ -1067,18 +1067,6 @@
     "count": 7
    },
    {
-    "phrase": "Appointment for Loading Handling",
-    "count": 7
-   },
-   {
-    "phrase": "Bagged Urea Fertilizer Trucks",
-    "count": 7
-   },
-   {
-    "phrase": "Controlled Jamuna Fertilizer Company",
-    "count": 7
-   },
-   {
     "phrase": "Which Controlled Jamuna Fertilizer",
     "count": 7
    },
@@ -1087,7 +1075,19 @@
     "count": 7
    },
    {
-    "phrase": "Similar Transports for Two",
+    "phrase": "Contractor Appointment for Loading",
+    "count": 7
+   },
+   {
+    "phrase": "Appointment for Loading Handling",
+    "count": 7
+   },
+   {
+    "phrase": "Fertilizer Trucks Similar Transports",
+    "count": 7
+   },
+   {
+    "phrase": "Controlled Jamuna Fertilizer Company",
     "count": 7
    }
   ],
@@ -1263,11 +1263,11 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Centre and Dormitory Building",
+    "phrase": "Training Centre and Dormitory",
     "count": 3
    },
    {
-    "phrase": "Training Centre and Dormitory",
+    "phrase": "Centre and Dormitory Building",
     "count": 3
    },
    {
@@ -1307,8 +1307,8 @@
   ]
  },
  "2496": {
-  "value_bdt": 345450000.0,
-  "count": 514,
+  "value_bdt": 349010000.0,
+  "count": 518,
   "by_year": {
    "2018": {
     "value_bdt": 1140000.0,
@@ -1343,12 +1343,12 @@
     "count": 33
    },
    "2026": {
-    "value_bdt": 30620000.0,
-    "count": 38
+    "value_bdt": 34180000.0,
+    "count": 42
    }
   },
   "by_nature": {
-   "Goods": 337
+   "Goods": 339
   },
   "top_vendors": [
    {
@@ -1380,7 +1380,7 @@
   "top_districts": [
    {
     "district": "Chattogram",
-    "count": 509
+    "count": 513
    },
    {
     "district": "Chittagong",
@@ -1782,11 +1782,11 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Shed and Others Area",
+    "phrase": "Yearly Civil Maintenance Work",
     "count": 6
    },
    {
-    "phrase": "Yearly Civil Maintenance Work",
+    "phrase": "Shed and Others Area",
     "count": 6
    },
    {
@@ -1810,7 +1810,7 @@
     "count": 9
    },
    {
-    "phrase": "Shed Dormitory Shed",
+    "phrase": "Factory Housing Colony",
     "count": 6
    }
   ],
@@ -1853,8 +1853,8 @@
   ]
  },
  "2575": {
-  "value_bdt": 443360000.0,
-  "count": 297,
+  "value_bdt": 443680000.0,
+  "count": 299,
   "by_year": {
    "2018": {
     "value_bdt": 650000.0,
@@ -1889,8 +1889,8 @@
     "count": 26
    },
    "2026": {
-    "value_bdt": 103520000.0,
-    "count": 20
+    "value_bdt": 103840000.0,
+    "count": 22
    }
   },
   "by_nature": {
@@ -1927,7 +1927,7 @@
   "top_districts": [
    {
     "district": "Chattogram",
-    "count": 296
+    "count": 298
    },
    {
     "district": "Chittagong",
@@ -1940,7 +1940,19 @@
     "count": 8
    },
    {
-    "phrase": "Fertilizer Per Bag Stacks",
+    "phrase": "Via Headload and Loading",
+    "count": 7
+   },
+   {
+    "phrase": "Lakh Bags More Less",
+    "count": 7
+   },
+   {
+    "phrase": "Unloading Bagged Fertilizer Per",
+    "count": 7
+   },
+   {
+    "phrase": "Urea Fertilizer Onto Trucks",
     "count": 7
    },
    {
@@ -1948,23 +1960,11 @@
     "count": 7
    },
    {
-    "phrase": "Headload and Loading Approximately",
-    "count": 7
-   },
-   {
-    "phrase": "Bagged Fertilizer Per Bag",
-    "count": 7
-   },
-   {
-    "phrase": "Carrying It Via Headload",
+    "phrase": "Compound Carrying It Via",
     "count": 7
    },
    {
     "phrase": "Contractor for Unloading Bagged",
-    "count": 7
-   },
-   {
-    "phrase": "Compound Carrying It Via",
     "count": 7
    }
   ],
@@ -2098,11 +2098,11 @@
     "count": 4
    },
    {
-    "phrase": "Office Divisional Office District",
+    "phrase": "Divisional Office District Office",
     "count": 3
    },
    {
-    "phrase": "Divisional Office District Office",
+    "phrase": "Office Divisional Office District",
     "count": 3
    },
    {
@@ -2157,8 +2157,8 @@
   ]
  },
  "2621": {
-  "value_bdt": 370140000.0,
-  "count": 229,
+  "value_bdt": 370380000.0,
+  "count": 230,
   "by_year": {
    "2018": {
     "value_bdt": 200000.0,
@@ -2193,8 +2193,8 @@
     "count": 58
    },
    "2026": {
-    "value_bdt": 20740000.0,
-    "count": 40
+    "value_bdt": 20980000.0,
+    "count": 41
    }
   },
   "by_nature": {
@@ -2230,7 +2230,7 @@
   "top_districts": [
    {
     "district": "Dhaka",
-    "count": 229
+    "count": 230
    }
   ],
   "top_phrases": [
@@ -2395,8 +2395,8 @@
   ]
  },
  "2666": {
-  "value_bdt": 177320000.0,
-  "count": 228,
+  "value_bdt": 177450000.0,
+  "count": 229,
   "by_year": {
    "2018": {
     "value_bdt": 550000.0,
@@ -2431,8 +2431,8 @@
     "count": 18
    },
    "2026": {
-    "value_bdt": 63050000.0,
-    "count": 40
+    "value_bdt": 63180000.0,
+    "count": 41
    }
   },
   "by_nature": {
@@ -2468,7 +2468,7 @@
   "top_districts": [
    {
     "district": "Chattogram",
-    "count": 225
+    "count": 226
    },
    {
     "district": "Cumilla",
@@ -2482,7 +2482,7 @@
   "top_phrases": [
    {
     "phrase": "Single Lot",
-    "count": 177
+    "count": 178
    },
    {
     "phrase": "Spare Parts",
@@ -3206,7 +3206,7 @@
     "count": 6
    },
    {
-    "phrase": "Yearly Civil Maintenance Works",
+    "phrase": "Maintenance Works for New",
     "count": 6
    }
   ],
@@ -3914,11 +3914,11 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Different Districts",
+    "phrase": "Buffer Godown",
     "count": 3
    },
    {
-    "phrase": "Buffer Godown",
+    "phrase": "Different Districts",
     "count": 3
    }
   ],
@@ -5072,19 +5072,11 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Polythene Bag Hessian Sacking",
-    "count": 3
-   },
-   {
     "phrase": "Fill Urea These Bags",
     "count": 3
    },
    {
-    "phrase": "Sew Stack After Filling",
-    "count": 3
-   },
-   {
-    "phrase": "After Filling the Urea",
+    "phrase": "Polythene Bag Hessian Sacking",
     "count": 3
    },
    {
@@ -5092,15 +5084,23 @@
     "count": 3
    },
    {
+    "phrase": "After Filling the Urea",
+    "count": 3
+   },
+   {
+    "phrase": "Sew Stack After Filling",
+    "count": 3
+   },
+   {
+    "phrase": "Definite Certain Places After",
+    "count": 3
+   },
+   {
+    "phrase": "Authorities Instruction the Filled",
+    "count": 3
+   },
+   {
     "phrase": "Certain Places After Sewing",
-    "count": 3
-   },
-   {
-    "phrase": "Bag Stack the Bag",
-    "count": 3
-   },
-   {
-    "phrase": "Urea Hessian Sacking Leminated",
     "count": 3
    }
   ],
@@ -5626,11 +5626,11 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Training Material for Machine",
+    "phrase": "Electrical Installation and Maintenance",
     "count": 3
    },
    {
-    "phrase": "Electrical Installation and Maintenance",
+    "phrase": "Training Material for Machine",
     "count": 3
    },
    {
@@ -5638,11 +5638,11 @@
     "count": 3
    },
    {
-    "phrase": "Machine Shop Electrical Installation",
+    "phrase": "Material for Machine Shop",
     "count": 3
    },
    {
-    "phrase": "Material for Machine Shop",
+    "phrase": "Machine Shop Electrical Installation",
     "count": 3
    },
    {
@@ -6138,8 +6138,8 @@
   ]
  },
  "5374": {
-  "value_bdt": 586420000.0,
-  "count": 388,
+  "value_bdt": 588460000.0,
+  "count": 389,
   "by_year": {
    "2022": {
     "value_bdt": 61060000.0,
@@ -6158,8 +6158,8 @@
     "count": 68
    },
    "2026": {
-    "value_bdt": 155110000.0,
-    "count": 63
+    "value_bdt": 157150000.0,
+    "count": 64
    }
   },
   "by_nature": {
@@ -6196,7 +6196,7 @@
   "top_districts": [
    {
     "district": "Sylhet",
-    "count": 388
+    "count": 389
    }
   ],
   "top_phrases": [
@@ -6205,19 +6205,7 @@
     "count": 8
    },
    {
-    "phrase": "Less Bagged Urea Fertilizer",
-    "count": 6
-   },
-   {
     "phrase": "Similar Transport for One",
-    "count": 6
-   },
-   {
-    "phrase": "More Less Bagged Urea",
-    "count": 6
-   },
-   {
-    "phrase": "Bagged Urea Fertilizer Trucks",
     "count": 6
    },
    {
@@ -6225,7 +6213,19 @@
     "count": 6
    },
    {
+    "phrase": "Less Bagged Urea Fertilizer",
+    "count": 6
+   },
+   {
+    "phrase": "More Less Bagged Urea",
+    "count": 6
+   },
+   {
     "phrase": "Controlled Shahjalal Fertilizer Company",
+    "count": 6
+   },
+   {
+    "phrase": "Bagged Urea Fertilizer Trucks",
     "count": 6
    },
    {
@@ -6394,11 +6394,11 @@
     "count": 4
    },
    {
-    "phrase": "Items Printing",
+    "phrase": "Printing Materials",
     "count": 3
    },
    {
-    "phrase": "Printing Materials",
+    "phrase": "Items Printing",
     "count": 3
    }
   ],
@@ -6877,8 +6877,8 @@
   ]
  },
  "6159": {
-  "value_bdt": 741950000.0,
-  "count": 261,
+  "value_bdt": 781300000.0,
+  "count": 263,
   "by_year": {
    "2023": {
     "value_bdt": 1120000.0,
@@ -6893,8 +6893,8 @@
     "count": 103
    },
    "2026": {
-    "value_bdt": 415720000.0,
-    "count": 128
+    "value_bdt": 455070000.0,
+    "count": 130
    }
   },
   "by_nature": {
@@ -6924,15 +6924,15 @@
     "count": 2
    },
    {
-    "company": "Tech-Strait Energy Services",
-    "value_bdt": 35130000.0,
-    "count": 12
+    "company": "M/S PADMA TRANSPORT AGENCY",
+    "value_bdt": 39200000.0,
+    "count": 1
    }
   ],
   "top_districts": [
    {
     "district": "Norshingdi",
-    "count": 261
+    "count": 263
    }
   ],
   "top_phrases": [
@@ -6949,19 +6949,19 @@
     "count": 4
    },
    {
-    "phrase": "Card Module and Related",
-    "count": 4
-   },
-   {
-    "phrase": "Related Field Device Spares",
-    "count": 4
-   },
-   {
     "phrase": "Automation Card Card Module",
     "count": 4
    },
    {
+    "phrase": "Card Module and Related",
+    "count": 4
+   },
+   {
     "phrase": "Module and Related Field",
+    "count": 4
+   },
+   {
+    "phrase": "Related Field Device Spares",
     "count": 4
    },
    {
@@ -6999,11 +6999,11 @@
     "description": "Procurement of 500 Metric Ton Caustic Soda ( Flakes)."
    },
    {
-    "package_ref": "36.01.6863.627.000.07.31.005.2024",
-    "awarded_to": "MH DHANMONDI LIMITED",
-    "value_bdt": 33950000.0,
-    "contract_signing_date": "2024-10-28",
-    "description": "Procurement of 500 Metric Ton Caustic Soda ( Flakes)."
+    "package_ref": "GPFPLC/COM/SALES/2026-27/SHA/11",
+    "awarded_to": "M/S PADMA TRANSPORT AGENCY",
+    "value_bdt": 39200000.0,
+    "contract_signing_date": "2026-12-06",
+    "description": "Appointment of contractor for the transportation unloading and stacking (at a maximum height of 32 stacks) of 20000 (Twenty thousand) MT. of bagged urea fertili"
    }
   ]
  },
@@ -8723,11 +8723,11 @@
     "count": 4
    },
    {
-    "phrase": "Material Brown",
+    "phrase": "Opposite Side",
     "count": 3
    },
    {
-    "phrase": "Hold Bottles",
+    "phrase": "Material Brown",
     "count": 3
    }
   ],
@@ -10389,20 +10389,25 @@
   ]
  },
  "9026": {
-  "value_bdt": 2960000.0,
-  "count": 5,
+  "value_bdt": 4050000.0,
+  "count": 7,
   "by_year": {
    "2026": {
-    "value_bdt": 2960000.0,
-    "count": 5
+    "value_bdt": 4050000.0,
+    "count": 7
    }
   },
   "by_nature": {},
   "top_vendors": [
    {
     "company": "M/s Shawon Enterprise",
-    "value_bdt": 710000.0,
-    "count": 1
+    "value_bdt": 1240000.0,
+    "count": 2
+   },
+   {
+    "company": "MEET ME",
+    "value_bdt": 1090000.0,
+    "count": 2
    },
    {
     "company": "BLC Engineer",
@@ -10415,11 +10420,6 @@
     "count": 1
    },
    {
-    "company": "MEET ME",
-    "value_bdt": 530000.0,
-    "count": 1
-   },
-   {
     "company": "MS SAHITTO ENTERPRISE",
     "value_bdt": 500000.0,
     "count": 1
@@ -10428,13 +10428,13 @@
   "top_districts": [
    {
     "district": "Bogura",
-    "count": 5
+    "count": 7
    }
   ],
   "top_phrases": [
    {
     "phrase": "Raw Material Consumable Goods",
-    "count": 3
+    "count": 5
    }
   ],
   "top_contracts": [
@@ -10453,6 +10453,13 @@
     "description": "Procurement of CNC Control Simulator with Accessories"
    },
    {
+    "package_ref": "36.06.1020.026.07.028.26.381",
+    "awarded_to": "MEET ME",
+    "value_bdt": 560000.0,
+    "contract_signing_date": "2026-12-07",
+    "description": "Procurement of Raw Material/Consumable Goods"
+   },
+   {
     "package_ref": "36.06.1020.026.07.028.26",
     "awarded_to": "BABU MACHINERY STORE",
     "value_bdt": 530000.0,
@@ -10464,13 +10471,6 @@
     "awarded_to": "MEET ME",
     "value_bdt": 530000.0,
     "contract_signing_date": "2026-03-03",
-    "description": "Procurement of Raw Material/Consumable Goods"
-   },
-   {
-    "package_ref": "36.06.1020.026.07.028.25",
-    "awarded_to": "MS SAHITTO ENTERPRISE",
-    "value_bdt": 500000.0,
-    "contract_signing_date": "2026-01-04",
     "description": "Procurement of Raw Material/Consumable Goods"
    }
   ]
@@ -10678,17 +10678,17 @@
   ]
  },
  "9881": {
-  "value_bdt": 14830000.0,
-  "count": 20,
+  "value_bdt": 15710000.0,
+  "count": 22,
   "by_year": {
    "2026": {
-    "value_bdt": 14830000.0,
-    "count": 20
+    "value_bdt": 15710000.0,
+    "count": 22
    }
   },
   "by_nature": {
-   "Goods": 4,
-   "Services": 5
+   "Goods": 5,
+   "Services": 6
   },
   "top_vendors": [
    {
@@ -10720,7 +10720,7 @@
   "top_districts": [
    {
     "district": "Chuadanga",
-    "count": 20
+    "count": 22
    }
   ],
   "top_phrases": [
@@ -10742,7 +10742,7 @@
    },
    {
     "phrase": "Spare Parts",
-    "count": 5
+    "count": 6
    }
   ],
   "top_contracts": [
@@ -11050,6 +11050,42 @@
     "value_bdt": 250000.0,
     "contract_signing_date": "2026-11-22",
     "description": "Procurement of LT Insulator 1000 Pc & LT Bush 1000 Pc"
+   }
+  ]
+ },
+ "10238": {
+  "value_bdt": 3180000.0,
+  "count": 1,
+  "by_year": {
+   "2026": {
+    "value_bdt": 3180000.0,
+    "count": 1
+   }
+  },
+  "by_nature": {
+   "Works": 1
+  },
+  "top_vendors": [
+   {
+    "company": "M/S. S.H. Corporation",
+    "value_bdt": 3180000.0,
+    "count": 1
+   }
+  ],
+  "top_districts": [
+   {
+    "district": "Chattogram",
+    "count": 1
+   }
+  ],
+  "top_phrases": [],
+  "top_contracts": [
+   {
+    "package_ref": "36.01.1565.680.001.26-27",
+    "awarded_to": "M/S. S.H. Corporation",
+    "value_bdt": 3180000.0,
+    "contract_signing_date": "2026-12-07",
+    "description": "Execution of the Required Rubber Lining Works for the PA-2 plant and other Plants of this Factory for the next 01(One) Year."
    }
   ]
  }

@@ -602,11 +602,11 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Divisional Social",
+    "phrase": "Office Khulna",
     "count": 3
    },
    {
-    "phrase": "Office Khulna",
+    "phrase": "Divisional Social",
     "count": 3
    }
   ],
@@ -717,19 +717,11 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Mosquito Nets Thin Quilts",
-    "count": 4
-   },
-   {
     "phrase": "Thin Quilts Katha Prayer",
     "count": 4
    },
    {
-    "phrase": "Blankets Bed Sheets Pillows",
-    "count": 4
-   },
-   {
-    "phrase": "Bed Sheets Pillows Covers",
+    "phrase": "Curtains for Residents Living",
     "count": 4
    },
    {
@@ -741,11 +733,19 @@
     "count": 4
    },
    {
+    "phrase": "Blankets Bed Sheets Pillows",
+    "count": 4
+   },
+   {
     "phrase": "Nets Thin Quilts Katha",
     "count": 4
    },
    {
-    "phrase": "Curtains for Residents Living",
+    "phrase": "Mosquito Nets Thin Quilts",
+    "count": 4
+   },
+   {
+    "phrase": "Sheets Pillows Covers Mosquito",
     "count": 4
    }
   ],
@@ -832,6 +832,158 @@
     "value_bdt": 7750000.0,
     "contract_signing_date": "2026-11-23",
     "description": "Procurement of utensils for 19 centers"
+   }
+  ]
+ },
+ "10224": {
+  "value_bdt": 900000.0,
+  "count": 5,
+  "by_year": {
+   "2026": {
+    "value_bdt": 900000.0,
+    "count": 5
+   }
+  },
+  "by_nature": {},
+  "top_vendors": [
+   {
+    "company": "Molla Builders",
+    "value_bdt": 400000.0,
+    "count": 2
+   },
+   {
+    "company": "M/s. Sajib Construction",
+    "value_bdt": 200000.0,
+    "count": 1
+   },
+   {
+    "company": "M/S SANVI TRADERS",
+    "value_bdt": 150000.0,
+    "count": 1
+   },
+   {
+    "company": "M/S TASKIYA TRADERS",
+    "value_bdt": 150000.0,
+    "count": 1
+   }
+  ],
+  "top_districts": [
+   {
+    "district": "Faridpur",
+    "count": 5
+   }
+  ],
+  "top_phrases": [],
+  "top_contracts": [
+   {
+    "package_ref": "41.01.2900..035.000.07.001.26.245",
+    "awarded_to": "M/s. Sajib Construction",
+    "value_bdt": 200000.0,
+    "contract_signing_date": "2026-12-08",
+    "description": "Dress and Related Services 02"
+   },
+   {
+    "package_ref": "41.01.2900..035.000.07.001.26.243",
+    "awarded_to": "Molla Builders",
+    "value_bdt": 200000.0,
+    "contract_signing_date": "2026-12-08",
+    "description": "Furniture and related goods"
+   },
+   {
+    "package_ref": "41.01.2900..035.000.07.001.26.239",
+    "awarded_to": "Molla Builders",
+    "value_bdt": 200000.0,
+    "contract_signing_date": "2026-12-08",
+    "description": "Dress and Related Services 03"
+   },
+   {
+    "package_ref": "41.01.2900..035.000.07.001.26.244",
+    "awarded_to": "M/S SANVI TRADERS",
+    "value_bdt": 150000.0,
+    "contract_signing_date": "2026-12-08",
+    "description": "Educational Related Goods"
+   },
+   {
+    "package_ref": "41.01.2900..035.000.07.001.26.242",
+    "awarded_to": "M/S TASKIYA TRADERS",
+    "value_bdt": 150000.0,
+    "contract_signing_date": "2026-12-08",
+    "description": "Bedding related products"
+   }
+  ]
+ },
+ "10255": {
+  "value_bdt": 170000.0,
+  "count": 2,
+  "by_year": {
+   "2026": {
+    "value_bdt": 170000.0,
+    "count": 2
+   }
+  },
+  "by_nature": {},
+  "top_vendors": [
+   {
+    "company": "M/S. MAYAR DOYA CONSTRUCTION",
+    "value_bdt": 170000.0,
+    "count": 2
+   }
+  ],
+  "top_districts": [
+   {
+    "district": "Chuadanga",
+    "count": 2
+   }
+  ],
+  "top_phrases": [],
+  "top_contracts": [
+   {
+    "package_ref": "41.01.1800.000.000.16.0001.26.0",
+    "awarded_to": "M/S. MAYAR DOYA CONSTRUCTION",
+    "value_bdt": 100000.0,
+    "contract_signing_date": "2026-12-06",
+    "description": "Furniture Sofa T-table etc"
+   },
+   {
+    "package_ref": "41.01.1800.000.000.16.0001.26.00",
+    "awarded_to": "M/S. MAYAR DOYA CONSTRUCTION",
+    "value_bdt": 70000.0,
+    "contract_signing_date": "2026-12-06",
+    "description": "Fridge Electric Purifier Water Filter etc."
+   }
+  ]
+ },
+ "10257": {
+  "value_bdt": 90000.0,
+  "count": 1,
+  "by_year": {
+   "2026": {
+    "value_bdt": 90000.0,
+    "count": 1
+   }
+  },
+  "by_nature": {},
+  "top_vendors": [
+   {
+    "company": "M/S. MAYAR DOYA CONSTRUCTION",
+    "value_bdt": 90000.0,
+    "count": 1
+   }
+  ],
+  "top_districts": [
+   {
+    "district": "Chuadanga",
+    "count": 1
+   }
+  ],
+  "top_phrases": [],
+  "top_contracts": [
+   {
+    "package_ref": "41.01.1800.022.19.003.26.00",
+    "awarded_to": "M/S. MAYAR DOYA CONSTRUCTION",
+    "value_bdt": 90000.0,
+    "contract_signing_date": "2026-12-06",
+    "description": "Laptop"
    }
   ]
  }

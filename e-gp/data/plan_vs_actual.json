@@ -2,11 +2,11 @@
  "meta": {
   "plan_line_items": 750512,
   "plan_packages_with_estimate": 747363,
-  "contracts_scanned": 879484,
-  "matched_pairs": 120108,
+  "contracts_scanned": 880158,
+  "matched_pairs": 120109,
   "match_rate_of_plan": 0.1607,
-  "generic_refs_excluded": 4072,
-  "pairs_excluded_generic": 2549,
+  "generic_refs_excluded": 4074,
+  "pairs_excluded_generic": 2552,
   "pairs_excluded_sanity": 292
  },
  "award_vs_estimate": {
@@ -19,7 +19,7 @@
   "buckets": {
    "<70%": 2755,
    "70-85%": 7588,
-   "85-95%": 64359,
+   "85-95%": 64360,
    "95-100%": 36904,
    "100-115%": 7564,
    ">115%": 938
@@ -53,7 +53,7 @@
    "0.85": 1704,
    "0.86": 1096,
    "0.87": 1672,
-   "0.88": 2341,
+   "0.88": 2342,
    "0.89": 3726,
    "0.90": 23921,
    "0.91": 2271,
@@ -123,11 +123,11 @@
   }
  },
  "method_change": {
-  "unchanged": 119880,
+  "unchanged": 119881,
   "less_open_than_planned": 85,
   "more_open_than_planned": 143,
   "top_transitions": {
-   "OTM->OTM": 61082,
+   "OTM->OTM": 61083,
    "LTM->LTM": 55376,
    "RFQU->RFQU": 2083,
    "OSTETM->OSTETM": 934,
@@ -543,20 +543,20 @@
     "share_at_10pct_below": 0.1507
    },
    {
-    "ministry": "Ministry of Energy, Power and Mineral Resources",
-    "matched_pairs": 1744,
-    "median_ratio": 0.8911,
-    "iqr": 0.1356,
-    "share_above_115": 0.0161,
-    "share_at_10pct_below": 0.1101
-   },
-   {
     "ministry": "Ministry of Communications",
     "matched_pairs": 875,
     "median_ratio": 0.8445,
     "iqr": 0.2691,
     "share_above_115": 0.016,
     "share_at_10pct_below": 0.024
+   },
+   {
+    "ministry": "Ministry of Energy, Power and Mineral Resources",
+    "matched_pairs": 1745,
+    "median_ratio": 0.8911,
+    "iqr": 0.1353,
+    "share_above_115": 0.016,
+    "share_at_10pct_below": 0.11
    },
    {
     "ministry": "Ministry of Agriculture",
@@ -738,7 +738,7 @@
    },
    {
     "year": "2026",
-    "matched_pairs": 11761,
+    "matched_pairs": 11762,
     "median_ratio": 0.9429,
     "iqr": 0.0522,
     "share_above_115": 0.0017,
@@ -764,11 +764,11 @@
    },
    {
     "era": "Elected Government (2026–)",
-    "matched_pairs": 9343,
+    "matched_pairs": 9344,
     "median_ratio": 0.9444,
     "iqr": 0.0551,
     "share_above_115": 0.0017,
-    "share_at_10pct_below": 0.0541
+    "share_at_10pct_below": 0.054
    }
   ],
   "min_pairs_for_ministry": 30

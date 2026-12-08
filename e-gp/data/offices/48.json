@@ -1,27 +1,33 @@
 {
  "9848": {
-  "value_bdt": 9740000.0,
-  "count": 1,
+  "value_bdt": 19340000.0,
+  "count": 2,
   "by_year": {
    "2026": {
-    "value_bdt": 9740000.0,
-    "count": 1
+    "value_bdt": 19340000.0,
+    "count": 2
    }
   },
   "by_nature": {
-   "Services": 1
+   "Services": 1,
+   "Goods": 1
   },
   "top_vendors": [
    {
     "company": "Didarul Alam",
     "value_bdt": 9740000.0,
     "count": 1
+   },
+   {
+    "company": "STHAPOTTIK",
+    "value_bdt": 9600000.0,
+    "count": 1
    }
   ],
   "top_districts": [
    {
     "district": "Dhaka",
-    "count": 1
+    "count": 2
    }
   ],
   "top_phrases": [],
@@ -32,6 +38,13 @@
     "value_bdt": 9740000.0,
     "contract_signing_date": "2026-09-20",
     "description": "Financial Management Specialist"
+   },
+   {
+    "package_ref": "82.00.0000.000.064.07.0003.26-48",
+    "awarded_to": "STHAPOTTIK",
+    "value_bdt": 9600000.0,
+    "contract_signing_date": "2026-12-06",
+    "description": "Procurement of Furniture along with Beautification of PMCU Office"
    }
   ]
  }
