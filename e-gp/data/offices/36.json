@@ -635,31 +635,50 @@
   ]
  },
  "9935": {
-  "value_bdt": 9910000.0,
-  "count": 1,
+  "value_bdt": 23320000.0,
+  "count": 5,
   "by_year": {
    "2026": {
-    "value_bdt": 9910000.0,
-    "count": 1
+    "value_bdt": 23320000.0,
+    "count": 5
    }
   },
   "by_nature": {
-   "Services": 1
+   "Services": 1,
+   "Goods": 4
   },
   "top_vendors": [
    {
     "company": "Arham Enterprise",
-    "value_bdt": 9910000.0,
-    "count": 1
+    "value_bdt": 14020000.0,
+    "count": 3
+   },
+   {
+    "company": "M/S Kamol Trade International",
+    "value_bdt": 9300000.0,
+    "count": 2
    }
   ],
   "top_districts": [
    {
     "district": "Dhaka",
-    "count": 1
+    "count": 5
    }
   ],
-  "top_phrases": [],
+  "top_phrases": [
+   {
+    "phrase": "Trade Related Goods",
+    "count": 3
+   },
+   {
+    "phrase": "Machineries Equipment",
+    "count": 4
+   },
+   {
+    "phrase": "Related Goods",
+    "count": 4
+   }
+  ],
   "top_contracts": [
    {
     "package_ref": "41.01.0000.103.99.002.26.48",
@@ -667,6 +686,34 @@
     "value_bdt": 9910000.0,
     "contract_signing_date": "2026-10-11",
     "description": "Procurement of Hiring Transport (Contractual)"
+   },
+   {
+    "package_ref": "41.01.0000.103.99.002.26.168",
+    "awarded_to": "M/S Kamol Trade International",
+    "value_bdt": 7000000.0,
+    "contract_signing_date": "2026-12-08",
+    "description": "Purchase of Machineries & Equipment for Digital Marketing for Freelancing Data Science Analytics & Big Data 3D Animation and Product Visualization Trade Related"
+   },
+   {
+    "package_ref": "41.01.0000.103.99.002.26.169",
+    "awarded_to": "Arham Enterprise",
+    "value_bdt": 2450000.0,
+    "contract_signing_date": "2026-12-08",
+    "description": "Purchase of Machineries & Equipment for Industrial Automation Trade Related Goods"
+   },
+   {
+    "package_ref": "41.01.0000.103.99.002.26.158",
+    "awarded_to": "M/S Kamol Trade International",
+    "value_bdt": 2300000.0,
+    "contract_signing_date": "2026-12-08",
+    "description": "Purchase of Machineries & Equipment for Advance Sewing Machine Operation Trade Related Goods"
+   },
+   {
+    "package_ref": "41.01.0000.103.99.002.26.163",
+    "awarded_to": "Arham Enterprise",
+    "value_bdt": 1660000.0,
+    "contract_signing_date": "2026-12-08",
+    "description": "Purchase of Machineries & Equipment for Office Equipment (Photocopier Digital Smart Board Multimedia Projector with Screen) Related Goods"
    }
   ]
  },
@@ -717,15 +764,11 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Thin Quilts Katha Prayer",
+    "phrase": "Mosquito Nets Thin Quilts",
     "count": 4
    },
    {
-    "phrase": "Curtains for Residents Living",
-    "count": 4
-   },
-   {
-    "phrase": "Mattresses Blankets Bed Sheets",
+    "phrase": "Covers Mosquito Nets Thin",
     "count": 4
    },
    {
@@ -733,7 +776,7 @@
     "count": 4
    },
    {
-    "phrase": "Blankets Bed Sheets Pillows",
+    "phrase": "Thin Quilts Katha Prayer",
     "count": 4
    },
    {
@@ -741,11 +784,15 @@
     "count": 4
    },
    {
-    "phrase": "Mosquito Nets Thin Quilts",
+    "phrase": "Sheets Pillows Covers Mosquito",
     "count": 4
    },
    {
-    "phrase": "Sheets Pillows Covers Mosquito",
+    "phrase": "Curtains for Residents Living",
+    "count": 4
+   },
+   {
+    "phrase": "Quilts Katha Prayer Mats",
     "count": 4
    }
   ],

@@ -379,19 +379,7 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Office Stationary Item Size",
-    "count": 8
-   },
-   {
-    "phrase": "Sheets Ream Offset Paper",
-    "count": 8
-   },
-   {
-    "phrase": "Stationary Item Size Gm",
-    "count": 8
-   },
-   {
-    "phrase": "Item Size Gm Sheets",
+    "phrase": "Size Gm Sheets Ream",
     "count": 8
    },
    {
@@ -399,7 +387,19 @@
     "count": 8
    },
    {
-    "phrase": "Size Gm Sheets Ream",
+    "phrase": "Sheets Ream Offset Paper",
+    "count": 8
+   },
+   {
+    "phrase": "Office Stationary Item Size",
+    "count": 8
+   },
+   {
+    "phrase": "Item Size Gm Sheets",
+    "count": 8
+   },
+   {
+    "phrase": "Stationary Item Size Gm",
     "count": 8
    },
    {
@@ -407,7 +407,7 @@
     "count": 7
    },
    {
-    "phrase": "Laser Printers Ink-jet Printers",
+    "phrase": "Type Copy Paper Basic",
     "count": 4
    }
   ],
@@ -4125,12 +4125,12 @@
   ]
  },
  "8809": {
-  "value_bdt": 3950000.0,
-  "count": 3,
+  "value_bdt": 4150000.0,
+  "count": 4,
   "by_year": {
    "2026": {
-    "value_bdt": 3950000.0,
-    "count": 3
+    "value_bdt": 4150000.0,
+    "count": 4
    }
   },
   "by_nature": {
@@ -4151,12 +4151,17 @@
     "company": "M/S Sojib Enterprise",
     "value_bdt": 690000.0,
     "count": 1
+   },
+   {
+    "company": "UNITED PRINTING & PACKAGING ACCESSORIES",
+    "value_bdt": 200000.0,
+    "count": 1
    }
   ],
   "top_districts": [
    {
     "district": "Dhaka",
-    "count": 3
+    "count": 4
    }
   ],
   "top_phrases": [],
@@ -4181,6 +4186,13 @@
     "value_bdt": 690000.0,
     "contract_signing_date": "2026-06-16",
     "description": "Purchase of Advertising and Promotional Materials"
+   },
+   {
+    "package_ref": "52.01.0000.716.07.004.26.748",
+    "awarded_to": "UNITED PRINTING & PACKAGING ACCESSORIES",
+    "value_bdt": 200000.0,
+    "contract_signing_date": "2026-12-08",
+    "description": "Purchase of Survey training manual report printing and binding"
    }
   ]
  },
