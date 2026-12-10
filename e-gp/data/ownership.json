@@ -1,8 +1,8 @@
 {
  "meta": {
-  "vendors_sampled": 20125,
-  "vendors_with_owner_data": 8472,
-  "vendors_with_tenderer_id": 8661,
+  "vendors_sampled": 20128,
+  "vendors_with_owner_data": 8475,
+  "vendors_with_tenderer_id": 8664,
   "owner_data_coverage": 0.421
  },
  "shared_owner_groups": [
@@ -1387,6 +1387,33 @@
    "distinct_companies": 4
   },
   {
+   "owner_key": "mosammat saheda begum",
+   "companies": [
+    {
+     "company": "Shaikat Enterprise",
+     "tenderer_id": "1007472",
+     "owner_name_as_shown": "Mosammat Saheda Begum",
+     "designation": "Proprietor",
+     "ownership_pct": "100.00"
+    },
+    {
+     "company": "SE-NCL JV",
+     "tenderer_id": "1214621",
+     "owner_name_as_shown": "Mosammat Saheda Begum",
+     "designation": "Proprietor",
+     "ownership_pct": "100.00"
+    },
+    {
+     "company": "shaikat Enterprise (Pvt.) Ltd.",
+     "tenderer_id": "1246163",
+     "owner_name_as_shown": "Mosammat Saheda Begum",
+     "designation": "Managing Director",
+     "ownership_pct": "35.00"
+    }
+   ],
+   "distinct_companies": 3
+  },
+  {
    "owner_key": "iftekharul islam al-amin",
    "companies": [
     {
@@ -2313,26 +2340,6 @@
      "owner_name_as_shown": "Md. Khalid Hussain Khan",
      "designation": "Managing Director",
      "ownership_pct": "60.00"
-    }
-   ],
-   "distinct_companies": 2
-  },
-  {
-   "owner_key": "mosammat saheda begum",
-   "companies": [
-    {
-     "company": "Shaikat Enterprise",
-     "tenderer_id": "1007472",
-     "owner_name_as_shown": "Mosammat Saheda Begum",
-     "designation": "Proprietor",
-     "ownership_pct": "100.00"
-    },
-    {
-     "company": "SE-NCL JV",
-     "tenderer_id": "1214621",
-     "owner_name_as_shown": "Mosammat Saheda Begum",
-     "designation": "Proprietor",
-     "ownership_pct": "100.00"
     }
    ],
    "distinct_companies": 2
@@ -3993,6 +4000,26 @@
      "owner_name_as_shown": "Syed Mohammed Main Uddin",
      "designation": "Proprietor",
      "ownership_pct": "100.00"
+    }
+   ],
+   "distinct_companies": 2
+  },
+  {
+   "owner_key": "bilal hossain saikat",
+   "companies": [
+    {
+     "company": "M/S M.S TRADERS",
+     "tenderer_id": "1170932",
+     "owner_name_as_shown": "BILAL HOSSAIN SAIKAT",
+     "designation": "Proprietor",
+     "ownership_pct": "100.00"
+    },
+    {
+     "company": "shaikat Enterprise (Pvt.) Ltd.",
+     "tenderer_id": "1246163",
+     "owner_name_as_shown": "BILAL HOSSAIN SAIKAT",
+     "designation": "Director",
+     "ownership_pct": "15.00"
     }
    ],
    "distinct_companies": 2

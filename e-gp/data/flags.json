@@ -1,12 +1,12 @@
 {
  "meta": {
-  "generated_at": "2026-12-09T05:20:53.693014+00:00",
-  "contracts_scanned": 880281,
+  "generated_at": "2026-12-10T10:23:31.952764+00:00",
+  "contracts_scanned": 880533,
   "debarment_records": 1029,
-  "flag_count": 1987,
+  "flag_count": 1988,
   "by_type": {
    "active_debarment_violation": 249,
-   "post_debarment_award": 1738
+   "post_debarment_award": 1739
   },
   "value_at_risk_bdt_active_violations": 703400000.0,
   "company_names_excluded_as_generic": 347,
@@ -6013,6 +6013,25 @@
    "debarment_reason": "You have participated in the e-GP Tender ID No.66691 of Executive Engineer's Office, LGED, Munshiganj and submitted the work experience certificate from the office of Upazila Engineer, LGED, Tongibari, Munshiganj [Memo No. LGED/UE/Tong/Munshi/2015/170, Date : 07/05/2015 and LGED/UE/Tong/Munshi/2015/171, Date : 07/05/2015 ]. But submitted this documents are not issued by the concerned office. So, it is treated as fradulent practice as per Regulation 127(3) & 127(4) of PPR-2008 and ITT Clause No.3.2. So please submit your clarififation why not recommend to higher officials to debar against your company.",
    "debarment_scope": "Unspecified",
    "era": "Awami League (2009–2024)"
+  },
+  {
+   "flag_type": "post_debarment_award",
+   "severity": "low",
+   "company": "Eastern Printing & Packaging",
+   "company_key": "eastern printing & packaging",
+   "tender_id": "1366775",
+   "pkg_lot_id": "2236257",
+   "procuring_entity": "Common Service Department, Head Office.",
+   "ministry": "Ministry of Finance",
+   "district": "Dhaka",
+   "contract_signing_date": "2026-12-09",
+   "value_bdt": 1000000.0,
+   "debar_start": "02-Jun-2026",
+   "debar_end": "01-Nov-2026",
+   "debarred_by": "PE Office Name: Maternal Neonatal Child & Adolescent Health (MNC & AH , OP) , DGHS ;",
+   "debarment_reason": "According to the procurement (PPA 2006 and PPR 2008) and Financial rules and regulations this tenderer will be debarred for 2 years.",
+   "debarment_scope": "Unspecified",
+   "era": "Elected Government (2026–)"
   },
   {
    "flag_type": "post_debarment_award",
