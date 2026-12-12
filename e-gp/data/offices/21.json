@@ -1245,11 +1245,11 @@
     "count": 6
    },
    {
-    "phrase": "Repair Painting",
+    "phrase": "External Repair",
     "count": 5
    },
    {
-    "phrase": "External Repair",
+    "phrase": "Repair Painting",
     "count": 5
    }
   ],
@@ -4178,11 +4178,11 @@
     "count": 4
    },
    {
-    "phrase": "Steel Window Along",
+    "phrase": "Window Along Repair-painting",
     "count": 3
    },
    {
-    "phrase": "Window Along Repair-painting",
+    "phrase": "Steel Window Along",
     "count": 3
    },
    {
@@ -4820,11 +4820,11 @@
     "count": 3
    },
    {
-    "phrase": "Water Distribution Network Group",
+    "phrase": "Treated Water Distribution Network",
     "count": 3
    },
    {
-    "phrase": "Treated Water Distribution Network",
+    "phrase": "Distribution Network Group Patuakhali",
     "count": 3
    }
   ],
@@ -4937,15 +4937,15 @@
     "count": 3
    },
    {
-    "phrase": "Carpeting Plot Sector Karnaphuli",
-    "count": 3
-   },
-   {
     "phrase": "Bituminous Carpeting Plot Sector",
     "count": 3
    },
    {
-    "phrase": "Dense Bituminous Carpeting Plot",
+    "phrase": "Carpeting Plot Sector Karnaphuli",
+    "count": 3
+   },
+   {
+    "phrase": "Road Dense Bituminous Carpeting",
     "count": 3
    }
   ],
@@ -6276,6 +6276,40 @@
     "value_bdt": 230000.0,
     "contract_signing_date": "2026-11-24",
     "description": "Supply fabrication and installation of 02 nos light box sign board for Commercial Complex at Adamjee EPZ."
+   }
+  ]
+ },
+ "10279": {
+  "value_bdt": 500000.0,
+  "count": 1,
+  "by_year": {
+   "2026": {
+    "value_bdt": 500000.0,
+    "count": 1
+   }
+  },
+  "by_nature": {},
+  "top_vendors": [
+   {
+    "company": "HRS CORPORATION",
+    "value_bdt": 500000.0,
+    "count": 1
+   }
+  ],
+  "top_districts": [
+   {
+    "district": "Dhaka",
+    "count": 1
+   }
+  ],
+  "top_phrases": [],
+  "top_contracts": [
+   {
+    "package_ref": "03.15.2680.000.210.07.0002.26-",
+    "awarded_to": "HRS CORPORATION",
+    "value_bdt": 500000.0,
+    "contract_signing_date": "2026-12-10",
+    "description": "Supply of Business Cards ID Cards Auto Seals Card Holders Meeting Pads and Other Related Items for Invest Bangladesh Authority"
    }
   ]
  }
