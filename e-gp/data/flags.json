@@ -1,12 +1,12 @@
 {
  "meta": {
-  "generated_at": "2026-12-12T11:29:25.323170+00:00",
-  "contracts_scanned": 880616,
+  "generated_at": "2026-12-13T09:47:53.065657+00:00",
+  "contracts_scanned": 880686,
   "debarment_records": 1029,
-  "flag_count": 1988,
+  "flag_count": 1989,
   "by_type": {
    "active_debarment_violation": 249,
-   "post_debarment_award": 1739
+   "post_debarment_award": 1740
   },
   "value_at_risk_bdt_active_violations": 703400000.0,
   "company_names_excluded_as_generic": 347,
@@ -14614,6 +14614,25 @@
    "district": "Cox's Bazar",
    "contract_signing_date": "2026-12-08",
    "value_bdt": 280000.0,
+   "debar_start": "20-Jun-2025",
+   "debar_end": "26-Sep-2025",
+   "debarred_by": "e-GP Portal",
+   "debarment_reason": "At Tender ID-827288 IRIDP-3/COX/DW-50 of LGED Coxs Bazar you M/S Mohammadia Construction submitted a payment certificate of South Naval Garrission CTG as an AACT certificate and a completion certificate of South Naval Garrission CTG as a Specific Experience certificate . TEC sent the certificates for verification to the issuing office . But in reply The Lt Cdr BN GE Navy South Ctg stated that the certificates are False by memo no6001/3/59/E-6 date 16/07/23 enclosed. As per Clause 127 its an Fraudulent Practice. Please give your clarification about those certificates.",
+   "debarment_scope": "Nationwide (e-GP Portal)",
+   "era": "Elected Government (2026–)"
+  },
+  {
+   "flag_type": "post_debarment_award",
+   "severity": "high",
+   "company": "M/S Mohammadia Construction",
+   "company_key": "mohammadia construction",
+   "tender_id": "1388233",
+   "pkg_lot_id": "2274651",
+   "procuring_entity": "Cox's Bazar PWD Division",
+   "ministry": "Ministry of Housing and Public Works",
+   "district": "Cox's Bazar",
+   "contract_signing_date": "2026-12-13",
+   "value_bdt": 300000.0,
    "debar_start": "20-Jun-2025",
    "debar_end": "26-Sep-2025",
    "debarred_by": "e-GP Portal",
