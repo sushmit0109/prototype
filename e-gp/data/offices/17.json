@@ -479,19 +479,15 @@
     "count": 3
    },
    {
-    "phrase": "Hr Effluent Treatment Plant",
-    "count": 3
-   },
-   {
-    "phrase": "Treatment Plant Handloom Service",
-    "count": 3
-   },
-   {
-    "phrase": "Effluent Treatment Plant Handloom",
-    "count": 3
-   },
-   {
     "phrase": "Plant Handloom Service Center",
+    "count": 3
+   },
+   {
+    "phrase": "Construction Supplying Installing Testing",
+    "count": 3
+   },
+   {
+    "phrase": "Hr Effluent Treatment Plant",
     "count": 3
    },
    {
@@ -499,7 +495,11 @@
     "count": 3
    },
    {
-    "phrase": "Construction Supplying Installing Testing",
+    "phrase": "Effluent Treatment Plant Handloom",
+    "count": 3
+   },
+   {
+    "phrase": "Treatment Plant Handloom Service",
     "count": 3
    }
   ],
@@ -2030,28 +2030,34 @@
   ]
  },
  "9046": {
-  "value_bdt": 2530000.0,
-  "count": 1,
+  "value_bdt": 3420000.0,
+  "count": 2,
   "by_year": {
    "2026": {
-    "value_bdt": 2530000.0,
-    "count": 1
+    "value_bdt": 3420000.0,
+    "count": 2
    }
   },
   "by_nature": {
-   "Works": 1
+   "Works": 1,
+   "Goods": 1
   },
   "top_vendors": [
    {
     "company": "M/S TALUKDER ENGINEERING AND NETWORK REMITTANCE SERVICE",
     "value_bdt": 2530000.0,
     "count": 1
+   },
+   {
+    "company": "Shaan Communication",
+    "value_bdt": 890000.0,
+    "count": 1
    }
   ],
   "top_districts": [
    {
     "district": "Norshingdi",
-    "count": 1
+    "count": 2
    }
   ],
   "top_phrases": [],
@@ -2062,6 +2068,13 @@
     "value_bdt": 2530000.0,
     "contract_signing_date": "2026-06-07",
     "description": "Supplying fitting and Removing of Existing roof sheet and Refitting of New profile sheet works at Cloth processing Center Madhabdi Narsingdi."
+   },
+   {
+    "package_ref": "24.05.0000.536.07.001.19",
+    "awarded_to": "Shaan Communication",
+    "value_bdt": 890000.0,
+    "contract_signing_date": "2026-12-15",
+    "description": "Supply Installation and Testing & Commissioning of Fabric Inspection and Rolling Machine etc."
    }
   ]
  },

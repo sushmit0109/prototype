@@ -82,11 +82,11 @@
     "count": 4
    },
    {
-    "phrase": "Commissionerate Including Division",
+    "phrase": "Circle and Others",
     "count": 5
    },
    {
-    "phrase": "Circle and Others",
+    "phrase": "Commissionerate Including Division",
     "count": 5
    },
    {
@@ -938,11 +938,11 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Sadharan Bima Corporation Head",
+    "phrase": "Bima Corporation Head Office",
     "count": 4
    },
    {
-    "phrase": "Bima Corporation Head Office",
+    "phrase": "Sadharan Bima Corporation Head",
     "count": 4
    },
    {
@@ -1091,15 +1091,19 @@
     "count": 20
    },
    {
-    "phrase": "Related Services for Core",
-    "count": 9
-   },
-   {
     "phrase": "Services for Core Banking",
     "count": 9
    },
    {
+    "phrase": "Related Services for Core",
+    "count": 9
+   },
+   {
     "phrase": "Supply Installation Commissioning Implementation",
+    "count": 8
+   },
+   {
+    "phrase": "Solution Rajshahi Krishi Unnayan",
     "count": 8
    },
    {
@@ -1108,10 +1112,6 @@
    },
    {
     "phrase": "Core Banking Solution Rajshahi",
-    "count": 8
-   },
-   {
-    "phrase": "Solution Rajshahi Krishi Unnayan",
     "count": 8
    },
    {
@@ -1286,7 +1286,7 @@
     "count": 21
    },
    {
-    "phrase": "Cheque Books Leaf Book",
+    "phrase": "Savings Cheque Books Leaf",
     "count": 6
    },
    {
@@ -1294,11 +1294,15 @@
     "count": 6
    },
    {
-    "phrase": "Non Savings Cheque Books",
+    "phrase": "Current Cheque Books Leaf",
     "count": 6
    },
    {
-    "phrase": "Leaf Book and Non",
+    "phrase": "Cheque Books Leaf Book",
+    "count": 6
+   },
+   {
+    "phrase": "Non Savings Cheque Books",
     "count": 6
    },
    {
@@ -1306,11 +1310,7 @@
     "count": 6
    },
    {
-    "phrase": "Current Cheque Books Leaf",
-    "count": 6
-   },
-   {
-    "phrase": "Savings Cheque Books Leaf",
+    "phrase": "Leaf Book and Non",
     "count": 6
    }
   ],
@@ -1848,15 +1848,23 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Securities and Exchange Commission",
-    "count": 19
-   },
-   {
     "phrase": "Bangladesh Securities and Exchange",
     "count": 19
    },
    {
-    "phrase": "Report English Annual Report",
+    "phrase": "Securities and Exchange Commission",
+    "count": 19
+   },
+   {
+    "phrase": "Annual Report Bengali Quarterly",
+    "count": 3
+   },
+   {
+    "phrase": "Bengali for Bangladesh Securities",
+    "count": 3
+   },
+   {
+    "phrase": "Annual Report English Annual",
     "count": 3
    },
    {
@@ -1868,15 +1876,7 @@
     "count": 3
    },
    {
-    "phrase": "Annual Report English Annual",
-    "count": 3
-   },
-   {
     "phrase": "English Annual Report Bengali",
-    "count": 3
-   },
-   {
-    "phrase": "Annual Report Bengali Quarterly",
     "count": 3
    }
   ],
@@ -2563,11 +2563,11 @@
     "count": 4
    },
    {
-    "phrase": "Desk Calendar",
+    "phrase": "Wall Calendar",
     "count": 3
    },
    {
-    "phrase": "Wall Calendar",
+    "phrase": "Desk Calendar",
     "count": 3
    },
    {
@@ -2796,11 +2796,11 @@
     "count": 3
    },
    {
-    "phrase": "Related Services",
+    "phrase": "Different Branches",
     "count": 3
    },
    {
-    "phrase": "Different Branches",
+    "phrase": "Related Services",
     "count": 3
    }
   ],
@@ -2889,8 +2889,8 @@
   ]
  },
  "3536": {
-  "value_bdt": 40020000.0,
-  "count": 15,
+  "value_bdt": 43350000.0,
+  "count": 16,
   "by_year": {
    "2019": {
     "value_bdt": 3430000.0,
@@ -2905,12 +2905,12 @@
     "count": 1
    },
    "2026": {
-    "value_bdt": 30600000.0,
-    "count": 10
+    "value_bdt": 33930000.0,
+    "count": 11
    }
   },
   "by_nature": {
-   "Goods": 12
+   "Goods": 13
   },
   "top_vendors": [
    {
@@ -2942,7 +2942,7 @@
   "top_districts": [
    {
     "district": "Dhaka",
-    "count": 15
+    "count": 16
    }
   ],
   "top_phrases": [
@@ -2982,18 +2982,18 @@
     "description": "Supply Installation and Commissioning of Networking Equipment for the Microcredit Regulatory Authority including Wi-Fi Access Points and Network Switches."
    },
    {
+    "package_ref": "53.04.0000.000.002.07.0005.26.2121",
+    "awarded_to": "Capital Electric and Engineering",
+    "value_bdt": 3330000.0,
+    "contract_signing_date": "2026-12-15",
+    "description": "Procurement of Printing Binding and supply of different souvenir of MRA. This lot consists of: 1. Wall calendar nos 40000 2. Packet of wall calendar nos 7000 3."
+   },
+   {
     "package_ref": "53.04.0000.000.002.07.0005.26.351",
     "awarded_to": "THE BANGLADESH TRADE WAY CORPORATION",
     "value_bdt": 3170000.0,
     "contract_signing_date": "2026-05-06",
     "description": "Supply of Various Office Stationery Items for the Microcredit Regulatory Authority."
-   },
-   {
-    "package_ref": "mra/e-GP/2020-1",
-    "awarded_to": "DURBER TRADE INTERNATIONAL",
-    "value_bdt": 3010000.0,
-    "contract_signing_date": "2020-12-24",
-    "description": "Procurement of Video conferencing Licenced windows and other Equipment"
    }
   ]
  },
@@ -3494,7 +3494,7 @@
     "count": 4
    },
    {
-    "phrase": "Note Book",
+    "phrase": "Print Color",
     "count": 3
    }
   ],
@@ -4153,11 +4153,11 @@
     "count": 5
    },
    {
-    "phrase": "Branches Booth Sub Branch",
+    "phrase": "Office Branches Booth Sub",
     "count": 4
    },
    {
-    "phrase": "Office Branches Booth Sub",
+    "phrase": "Branches Booth Sub Branch",
     "count": 4
    }
   ],
@@ -4337,8 +4337,8 @@
   ]
  },
  "4719": {
-  "value_bdt": 135780000.0,
-  "count": 11,
+  "value_bdt": 166880000.0,
+  "count": 13,
   "by_year": {
    "2021": {
     "value_bdt": 15880000.0,
@@ -4361,17 +4361,22 @@
     "count": 2
    },
    "2026": {
-    "value_bdt": 56380000.0,
-    "count": 4
+    "value_bdt": 87480000.0,
+    "count": 6
    }
   },
   "by_nature": {
-   "Goods": 10
+   "Goods": 11
   },
   "top_vendors": [
    {
     "company": "HUMAYUN PRINTING AND PACKAGING",
     "value_bdt": 33320000.0,
+    "count": 1
+   },
+   {
+    "company": "Intact Source",
+    "value_bdt": 27160000.0,
     "count": 1
    },
    {
@@ -4388,27 +4393,26 @@
     "company": "Lark Hi-Tech Limited",
     "value_bdt": 18840000.0,
     "count": 2
-   },
-   {
-    "company": "Print Age Limited",
-    "value_bdt": 15880000.0,
-    "count": 1
    }
   ],
   "top_districts": [
    {
     "district": "Dhaka",
-    "count": 11
+    "count": 13
    }
   ],
   "top_phrases": [
+   {
+    "phrase": "Printing and Supplying",
+    "count": 3
+   },
    {
     "phrase": "Lac Wall Calendars",
     "count": 3
    },
    {
-    "phrase": "Printing and Supplying",
-    "count": 3
+    "phrase": "Sonali Bank",
+    "count": 4
    },
    {
     "phrase": "Twenty Thousand",
@@ -4422,6 +4426,13 @@
     "value_bdt": 33320000.0,
     "contract_signing_date": "2026-11-23",
     "description": "Printing and supplying of 1100000 (Eleven Lac) wall calendars and 20000 (Twenty Thousand) pieces of Envelopes."
+   },
+   {
+    "package_ref": "2026/181",
+    "awarded_to": "Intact Source",
+    "value_bdt": 27160000.0,
+    "contract_signing_date": "2026-12-15",
+    "description": "Procurement of Blanket for Sonali Bank PLC."
    },
    {
     "package_ref": "Calendar-2024/01",
@@ -4443,13 +4454,6 @@
     "value_bdt": 18000000.0,
     "contract_signing_date": "2026-08-10",
     "description": "Procurement of 10 (ten) Note Sorting machines"
-   },
-   {
-    "package_ref": "Calendar-2022-1",
-    "awarded_to": "Print Age Limited",
-    "value_bdt": 15880000.0,
-    "contract_signing_date": "2021-12-02",
-    "description": "700000 PCS CALENDAR PRINTING AND SUPPLY FOR SONALI BANK LIMITED"
    }
   ]
  },
@@ -4969,11 +4973,11 @@
     "count": 8
    },
    {
-    "phrase": "Building Purana Paltan Dhaka",
+    "phrase": "Head Office Building Purana",
     "count": 8
    },
    {
-    "phrase": "Head Office Building Purana",
+    "phrase": "Building Purana Paltan Dhaka",
     "count": 8
    },
    {
@@ -5098,11 +5102,11 @@
     "count": 5
    },
    {
-    "phrase": "Dedicated Data Connectivity Between",
+    "phrase": "Data Connectivity Between Data",
     "count": 3
    },
    {
-    "phrase": "Data Connectivity Between Data",
+    "phrase": "Dedicated Data Connectivity Between",
     "count": 3
    },
    {
@@ -5223,11 +5227,11 @@
     "count": 7
    },
    {
-    "phrase": "Personal Computer for Several",
+    "phrase": "Computer for Several Branches",
     "count": 3
    },
    {
-    "phrase": "Computer for Several Branches",
+    "phrase": "Personal Computer for Several",
     "count": 3
    },
    {
@@ -5243,7 +5247,7 @@
     "count": 3
    },
    {
-    "phrase": "Supply Installation Commissioning",
+    "phrase": "Money Counting Machines",
     "count": 3
    }
   ],
@@ -5340,11 +5344,11 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Commissioning for Janata Bank",
+    "phrase": "Installation Commissioning for Janata",
     "count": 18
    },
    {
-    "phrase": "Installation Commissioning for Janata",
+    "phrase": "Commissioning for Janata Bank",
     "count": 18
    },
    {
@@ -5352,11 +5356,11 @@
     "count": 16
    },
    {
-    "phrase": "Janata Bank Limited Following",
+    "phrase": "Limited Following Open Tendering",
     "count": 8
    },
    {
-    "phrase": "Limited Following Open Tendering",
+    "phrase": "Janata Bank Limited Following",
     "count": 8
    },
    {
@@ -5364,11 +5368,11 @@
     "count": 8
    },
    {
-    "phrase": "Janata Bank Following Open",
+    "phrase": "Bank Following Open Tendering",
     "count": 5
    },
    {
-    "phrase": "Bank Following Open Tendering",
+    "phrase": "Janata Bank Following Open",
     "count": 5
    }
   ],
@@ -5474,11 +5478,11 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Bangladesh Krishi Bank Chattogram",
+    "phrase": "Krishi Bank Chattogram Division",
     "count": 10
    },
    {
-    "phrase": "Krishi Bank Chattogram Division",
+    "phrase": "Bangladesh Krishi Bank Chattogram",
     "count": 10
    },
    {
@@ -6524,11 +6528,11 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Krishi Bank Khulna Division",
+    "phrase": "Bangladesh Krishi Bank Khulna",
     "count": 4
    },
    {
-    "phrase": "Bangladesh Krishi Bank Khulna",
+    "phrase": "Krishi Bank Khulna Division",
     "count": 4
    },
    {
@@ -6702,11 +6706,11 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Bangladesh Krishi Bank Sylhet",
+    "phrase": "Krishi Bank Sylhet Division",
     "count": 7
    },
    {
-    "phrase": "Krishi Bank Sylhet Division",
+    "phrase": "Bangladesh Krishi Bank Sylhet",
     "count": 7
    },
    {
@@ -7003,11 +7007,11 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Probashi Kallyan Bank",
+    "phrase": "Supply Installation Commissioning",
     "count": 5
    },
    {
-    "phrase": "Supply Installation Commissioning",
+    "phrase": "Probashi Kallyan Bank",
     "count": 5
    }
   ],
@@ -7105,11 +7109,11 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Krishi Bank Dhaka Division",
+    "phrase": "Bangladesh Krishi Bank Dhaka",
     "count": 7
    },
    {
-    "phrase": "Bangladesh Krishi Bank Dhaka",
+    "phrase": "Krishi Bank Dhaka Division",
     "count": 7
    },
    {
@@ -7117,11 +7121,11 @@
     "count": 4
    },
    {
-    "phrase": "Offices Bangladesh Krishi Bank",
+    "phrase": "Branches and Offices Bangladesh",
     "count": 3
    },
    {
-    "phrase": "Branches and Offices Bangladesh",
+    "phrase": "Offices Bangladesh Krishi Bank",
     "count": 3
    },
    {
@@ -7429,15 +7433,15 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Bangladesh Krishi Bank Divisional",
-    "count": 4
-   },
-   {
     "phrase": "Krishi Bank Divisional Office",
     "count": 4
    },
    {
     "phrase": "Bank Divisional Office Kushtia",
+    "count": 4
+   },
+   {
+    "phrase": "Bangladesh Krishi Bank Divisional",
     "count": 4
    },
    {
@@ -7849,11 +7853,11 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Janata Bank Divisional Office",
+    "phrase": "Bank Divisional Office Cumilla",
     "count": 5
    },
    {
-    "phrase": "Bank Divisional Office Cumilla",
+    "phrase": "Janata Bank Divisional Office",
     "count": 5
    },
    {
@@ -7956,11 +7960,11 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Bank Divisional Office Rangpur",
+    "phrase": "Janata Bank Divisional Office",
     "count": 4
    },
    {
-    "phrase": "Janata Bank Divisional Office",
+    "phrase": "Bank Divisional Office Rangpur",
     "count": 4
    },
    {
@@ -8089,11 +8093,11 @@
     "count": 14
    },
    {
-    "phrase": "Commissioning for Janata Bank",
+    "phrase": "Installation Commissioning for Janata",
     "count": 13
    },
    {
-    "phrase": "Installation Commissioning for Janata",
+    "phrase": "Commissioning for Janata Bank",
     "count": 13
    },
    {
@@ -8101,11 +8105,11 @@
     "count": 12
    },
    {
-    "phrase": "Desktop Computer Without Monitor",
+    "phrase": "Without Monitor and Monitor",
     "count": 3
    },
    {
-    "phrase": "Without Monitor and Monitor",
+    "phrase": "Desktop Computer Without Monitor",
     "count": 3
    }
   ],
@@ -8326,10 +8330,6 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Janata Bank Divisional Office",
-    "count": 8
-   },
-   {
     "phrase": "Bank Divisional Office Noakhali",
     "count": 8
    },
@@ -8338,15 +8338,19 @@
     "count": 8
    },
    {
+    "phrase": "Janata Bank Divisional Office",
+    "count": 8
+   },
+   {
     "phrase": "Supply Installation and Commissioning",
     "count": 6
    },
    {
-    "phrase": "Note Counting Machine Janta",
+    "phrase": "Counting Machine Janta Bank",
     "count": 5
    },
    {
-    "phrase": "Counting Machine Janta Bank",
+    "phrase": "Note Counting Machine Janta",
     "count": 5
    },
    {
@@ -8489,16 +8493,16 @@
   ]
  },
  "7198": {
-  "value_bdt": 12980000.0,
-  "count": 16,
+  "value_bdt": 13520000.0,
+  "count": 18,
   "by_year": {
    "2025": {
     "value_bdt": 1880000.0,
     "count": 2
    },
    "2026": {
-    "value_bdt": 11100000.0,
-    "count": 14
+    "value_bdt": 11640000.0,
+    "count": 16
    }
   },
   "by_nature": {
@@ -8534,7 +8538,7 @@
   "top_districts": [
    {
     "district": "Dhaka",
-    "count": 16
+    "count": 18
    }
   ],
   "top_phrases": [
@@ -8547,11 +8551,11 @@
     "count": 4
    },
    {
-    "phrase": "Computer Without Monitor Nine",
+    "phrase": "Without Monitor Nine Pcs",
     "count": 3
    },
    {
-    "phrase": "Without Monitor Nine Pcs",
+    "phrase": "Computer Without Monitor Nine",
     "count": 3
    },
    {
@@ -8559,16 +8563,16 @@
     "count": 3
    },
    {
-    "phrase": "Nine Pcs",
-    "count": 4
-   },
-   {
-    "phrase": "Pcs Monitor",
+    "phrase": "Note Counting Machine",
     "count": 3
    },
    {
     "phrase": "Two Pcs",
-    "count": 3
+    "count": 5
+   },
+   {
+    "phrase": "Nine Pcs",
+    "count": 4
    }
   ],
   "top_contracts": [
@@ -8716,16 +8720,16 @@
   ]
  },
  "7232": {
-  "value_bdt": 7070000.0,
-  "count": 16,
+  "value_bdt": 7600000.0,
+  "count": 19,
   "by_year": {
    "2025": {
     "value_bdt": 480000.0,
     "count": 1
    },
    "2026": {
-    "value_bdt": 6590000.0,
-    "count": 15
+    "value_bdt": 7120000.0,
+    "count": 18
    }
   },
   "by_nature": {},
@@ -8759,28 +8763,32 @@
   "top_districts": [
    {
     "district": "Dhaka",
-    "count": 16
+    "count": 19
    }
   ],
   "top_phrases": [
    {
     "phrase": "Janata Bank Divisional Office",
-    "count": 13
+    "count": 16
    },
    {
     "phrase": "Branches Janata Bank Divisional",
-    "count": 12
+    "count": 15
    },
    {
     "phrase": "Bank Divisional Office Dhaka-north",
-    "count": 11
+    "count": 14
    },
    {
     "phrase": "Different Branches Janata Bank",
-    "count": 6
+    "count": 9
    },
    {
     "phrase": "Mechine for Branches Janata",
+    "count": 3
+   },
+   {
+    "phrase": "Pcs Line Interactive Supply",
     "count": 3
    },
    {
@@ -8788,11 +8796,7 @@
     "count": 3
    },
    {
-    "phrase": "Line Interactive Supply Installation",
-    "count": 3
-   },
-   {
-    "phrase": "Pcs Line Interactive Supply",
+    "phrase": "Interactive Supply Installation Commissioning",
     "count": 3
    }
   ],
@@ -9334,19 +9338,19 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Janata Bank Divisional Office",
-    "count": 5
-   },
-   {
     "phrase": "Bank Divisional Office Sylhet",
     "count": 5
    },
    {
-    "phrase": "Supply Installation and Commissioning",
-    "count": 4
+    "phrase": "Janata Bank Divisional Office",
+    "count": 5
    },
    {
     "phrase": "Branches Janata Bank Divisional",
+    "count": 4
+   },
+   {
+    "phrase": "Supply Installation and Commissioning",
     "count": 4
    },
    {
@@ -9531,11 +9535,11 @@
     "count": 6
    },
    {
-    "phrase": "Different Branches Janata Bank",
+    "phrase": "Branches Janata Bank Divisional",
     "count": 3
    },
    {
-    "phrase": "Branches Janata Bank Divisional",
+    "phrase": "Different Branches Janata Bank",
     "count": 3
    },
    {
@@ -9638,11 +9642,11 @@
     "count": 11
    },
    {
-    "phrase": "Their Branches Janata Bank",
+    "phrase": "Branches Janata Bank Divisional",
     "count": 5
    },
    {
-    "phrase": "Branches Janata Bank Divisional",
+    "phrase": "Their Branches Janata Bank",
     "count": 5
    },
    {
@@ -9753,15 +9757,15 @@
     "count": 8
    },
    {
+    "phrase": "Turn-key Basis Following Request",
+    "count": 4
+   },
+   {
     "phrase": "Supply Installation and Commissioning",
     "count": 4
    },
    {
     "phrase": "Following Request for Quotation",
-    "count": 4
-   },
-   {
-    "phrase": "Turn-key Basis Following Request",
     "count": 4
    },
    {
@@ -10022,19 +10026,19 @@
     "count": 4
    },
    {
-    "phrase": "Rooftop Base Managed Aquifer",
-    "count": 3
-   },
-   {
     "phrase": "Base Managed Aquifer Recharge",
     "count": 3
    },
    {
-    "phrase": "Upazila Rajshahi",
-    "count": 4
+    "phrase": "Rooftop Base Managed Aquifer",
+    "count": 3
    },
    {
     "phrase": "Bank Construction",
+    "count": 4
+   },
+   {
+    "phrase": "Upazila Rajshahi",
     "count": 4
    }
   ],
@@ -10118,11 +10122,11 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Agrani Bank Head Office",
+    "phrase": "Bank Head Office Dhaka",
     "count": 4
    },
    {
-    "phrase": "Bank Head Office Dhaka",
+    "phrase": "Agrani Bank Head Office",
     "count": 4
    }
   ],
@@ -10202,19 +10206,19 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Line One Laser Printer",
-    "count": 5
-   },
-   {
     "phrase": "Off Line One Laser",
     "count": 5
    },
    {
-    "phrase": "Branches Divisional Office Barishal",
-    "count": 4
+    "phrase": "Line One Laser Printer",
+    "count": 5
    },
    {
     "phrase": "Different Branches Divisional Office",
+    "count": 4
+   },
+   {
+    "phrase": "Branches Divisional Office Barishal",
     "count": 4
    },
    {
@@ -10553,11 +10557,11 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Upazila Chapainawabganj District",
+    "phrase": "Managed Aquifer Recharge",
     "count": 5
    },
    {
-    "phrase": "Managed Aquifer Recharge",
+    "phrase": "Upazila Chapainawabganj District",
     "count": 5
    },
    {
@@ -10658,7 +10662,7 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Managed Aquifer Recharge Gomastapur",
+    "phrase": "Roof-top Managed Aquifer Recharge",
     "count": 9
    },
    {
@@ -10666,7 +10670,7 @@
     "count": 9
    },
    {
-    "phrase": "Roof-top Managed Aquifer Recharge",
+    "phrase": "Managed Aquifer Recharge Gomastapur",
     "count": 9
    },
    {
@@ -10864,11 +10868,11 @@
     "count": 8
    },
    {
-    "phrase": "Recharge System Hapania Union",
+    "phrase": "Aquifer Recharge System Hapania",
     "count": 4
    },
    {
-    "phrase": "Aquifer Recharge System Hapania",
+    "phrase": "Recharge System Hapania Union",
     "count": 4
    },
    {
@@ -11011,19 +11015,19 @@
     "count": 8
    },
    {
-    "phrase": "System Hajinagar Chandannagor Bhabicha",
-    "count": 5
-   },
-   {
     "phrase": "Chandannagor Bhabicha and Niamatpur",
     "count": 5
    },
    {
-    "phrase": "Aquifer Recharge System Hajinagar",
+    "phrase": "System Hajinagar Chandannagor Bhabicha",
     "count": 5
    },
    {
     "phrase": "Recharge System Hajinagar Chandannagor",
+    "count": 5
+   },
+   {
+    "phrase": "Aquifer Recharge System Hajinagar",
     "count": 5
    },
    {
@@ -11233,11 +11237,11 @@
     "count": 4
    },
    {
-    "phrase": "Pond Stair Porsha Upazila",
+    "phrase": "Stair Porsha Upazila Naogaon",
     "count": 3
    },
    {
-    "phrase": "Stair Porsha Upazila Naogaon",
+    "phrase": "Pond Stair Porsha Upazila",
     "count": 3
    }
   ],
@@ -11966,11 +11970,11 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Srimantapur and Bahadurpur Union",
+    "phrase": "Design Rasulpur Paroil Srimantapur",
     "count": 7
    },
    {
-    "phrase": "Union Naogaon Niamatpur Upazila",
+    "phrase": "Srimantapur and Bahadurpur Union",
     "count": 7
    },
    {
@@ -11978,7 +11982,7 @@
     "count": 7
    },
    {
-    "phrase": "Design Rasulpur Paroil Srimantapur",
+    "phrase": "Paroil Srimantapur and Bahadurpur",
     "count": 7
    },
    {
@@ -11986,15 +11990,15 @@
     "count": 7
    },
    {
+    "phrase": "Union Naogaon Niamatpur Upazila",
+    "count": 7
+   },
+   {
     "phrase": "Bahadurpur Union Naogaon Niamatpur",
     "count": 7
    },
    {
-    "phrase": "Paroil Srimantapur and Bahadurpur",
-    "count": 7
-   },
-   {
-    "phrase": "Recharge System Per Approved",
+    "phrase": "System Per Approved Design",
     "count": 6
    }
   ],
@@ -12891,11 +12895,11 @@
     "count": 3
    },
    {
-    "phrase": "Different Kinds",
+    "phrase": "Furniture Like",
     "count": 6
    },
    {
-    "phrase": "Furniture Like",
+    "phrase": "Different Kinds",
     "count": 6
    },
    {
@@ -12907,11 +12911,11 @@
     "count": 5
    },
    {
-    "phrase": "Secretariat Table",
+    "phrase": "Sofa Set",
     "count": 4
    },
    {
-    "phrase": "Sofa Set",
+    "phrase": "Secretariat Table",
     "count": 4
    }
   ],
@@ -13009,11 +13013,11 @@
     "count": 3
    },
    {
-    "phrase": "Academic Building",
+    "phrase": "Dormitory Building",
     "count": 3
    },
    {
-    "phrase": "Dormitory Building",
+    "phrase": "Academic Building",
     "count": 3
    }
   ],
@@ -15154,16 +15158,21 @@
   ]
  },
  "9960": {
-  "value_bdt": 970000.0,
-  "count": 1,
+  "value_bdt": 1960000.0,
+  "count": 2,
   "by_year": {
    "2026": {
-    "value_bdt": 970000.0,
-    "count": 1
+    "value_bdt": 1960000.0,
+    "count": 2
    }
   },
   "by_nature": {},
   "top_vendors": [
+   {
+    "company": "B D LINK COMPUTER",
+    "value_bdt": 990000.0,
+    "count": 1
+   },
    {
     "company": "JAAN Computer",
     "value_bdt": 970000.0,
@@ -15173,11 +15182,18 @@
   "top_districts": [
    {
     "district": "Jashore",
-    "count": 1
+    "count": 2
    }
   ],
   "top_phrases": [],
   "top_contracts": [
+   {
+    "package_ref": "SBPLC/GMOJ/COMPUTER/e-GP/LTM/26-02",
+    "awarded_to": "B D LINK COMPUTER",
+    "value_bdt": 990000.0,
+    "contract_signing_date": "2026-12-15",
+    "description": "10 Desktop Computer"
+   },
    {
     "package_ref": "SBPLC/GMOJ/COMPUTER/e-GP/LTM/26-01",
     "awarded_to": "JAAN Computer",
@@ -16616,11 +16632,11 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Desktop Computer and Offline",
+    "phrase": "Offline for Sonali Bank",
     "count": 3
    },
    {
-    "phrase": "Offline for Sonali Bank",
+    "phrase": "Desktop Computer and Offline",
     "count": 3
    },
    {
@@ -16786,6 +16802,52 @@
     "value_bdt": 620000.0,
     "contract_signing_date": "2026-12-10",
     "description": "Complete ATM Booth Construction Interior Electrical Security & Related Equipment"
+   }
+  ]
+ },
+ "10302": {
+  "value_bdt": 860000.0,
+  "count": 2,
+  "by_year": {
+   "2026": {
+    "value_bdt": 860000.0,
+    "count": 2
+   }
+  },
+  "by_nature": {},
+  "top_vendors": [
+   {
+    "company": "Ashraf Enterprise",
+    "value_bdt": 500000.0,
+    "count": 1
+   },
+   {
+    "company": "Z N International",
+    "value_bdt": 360000.0,
+    "count": 1
+   }
+  ],
+  "top_districts": [
+   {
+    "district": "Dhaka",
+    "count": 2
+   }
+  ],
+  "top_phrases": [],
+  "top_contracts": [
+   {
+    "package_ref": "08.01.2600.005.02.509.2024",
+    "awarded_to": "Ashraf Enterprise",
+    "value_bdt": 500000.0,
+    "contract_signing_date": "2026-12-15",
+    "description": "procurement of official dress/unifrom and other accessories for 17-20 Grad Employees and driver"
+   },
+   {
+    "package_ref": "08.01.2600.005.01.570-03.2026",
+    "awarded_to": "Z N International",
+    "value_bdt": 360000.0,
+    "contract_signing_date": "2026-12-15",
+    "description": "Procument of printing and binding items"
    }
   ]
  }

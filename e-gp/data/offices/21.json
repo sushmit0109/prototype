@@ -1088,11 +1088,11 @@
     "count": 9
    },
    {
-    "phrase": "Factory Building Having Foundation",
+    "phrase": "Standard Factory Building Having",
     "count": 8
    },
    {
-    "phrase": "Standard Factory Building Having",
+    "phrase": "Factory Building Having Foundation",
     "count": 8
    },
    {
@@ -1245,11 +1245,11 @@
     "count": 6
    },
    {
-    "phrase": "External Repair",
+    "phrase": "Repair Painting",
     "count": 5
    },
    {
-    "phrase": "Repair Painting",
+    "phrase": "External Repair",
     "count": 5
    }
   ],
@@ -4010,7 +4010,7 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Bangabandhu Sheikh Mujib Shilpa",
+    "phrase": "Sheikh Mujib Shilpa Nagar",
     "count": 3
    },
    {
@@ -4018,11 +4018,11 @@
     "count": 3
    },
    {
-    "phrase": "Sheikh Mujib Shilpa Nagar",
+    "phrase": "Mujib Shilpa Nagar Development",
     "count": 3
    },
    {
-    "phrase": "Mujib Shilpa Nagar Development",
+    "phrase": "Bangabandhu Sheikh Mujib Shilpa",
     "count": 3
    }
   ],
@@ -4816,7 +4816,7 @@
     "count": 4
    },
    {
-    "phrase": "Water Distribution Network Group",
+    "phrase": "Network Group Patuakhali Project",
     "count": 3
    },
    {
@@ -4921,11 +4921,11 @@
     "count": 8
    },
    {
-    "phrase": "Plot Sector Karnaphuli North",
+    "phrase": "Sector Karnaphuli North Patenga",
     "count": 4
    },
    {
-    "phrase": "Sector Karnaphuli North Patenga",
+    "phrase": "Plot Sector Karnaphuli North",
     "count": 4
    },
    {
@@ -4937,7 +4937,7 @@
     "count": 3
    },
    {
-    "phrase": "Dense Bituminous Carpeting Plot",
+    "phrase": "Bituminous Carpeting Plot Sector",
     "count": 3
    },
    {
@@ -6280,12 +6280,12 @@
   ]
  },
  "10279": {
-  "value_bdt": 500000.0,
-  "count": 1,
+  "value_bdt": 990000.0,
+  "count": 2,
   "by_year": {
    "2026": {
-    "value_bdt": 500000.0,
-    "count": 1
+    "value_bdt": 990000.0,
+    "count": 2
    }
   },
   "by_nature": {},
@@ -6294,12 +6294,17 @@
     "company": "HRS CORPORATION",
     "value_bdt": 500000.0,
     "count": 1
+   },
+   {
+    "company": "BRACNet Limited",
+    "value_bdt": 490000.0,
+    "count": 1
    }
   ],
   "top_districts": [
    {
     "district": "Dhaka",
-    "count": 1
+    "count": 2
    }
   ],
   "top_phrases": [],
@@ -6310,6 +6315,13 @@
     "value_bdt": 500000.0,
     "contract_signing_date": "2026-12-10",
     "description": "Supply of Business Cards ID Cards Auto Seals Card Holders Meeting Pads and Other Related Items for Invest Bangladesh Authority"
+   },
+   {
+    "package_ref": "03.15.2680.000.210.07.0012.26-92",
+    "awarded_to": "BRACNet Limited",
+    "value_bdt": 490000.0,
+    "contract_signing_date": "2026-12-15",
+    "description": "Supply of 200 Mbps (Additional) Internet Bandwidth for Invest Bangladesh Authority"
    }
   ]
  }
