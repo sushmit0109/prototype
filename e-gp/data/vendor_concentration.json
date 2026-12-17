@@ -1,7 +1,7 @@
 {
  "meta": {
   "method": "Herfindahl-Hirschman Index (sum of squared vendor value-shares, 0-1 scale) per district per calendar month, vendor identity via entity.normalize_company. Cells with fewer than 3 contracts are dropped as too thin to produce a meaningful concentration estimate (a single contract is HHI=1.0 by construction, regardless of anything about the district).",
-  "total_contracts": 881246,
+  "total_contracts": 881249,
   "district_month_cells_total": 10232,
   "district_month_cells_kept": 9819,
   "min_contracts_for_hhi": 3,
@@ -52327,11 +52327,11 @@
      "top_vendor_display": "M/S. Bappy Traders"
     },
     "2026-12": {
-     "hhi": 0.2093,
-     "n_vendors": 75,
-     "n_contracts": 89,
-     "total_value_bdt": 335240000.0,
-     "top_vendor_share": 0.4353,
+     "hhi": 0.2086,
+     "n_vendors": 76,
+     "n_contracts": 91,
+     "total_value_bdt": 335870000.0,
+     "top_vendor_share": 0.4345,
      "top_vendor_display": "M/S . JOY Traders"
     }
    }
@@ -70347,11 +70347,11 @@
      "top_vendor_display": "Baset Prokousholi Limited-M/S Mominul Hoque JV"
     },
     "2026-12": {
-     "hhi": 0.5113,
-     "n_vendors": 33,
-     "n_contracts": 45,
-     "total_value_bdt": 503580000.0,
-     "top_vendor_share": 0.7106,
+     "hhi": 0.4982,
+     "n_vendors": 34,
+     "n_contracts": 46,
+     "total_value_bdt": 510260000.0,
+     "top_vendor_share": 0.7013,
      "top_vendor_display": "M/S. Mostafa Kamal"
     }
    }
