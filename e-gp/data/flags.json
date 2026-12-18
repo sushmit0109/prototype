@@ -1,12 +1,12 @@
 {
  "meta": {
-  "generated_at": "2026-12-17T02:12:08.261691+00:00",
-  "contracts_scanned": 881249,
+  "generated_at": "2026-12-18T00:14:53.868725+00:00",
+  "contracts_scanned": 881422,
   "debarment_records": 1029,
-  "flag_count": 1989,
+  "flag_count": 1990,
   "by_type": {
    "active_debarment_violation": 249,
-   "post_debarment_award": 1740
+   "post_debarment_award": 1741
   },
   "value_at_risk_bdt_active_violations": 703400000.0,
   "company_names_excluded_as_generic": 347,
@@ -20485,6 +20485,25 @@
    "district": "Narayanganj",
    "contract_signing_date": "2026-07-19",
    "value_bdt": 860000.0,
+   "debar_start": "16-Aug-2015",
+   "debar_end": "04-Aug-2016",
+   "debarred_by": "Organization Name: Local Government Engineering Department (LGED) ;",
+   "debarment_reason": "You participated in tender ID No: 27272. But during Tender evaluation it is found that you have submitted false specific experience certificate (ITT 15.1(b)) & average annual constraction turnover certificate ( ITT 16.1( a)). Pleasae clarify why action will not by taken against you as per PPR rule 127 subclause 2( kha )",
+   "debarment_scope": "Unspecified",
+   "era": "Elected Government (2026–)"
+  },
+  {
+   "flag_type": "post_debarment_award",
+   "severity": "low",
+   "company": "M/S abul Traders",
+   "company_key": "abul traders",
+   "tender_id": "1386083",
+   "pkg_lot_id": "2270886",
+   "procuring_entity": "Office of the Gopaldi Pourashava, Narayanganj",
+   "ministry": "Ministry of Local Government, Rural Development and Co-operatives",
+   "district": "Narayanganj",
+   "contract_signing_date": "2026-12-17",
+   "value_bdt": 990000.0,
    "debar_start": "16-Aug-2015",
    "debar_end": "04-Aug-2016",
    "debarred_by": "Organization Name: Local Government Engineering Department (LGED) ;",

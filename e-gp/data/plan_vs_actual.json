@@ -2,11 +2,11 @@
  "meta": {
   "plan_line_items": 750512,
   "plan_packages_with_estimate": 747363,
-  "contracts_scanned": 881249,
-  "matched_pairs": 120120,
+  "contracts_scanned": 881422,
+  "matched_pairs": 120121,
   "match_rate_of_plan": 0.1607,
   "generic_refs_excluded": 4075,
-  "pairs_excluded_generic": 2556,
+  "pairs_excluded_generic": 2557,
   "pairs_excluded_sanity": 292
  },
  "award_vs_estimate": {
@@ -19,7 +19,7 @@
   "buckets": {
    "<70%": 2755,
    "70-85%": 7588,
-   "85-95%": 64366,
+   "85-95%": 64367,
    "95-100%": 36909,
    "100-115%": 7564,
    ">115%": 938
@@ -57,7 +57,7 @@
    "0.89": 3727,
    "0.90": 23921,
    "0.91": 2272,
-   "0.92": 1598,
+   "0.92": 1599,
    "0.93": 8990,
    "0.94": 9207,
    "0.95": 23257,
@@ -123,11 +123,11 @@
   }
  },
  "method_change": {
-  "unchanged": 119892,
+  "unchanged": 119893,
   "less_open_than_planned": 85,
   "more_open_than_planned": 143,
   "top_transitions": {
-   "OTM->OTM": 61094,
+   "OTM->OTM": 61095,
    "LTM->LTM": 55376,
    "RFQU->RFQU": 2083,
    "OSTETM->OSTETM": 934,
@@ -608,7 +608,7 @@
    },
    {
     "ministry": "Ministry of Road Transport and Bridges",
-    "matched_pairs": 27313,
+    "matched_pairs": 27314,
     "median_ratio": 0.9,
     "iqr": 0.0281,
     "share_above_115": 0.0052,
@@ -738,7 +738,7 @@
    },
    {
     "year": "2026",
-    "matched_pairs": 11773,
+    "matched_pairs": 11774,
     "median_ratio": 0.9429,
     "iqr": 0.0522,
     "share_above_115": 0.0017,
@@ -764,7 +764,7 @@
    },
    {
     "era": "Elected Government (2026–)",
-    "matched_pairs": 9355,
+    "matched_pairs": 9356,
     "median_ratio": 0.9444,
     "iqr": 0.0551,
     "share_above_115": 0.0017,
