@@ -1,7 +1,7 @@
 {
  "meta": {
   "method": "Herfindahl-Hirschman Index (sum of squared vendor value-shares, 0-1 scale) per district per calendar month, vendor identity via entity.normalize_company. Cells with fewer than 3 contracts are dropped as too thin to produce a meaningful concentration estimate (a single contract is HHI=1.0 by construction, regardless of anything about the district).",
-  "total_contracts": 881422,
+  "total_contracts": 881424,
   "district_month_cells_total": 10232,
   "district_month_cells_kept": 9819,
   "min_contracts_for_hhi": 3,
@@ -24983,11 +24983,11 @@
      "top_vendor_display": "MARS Syndicate Ltd."
     },
     "2026-12": {
-     "hhi": 0.1518,
-     "n_vendors": 27,
-     "n_contracts": 33,
-     "total_value_bdt": 244630000.0,
-     "top_vendor_share": 0.2616,
+     "hhi": 0.1427,
+     "n_vendors": 29,
+     "n_contracts": 35,
+     "total_value_bdt": 252840000.0,
+     "top_vendor_share": 0.2531,
      "top_vendor_display": "Smart Technologies (BD) Ltd."
     }
    }
