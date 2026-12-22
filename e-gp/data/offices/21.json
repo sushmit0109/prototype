@@ -1088,11 +1088,11 @@
     "count": 9
    },
    {
-    "phrase": "Standard Factory Building Having",
+    "phrase": "Factory Building Having Foundation",
     "count": 8
    },
    {
-    "phrase": "Factory Building Having Foundation",
+    "phrase": "Standard Factory Building Having",
     "count": 8
    },
    {
@@ -1112,7 +1112,7 @@
     "count": 3
    },
    {
-    "phrase": "Foundation for Six Storied",
+    "phrase": "Having Foundation for Six",
     "count": 3
    }
   ],
@@ -1245,11 +1245,11 @@
     "count": 6
    },
    {
-    "phrase": "Repair Painting",
+    "phrase": "External Repair",
     "count": 5
    },
    {
-    "phrase": "External Repair",
+    "phrase": "Repair Painting",
     "count": 5
    }
   ],
@@ -1390,8 +1390,8 @@
   ]
  },
  "2560": {
-  "value_bdt": 77960000.0,
-  "count": 44,
+  "value_bdt": 80130000.0,
+  "count": 45,
   "by_year": {
    "2018": {
     "value_bdt": 4820000.0,
@@ -1414,8 +1414,8 @@
     "count": 14
    },
    "2026": {
-    "value_bdt": 32910000.0,
-    "count": 15
+    "value_bdt": 35080000.0,
+    "count": 16
    }
   },
   "by_nature": {
@@ -1452,7 +1452,7 @@
   "top_districts": [
    {
     "district": "Chattogram",
-    "count": 37
+    "count": 38
    },
    {
     "district": "Chittagong",
@@ -1462,7 +1462,7 @@
   "top_phrases": [
    {
     "phrase": "Karnaphuli North Patenga Chattogram",
-    "count": 25
+    "count": 26
    },
    {
     "phrase": "Split Type Air Cooler",
@@ -4010,6 +4010,10 @@
   ],
   "top_phrases": [
    {
+    "phrase": "Sheikh Mujib Shilpa Nagar",
+    "count": 3
+   },
+   {
     "phrase": "Mujib Shilpa Nagar Development",
     "count": 3
    },
@@ -4019,10 +4023,6 @@
    },
    {
     "phrase": "Bangabandhu Sheikh Mujib Shilpa",
-    "count": 3
-   },
-   {
-    "phrase": "Sheikh Mujib Shilpa Nagar",
     "count": 3
    }
   ],
@@ -4804,11 +4804,11 @@
     "count": 6
    },
    {
-    "phrase": "Solar Street Light Patuakhali",
+    "phrase": "Street Light Patuakhali Project",
     "count": 4
    },
    {
-    "phrase": "Street Light Patuakhali Project",
+    "phrase": "Solar Street Light Patuakhali",
     "count": 4
    },
    {
@@ -4816,15 +4816,15 @@
     "count": 4
    },
    {
+    "phrase": "Distribution Network Group Patuakhali",
+    "count": 3
+   },
+   {
     "phrase": "Water Distribution Network Group",
     "count": 3
    },
    {
-    "phrase": "Treated Water Distribution Network",
-    "count": 3
-   },
-   {
-    "phrase": "Distribution Network Group Patuakhali",
+    "phrase": "Network Group Patuakhali Project",
     "count": 3
    }
   ],
@@ -4937,7 +4937,7 @@
     "count": 3
    },
    {
-    "phrase": "Dense Bituminous Carpeting Plot",
+    "phrase": "Bituminous Carpeting Plot Sector",
     "count": 3
    },
    {
@@ -5422,18 +5422,23 @@
   ]
  },
  "8024": {
-  "value_bdt": 12840000.0,
-  "count": 9,
+  "value_bdt": 41310000.0,
+  "count": 10,
   "by_year": {
    "2026": {
-    "value_bdt": 12840000.0,
-    "count": 9
+    "value_bdt": 41310000.0,
+    "count": 10
    }
   },
   "by_nature": {
-   "Goods": 4
+   "Goods": 5
   },
   "top_vendors": [
+   {
+    "company": "S.M.S. SYSTEMS",
+    "value_bdt": 28470000.0,
+    "count": 1
+   },
    {
     "company": "RFL Plastics Limited",
     "value_bdt": 4280000.0,
@@ -5453,17 +5458,12 @@
     "company": "R.K TRADE INTERNATIONAL",
     "value_bdt": 980000.0,
     "count": 2
-   },
-   {
-    "company": "M/S. Ashraf Trading Corporation",
-    "value_bdt": 820000.0,
-    "count": 1
    }
   ],
   "top_districts": [
    {
     "district": "Dhaka",
-    "count": 9
+    "count": 10
    }
   ],
   "top_phrases": [
@@ -5476,15 +5476,22 @@
     "count": 6
    },
    {
-    "phrase": "Various Electronics",
-    "count": 3
+    "phrase": "Executive Office",
+    "count": 4
    },
    {
-    "phrase": "Executive Office",
+    "phrase": "Various Electronics",
     "count": 3
    }
   ],
   "top_contracts": [
+   {
+    "package_ref": "03.06.2616.308.07.002.26",
+    "awarded_to": "S.M.S. SYSTEMS",
+    "value_bdt": 28470000.0,
+    "contract_signing_date": "2026-12-20",
+    "description": "Supply of Computer Laptop Printer UPS & Scanner at BEPZA Executive Office and Governed Zones"
+   },
    {
     "package_ref": "03.06.2616.308.07.031.26",
     "awarded_to": "RFL Plastics Limited",
@@ -5512,13 +5519,6 @@
     "value_bdt": 820000.0,
     "contract_signing_date": "2026-06-14",
     "description": "Supply of Liveries and Uniforms at BEPZA Executive Office Dhanmondi Dhaka"
-   },
-   {
-    "package_ref": "03.06.2616.308.07.014.26",
-    "awarded_to": "Marvi Co",
-    "value_bdt": 500000.0,
-    "contract_signing_date": "2026-10-04",
-    "description": "Supply of iPad & Various Electronics Stationery & Others Item at BEPZA Complex Dhanmondi Dhaka."
    }
   ]
  },
@@ -6246,16 +6246,21 @@
   ]
  },
  "10139": {
-  "value_bdt": 230000.0,
-  "count": 1,
+  "value_bdt": 730000.0,
+  "count": 2,
   "by_year": {
    "2026": {
-    "value_bdt": 230000.0,
-    "count": 1
+    "value_bdt": 730000.0,
+    "count": 2
    }
   },
   "by_nature": {},
   "top_vendors": [
+   {
+    "company": "M/S. ISLAMI PARASH PATHAR",
+    "value_bdt": 500000.0,
+    "count": 1
+   },
    {
     "company": "M/S PRODHAN ENTERPRISE",
     "value_bdt": 230000.0,
@@ -6265,11 +6270,18 @@
   "top_districts": [
    {
     "district": "Narayanganj",
-    "count": 1
+    "count": 2
    }
   ],
   "top_phrases": [],
   "top_contracts": [
+   {
+    "package_ref": "03.06.6758.308.07.002.26",
+    "awarded_to": "M/S. ISLAMI PARASH PATHAR",
+    "value_bdt": 500000.0,
+    "contract_signing_date": "2026-12-20",
+    "description": "Supply of printing and stationery goods at Adamjee EPZ"
+   },
    {
     "package_ref": "03.06.6758.308.99.036.26-38",
     "awarded_to": "M/S PRODHAN ENTERPRISE",

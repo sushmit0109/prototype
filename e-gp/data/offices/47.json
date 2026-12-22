@@ -1,20 +1,25 @@
 {
  "8980": {
-  "value_bdt": 4100000.0,
-  "count": 11,
+  "value_bdt": 5220000.0,
+  "count": 12,
   "by_year": {
    "2026": {
-    "value_bdt": 4100000.0,
-    "count": 11
+    "value_bdt": 5220000.0,
+    "count": 12
    }
   },
   "by_nature": {
-   "Goods": 1
+   "Goods": 2
   },
   "top_vendors": [
    {
     "company": "Nextech Limited",
     "value_bdt": 1260000.0,
+    "count": 1
+   },
+   {
+    "company": "CAPITAL COMPUTERS",
+    "value_bdt": 1120000.0,
     "count": 1
    },
    {
@@ -31,26 +36,21 @@
     "company": "S.R. INTERNATIONAL",
     "value_bdt": 690000.0,
     "count": 2
-   },
-   {
-    "company": "Millennium Systems Solution",
-    "value_bdt": 90000.0,
-    "count": 1
    }
   ],
   "top_districts": [
    {
     "district": "Dhaka",
-    "count": 11
+    "count": 12
    }
   ],
   "top_phrases": [
    {
-    "phrase": "Bangabhaban Dhaka",
-    "count": 4
+    "phrase": "Personal Division",
+    "count": 5
    },
    {
-    "phrase": "Personal Division",
+    "phrase": "Bangabhaban Dhaka",
     "count": 4
    },
    {
@@ -69,6 +69,13 @@
     "value_bdt": 1260000.0,
     "contract_signing_date": "2026-03-05",
     "description": "Purchase of Computer and Accessories for the President's Office Personal Division."
+   },
+   {
+    "package_ref": "02.00.0000.000.009.05.104.26.420",
+    "awarded_to": "CAPITAL COMPUTERS",
+    "value_bdt": 1120000.0,
+    "contract_signing_date": "2026-12-21",
+    "description": "Purchase of computer and computer accessories for the President's office Personal Division."
    },
    {
     "package_ref": "02.00.0000.009.02.012.18",
@@ -90,13 +97,6 @@
     "value_bdt": 370000.0,
     "contract_signing_date": "2026-06-10",
     "description": "Purchase of 350 (Three Hundred and Fifty) Goblet Glass 350 (Three Hundred and Fifty) Juice Glass 300 (Three Hundred ) Sweet Bati (as per sample) to use in the s"
-   },
-   {
-    "package_ref": "02.00.0000.009.02.096.26",
-    "awarded_to": "MUSLIM FASHION & TAILORS",
-    "value_bdt": 350000.0,
-    "contract_signing_date": "2026-06-09",
-    "description": "Purchase 200 pieces of cotton panjabis for the gift of concern staff."
    }
   ]
  },
