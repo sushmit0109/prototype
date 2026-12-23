@@ -15,7 +15,7 @@
   "min_growth_ratio": 3.0,
   "new_dominant_min_recent_value_bdt": 100000000.0,
   "new_dominant_first_year_floor": "2021",
-  "vendors_scanned": 56980,
+  "vendors_scanned": 56991,
   "ownership_groups_checked": 240
  },
  "top_growers": [
@@ -1765,8 +1765,8 @@
    "first_year": "2024",
    "baseline_value_bdt": 0,
    "baseline_count": 0,
-   "recent_value_bdt": 2592650000.0,
-   "recent_count": 128,
+   "recent_value_bdt": 2600920000.0,
+   "recent_count": 132,
    "recent_by_era": {
     "Awami League (2009–2024)": {
      "count": 3,
@@ -1777,15 +1777,44 @@
      "value_bdt": 791670000.0
     },
     "Elected Government (2026–)": {
-     "count": 62,
-     "value_bdt": 1416890000.0
+     "count": 66,
+     "value_bdt": 1425160000.0
     }
    },
    "recent_distinct_ministries": 22,
    "recent_top_ministry": "Ministry of Education",
-   "recent_distinct_offices": 83,
+   "recent_distinct_offices": 84,
    "recent_top_office": "Bangladesh Computer Council(BCC)",
-   "recent_top_office_share": 0.0391,
+   "recent_top_office_share": 0.0379,
+   "shared_owner_keys": []
+  },
+  {
+   "company": "Sagar Info Builders Ltd.",
+   "company_key": "sagar info builders",
+   "first_year": "2022",
+   "baseline_value_bdt": 0,
+   "baseline_count": 0,
+   "recent_value_bdt": 2581810000.0,
+   "recent_count": 27,
+   "recent_by_era": {
+    "Awami League (2009–2024)": {
+     "count": 13,
+     "value_bdt": 563960000.0
+    },
+    "Interim Government (2024–2026)": {
+     "count": 10,
+     "value_bdt": 1414740000.0
+    },
+    "Elected Government (2026–)": {
+     "count": 4,
+     "value_bdt": 603110000.0
+    }
+   },
+   "recent_distinct_ministries": 4,
+   "recent_top_ministry": "Ministry of Road Transport and Bridges",
+   "recent_distinct_offices": 17,
+   "recent_top_office": "Dhaka Zone",
+   "recent_top_office_share": 0.1481,
    "shared_owner_keys": []
   },
   {
@@ -1991,35 +2020,6 @@
    "recent_distinct_offices": 1,
    "recent_top_office": "Government Primary School Feeding Programme",
    "recent_top_office_share": 1.0,
-   "shared_owner_keys": []
-  },
-  {
-   "company": "Sagar Info Builders Ltd.",
-   "company_key": "sagar info builders",
-   "first_year": "2022",
-   "baseline_value_bdt": 0,
-   "baseline_count": 0,
-   "recent_value_bdt": 2165320000.0,
-   "recent_count": 25,
-   "recent_by_era": {
-    "Awami League (2009–2024)": {
-     "count": 13,
-     "value_bdt": 563960000.0
-    },
-    "Interim Government (2024–2026)": {
-     "count": 10,
-     "value_bdt": 1414740000.0
-    },
-    "Elected Government (2026–)": {
-     "count": 2,
-     "value_bdt": 186620000.0
-    }
-   },
-   "recent_distinct_ministries": 4,
-   "recent_top_ministry": "Ministry of Road Transport and Bridges",
-   "recent_distinct_offices": 17,
-   "recent_top_office": "Dhaka Zone",
-   "recent_top_office_share": 0.16,
    "shared_owner_keys": []
   },
   {
@@ -2431,8 +2431,8 @@
    ],
    "member_companies_matched": 5,
    "combined_baseline_value_bdt": 5924520000.0,
-   "combined_recent_value_bdt": 31046700000.0,
-   "combined_recent_count": 723,
+   "combined_recent_value_bdt": 31047120000.0,
+   "combined_recent_count": 724,
    "combined_growth_ratio_value": 6.99,
    "combined_recent_distinct_ministries": 27
   },
@@ -2463,8 +2463,8 @@
    ],
    "member_companies_matched": 5,
    "combined_baseline_value_bdt": 5924520000.0,
-   "combined_recent_value_bdt": 31046700000.0,
-   "combined_recent_count": 723,
+   "combined_recent_value_bdt": 31047120000.0,
+   "combined_recent_count": 724,
    "combined_growth_ratio_value": 6.99,
    "combined_recent_distinct_ministries": 27
   },
@@ -2963,8 +2963,8 @@
    ],
    "member_companies_matched": 2,
    "combined_baseline_value_bdt": 1043820000.0,
-   "combined_recent_value_bdt": 4283870000.0,
-   "combined_recent_count": 111,
+   "combined_recent_value_bdt": 4285510000.0,
+   "combined_recent_count": 112,
    "combined_growth_ratio_value": 5.47,
    "combined_recent_distinct_ministries": 12
   },
@@ -3389,6 +3389,26 @@
    "combined_recent_distinct_ministries": 11
   },
   {
+   "owner_key": "fakhrul amin bhuiyan",
+   "owner_name": "Fakhrul Amin Bhuiyan",
+   "companies": [
+    {
+     "company": "RAB-RC (PVT) LIMITED",
+     "designation": "Managing Director"
+    },
+    {
+     "company": "JV OF RABRC & MRM",
+     "designation": "Managing Director"
+    }
+   ],
+   "member_companies_matched": 2,
+   "combined_baseline_value_bdt": 8359380000.0,
+   "combined_recent_value_bdt": 2731550000.0,
+   "combined_recent_count": 37,
+   "combined_growth_ratio_value": 0.44,
+   "combined_recent_distinct_ministries": 3
+  },
+  {
    "owner_key": "billal hossain (dulal)",
    "owner_name": "Md. Billal Hossain (Dulal)",
    "companies": [
@@ -3455,30 +3475,10 @@
    ],
    "member_companies_matched": 2,
    "combined_baseline_value_bdt": 473380000.0,
-   "combined_recent_value_bdt": 2630030000.0,
-   "combined_recent_count": 183,
-   "combined_growth_ratio_value": 7.41,
+   "combined_recent_value_bdt": 2637110000.0,
+   "combined_recent_count": 185,
+   "combined_growth_ratio_value": 7.43,
    "combined_recent_distinct_ministries": 13
-  },
-  {
-   "owner_key": "fakhrul amin bhuiyan",
-   "owner_name": "Fakhrul Amin Bhuiyan",
-   "companies": [
-    {
-     "company": "RAB-RC (PVT) LIMITED",
-     "designation": "Managing Director"
-    },
-    {
-     "company": "JV OF RABRC & MRM",
-     "designation": "Managing Director"
-    }
-   ],
-   "member_companies_matched": 2,
-   "combined_baseline_value_bdt": 8359380000.0,
-   "combined_recent_value_bdt": 2584550000.0,
-   "combined_recent_count": 36,
-   "combined_growth_ratio_value": 0.41,
-   "combined_recent_distinct_ministries": 3
   }
  ]
 }

@@ -1144,11 +1144,11 @@
     "count": 5
    },
    {
-    "phrase": "Heidelberg Four Color",
+    "phrase": "Bi-color Offset Press",
     "count": 4
    },
    {
-    "phrase": "Bi-color Offset Press",
+    "phrase": "Heidelberg Four Color",
     "count": 4
    }
   ],
@@ -1442,19 +1442,19 @@
     "count": 3
    },
    {
-    "phrase": "Color Printer Spare Parts",
-    "count": 3
-   },
-   {
     "phrase": "Lexmark Color Printer Spare",
     "count": 3
    },
    {
-    "phrase": "Answer Sheets for Mental",
+    "phrase": "Color Printer Spare Parts",
     "count": 3
    },
    {
     "phrase": "Examination and Answer Sheets",
+    "count": 3
+   },
+   {
+    "phrase": "Answer Sheets for Mental",
     "count": 3
    },
    {
@@ -1811,11 +1811,11 @@
     "count": 3
    },
    {
-    "phrase": "Repair Renewal and Modernization",
+    "phrase": "Renewal and Modernization Work",
     "count": 3
    },
    {
-    "phrase": "Renewal and Modernization Work",
+    "phrase": "Repair Renewal and Modernization",
     "count": 3
    },
    {
@@ -2190,11 +2190,11 @@
     "count": 5
    },
    {
-    "phrase": "Foundation Regional Center",
+    "phrase": "Regional Center Bogura",
     "count": 4
    },
    {
-    "phrase": "Regional Center Bogura",
+    "phrase": "Foundation Regional Center",
     "count": 4
    },
    {
@@ -2316,11 +2316,11 @@
     "count": 3
    },
    {
-    "phrase": "Equipment Etc",
+    "phrase": "Related Equipment",
     "count": 3
    },
    {
-    "phrase": "Related Equipment",
+    "phrase": "Equipment Etc",
     "count": 3
    }
   ],
@@ -5871,6 +5871,85 @@
     "value_bdt": 500000.0,
     "contract_signing_date": "2026-12-10",
     "description": "OFFICE EQUIPMENT"
+   }
+  ]
+ },
+ "10351": {
+  "value_bdt": 7240000.0,
+  "count": 6,
+  "by_year": {
+   "2026": {
+    "value_bdt": 7240000.0,
+    "count": 6
+   }
+  },
+  "by_nature": {
+   "Goods": 6
+  },
+  "top_vendors": [
+   {
+    "company": "Beauty Cabinet",
+    "value_bdt": 5320000.0,
+    "count": 4
+   },
+   {
+    "company": "M/s Mahbub Traders",
+    "value_bdt": 980000.0,
+    "count": 1
+   },
+   {
+    "company": "M/S Bhai Bhai Traders",
+    "value_bdt": 940000.0,
+    "count": 1
+   }
+  ],
+  "top_districts": [
+   {
+    "district": "Pabna",
+    "count": 6
+   }
+  ],
+  "top_phrases": [
+   {
+    "phrase": "Procurement for Office Equipment",
+    "count": 3
+   }
+  ],
+  "top_contracts": [
+   {
+    "package_ref": "Goods/Pab/2026-2027/3255105",
+    "awarded_to": "Beauty Cabinet",
+    "value_bdt": 1900000.0,
+    "contract_signing_date": "2026-12-22",
+    "description": "Procurement of various stationery and miscellaneous products of different sections in DC Office"
+   },
+   {
+    "package_ref": "Goods/Pab/2026-2027/4112310",
+    "awarded_to": "Beauty Cabinet",
+    "value_bdt": 1420000.0,
+    "contract_signing_date": "2026-12-22",
+    "description": "procurement for office equipment"
+   },
+   {
+    "package_ref": "Goods/Pab/2026-2027/3255101",
+    "awarded_to": "Beauty Cabinet",
+    "value_bdt": 1040000.0,
+    "contract_signing_date": "2026-12-22",
+    "description": "procurement for computer accessories."
+   },
+   {
+    "package_ref": "Goods/Pab/2026-2027/4112202",
+    "awarded_to": "M/s Mahbub Traders",
+    "value_bdt": 980000.0,
+    "contract_signing_date": "2026-12-22",
+    "description": "procurement for computers and related others things"
+   },
+   {
+    "package_ref": "Goods/Pab/2026-2027/3255102",
+    "awarded_to": "Beauty Cabinet",
+    "value_bdt": 960000.0,
+    "contract_signing_date": "2026-12-22",
+    "description": "procurement for office equipment"
    }
   ]
  }
