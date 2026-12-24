@@ -15,7 +15,7 @@
   "min_growth_ratio": 3.0,
   "new_dominant_min_recent_value_bdt": 100000000.0,
   "new_dominant_first_year_floor": "2021",
-  "vendors_scanned": 56991,
+  "vendors_scanned": 57003,
   "ownership_groups_checked": 240
  },
  "top_growers": [
@@ -265,8 +265,8 @@
    "first_year": "2014",
    "baseline_value_bdt": 18420000.0,
    "baseline_count": 8,
-   "recent_value_bdt": 769490000.0,
-   "recent_count": 43,
+   "recent_value_bdt": 772710000.0,
+   "recent_count": 44,
    "recent_by_era": {
     "Awami League (2009–2024)": {
      "count": 21,
@@ -277,16 +277,16 @@
      "value_bdt": 325130000.0
     },
     "Elected Government (2026–)": {
-     "count": 17,
-     "value_bdt": 402180000.0
+     "count": 18,
+     "value_bdt": 405400000.0
     }
    },
    "recent_distinct_ministries": 3,
    "recent_top_ministry": "Ministry of Road Transport and Bridges",
-   "recent_distinct_offices": 11,
+   "recent_distinct_offices": 12,
    "recent_top_office": "Operation Division (west)",
-   "recent_top_office_share": 0.4186,
-   "growth_ratio_value": 55.7,
+   "recent_top_office_share": 0.4091,
+   "growth_ratio_value": 55.93,
    "shared_owner_keys": []
   },
   {
@@ -2739,8 +2739,8 @@
    ],
    "member_companies_matched": 33,
    "combined_baseline_value_bdt": 6862790000.0,
-   "combined_recent_value_bdt": 6294070000.0,
-   "combined_recent_count": 560,
+   "combined_recent_value_bdt": 6294830000.0,
+   "combined_recent_count": 561,
    "combined_growth_ratio_value": 1.22,
    "combined_recent_distinct_ministries": 18
   },
@@ -2921,6 +2921,34 @@
    "combined_recent_distinct_ministries": 2
   },
   {
+   "owner_key": "mejanur rahman (masum)",
+   "owner_name": "Md. Mejanur Rahman (Masum)",
+   "companies": [
+    {
+     "company": "Md.Mejanur Rahman",
+     "designation": "Proprietor"
+    },
+    {
+     "company": "MMR-EET (JV)",
+     "designation": "Proprietor"
+    },
+    {
+     "company": "MD. MIZANUR RAHMAN AND MIR MAMUN HOSSAIN JV",
+     "designation": "Proprietor"
+    },
+    {
+     "company": "MR-SADI JV",
+     "designation": "Proprietor"
+    }
+   ],
+   "member_companies_matched": 4,
+   "combined_baseline_value_bdt": 858830000.0,
+   "combined_recent_value_bdt": 4412540000.0,
+   "combined_recent_count": 54,
+   "combined_growth_ratio_value": 6.85,
+   "combined_recent_distinct_ministries": 4
+  },
+  {
    "owner_key": "shahidul haque chowdhury",
    "owner_name": "Md. Shahidul Haque Chowdhury",
    "companies": [
@@ -3063,30 +3091,6 @@
    "combined_recent_count": 30,
    "combined_growth_ratio_value": 11.02,
    "combined_recent_distinct_ministries": 5
-  },
-  {
-   "owner_key": "mejanur rahman (masum)",
-   "owner_name": "Md. Mejanur Rahman (Masum)",
-   "companies": [
-    {
-     "company": "Md.Mejanur Rahman",
-     "designation": "Proprietor"
-    },
-    {
-     "company": "MMR-EET (JV)",
-     "designation": "Proprietor"
-    },
-    {
-     "company": "MD. MIZANUR RAHMAN AND MIR MAMUN HOSSAIN JV",
-     "designation": "Proprietor"
-    }
-   ],
-   "member_companies_matched": 3,
-   "combined_baseline_value_bdt": 858830000.0,
-   "combined_recent_value_bdt": 4178740000.0,
-   "combined_recent_count": 52,
-   "combined_growth_ratio_value": 6.49,
-   "combined_recent_distinct_ministries": 4
   },
   {
    "owner_key": "u t mong",

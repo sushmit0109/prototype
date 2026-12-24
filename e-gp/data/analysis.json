@@ -1,7 +1,7 @@
 {
  "meta": {
-  "contracts": 881959,
-  "total_value_bdt": 7532107950000.0,
+  "contracts": 882095,
+  "total_value_bdt": 7533153090000.0,
   "years": [
    "2011",
    "2012",
@@ -26,12 +26,12 @@
    "01": {
     "count": 91508,
     "value_bdt": 763270250000.0,
-    "share": 0.1038
+    "share": 0.1037
    },
    "02": {
     "count": 79249,
     "value_bdt": 689023160000.0,
-    "share": 0.0899
+    "share": 0.0898
    },
    "03": {
     "count": 84931,
@@ -51,17 +51,17 @@
    "06": {
     "count": 124401,
     "value_bdt": 748810700000.0,
-    "share": 0.1411
+    "share": 0.141
    },
    "07": {
     "count": 44231,
     "value_bdt": 563316770000.0,
-    "share": 0.0502
+    "share": 0.0501
    },
    "08": {
     "count": 39383,
     "value_bdt": 511411580000.0,
-    "share": 0.0447
+    "share": 0.0446
    },
    "09": {
     "count": 40162,
@@ -79,9 +79,9 @@
     "share": 0.0708
    },
    "12": {
-    "count": 78251,
-    "value_bdt": 693242490000.0,
-    "share": 0.0887
+    "count": 78387,
+    "value_bdt": 694287630000.0,
+    "share": 0.0889
    }
   },
   "june_share_by_year": {
@@ -151,8 +151,8 @@
     "partial_year": false
    },
    "2026": {
-    "share": 0.1868,
-    "total": 102209,
+    "share": 0.1866,
+    "total": 102345,
     "partial_year": true
    }
   }
@@ -160,28 +160,28 @@
  "method_mix": {
   "overall": {
    "OTM": {
-    "count": 451898,
-    "value_bdt": 5655277650000.0
+    "count": 451937,
+    "value_bdt": 5656125650000.0
    },
    "LTM": {
-    "count": 387455,
-    "value_bdt": 1102621130000.0
+    "count": 387491,
+    "value_bdt": 1102793750000.0
    },
    "OSTETM": {
     "count": 14445,
     "value_bdt": 758485620000.0
    },
    "DPM": {
-    "count": 833,
-    "value_bdt": 5420220000.0
+    "count": 835,
+    "value_bdt": 5428060000.0
    },
    "RFQU": {
-    "count": 15053,
-    "value_bdt": 4776430000.0
+    "count": 15061,
+    "value_bdt": 4779060000.0
    },
    "RFQ": {
-    "count": 10938,
-    "value_bdt": 3087370000.0
+    "count": 10982,
+    "value_bdt": 3100500000.0
    },
    "QCBS": {
     "count": 41,
@@ -192,8 +192,8 @@
     "value_bdt": 617930000.0
    },
    "RFQL": {
-    "count": 1145,
-    "value_bdt": 359320000.0
+    "count": 1152,
+    "value_bdt": 360240000.0
    },
    "IC": {
     "count": 95,
@@ -314,13 +314,13 @@
     "DPM": 0.0001
    },
    "2026": {
-    "OTM": 0.7681,
+    "OTM": 0.7682,
     "DPM": 0.0072,
     "LTM": 0.1436,
     "RFQL": 0.0005,
     "RFQ": 0.0037,
     "RFQU": 0.0046,
-    "OSTETM": 0.0694,
+    "OSTETM": 0.0693,
     "SSS": 0.0009,
     "QCBS": 0.0015,
     "SFB": 0.0001,
@@ -330,79 +330,79 @@
  },
  "concentration": {
   "national": {
-   "vendors": 56991,
+   "vendors": 57003,
    "hhi": 7.6,
-   "top10_share": 0.0538
+   "top10_share": 0.0537
   },
   "by_ministry": [
    {
     "ministry": "Ministry of Local Government, Rural Development and Co-operatives",
     "hhi": 8.1,
-    "vendors": 37314,
-    "value_bdt": 3065887560000.0,
+    "vendors": 37318,
+    "value_bdt": 3066349140000.0,
     "top5_share": 0.039
    },
    {
     "ministry": "Ministry of Road Transport and Bridges",
     "hhi": 77.1,
-    "vendors": 5429,
-    "value_bdt": 992850820000.0,
-    "top5_share": 0.1336
+    "vendors": 5430,
+    "value_bdt": 993271590000.0,
+    "top5_share": 0.1335
    },
    {
     "ministry": "Ministry of Education",
     "hhi": 11.5,
-    "vendors": 14698,
-    "value_bdt": 743095140000.0,
+    "vendors": 14702,
+    "value_bdt": 743155590000.0,
     "top5_share": 0.0433
    },
    {
     "ministry": "Ministry of Water Resources",
     "hhi": 67.6,
-    "vendors": 5648,
-    "value_bdt": 697297290000.0,
+    "vendors": 5649,
+    "value_bdt": 697297950000.0,
     "top5_share": 0.1251
    },
    {
     "ministry": "Ministry of Housing and Public Works",
     "hhi": 50.0,
-    "vendors": 9718,
-    "value_bdt": 621498690000.0,
+    "vendors": 9719,
+    "value_bdt": 621499430000.0,
     "top5_share": 0.1027
    },
    {
     "ministry": "Ministry of Energy, Power and Mineral Resources",
     "hhi": 76.2,
-    "vendors": 5679,
-    "value_bdt": 304027830000.0,
+    "vendors": 5681,
+    "value_bdt": 304033230000.0,
     "top5_share": 0.1383
    },
    {
     "ministry": "Ministry of Shipping",
     "hhi": 78.5,
     "vendors": 2179,
-    "value_bdt": 167920510000.0,
+    "value_bdt": 167927590000.0,
     "top5_share": 0.1325
    },
    {
     "ministry": "Ministry of Health and Family Welfare",
     "hhi": 40.4,
-    "vendors": 4805,
-    "value_bdt": 156407840000.0,
-    "top5_share": 0.0867
+    "vendors": 4806,
+    "value_bdt": 156445470000.0,
+    "top5_share": 0.0866
    },
    {
     "ministry": "Ministry of Agriculture",
     "hhi": 66.4,
-    "vendors": 3971,
-    "value_bdt": 115146220000.0,
+    "vendors": 3980,
+    "value_bdt": 115153810000.0,
     "top5_share": 0.1287
    },
    {
     "ministry": "Ministry of Home Affairs",
     "hhi": 114.5,
     "vendors": 2224,
-    "value_bdt": 91668000000.0,
+    "value_bdt": 91678520000.0,
     "top5_share": 0.1794
    },
    {
@@ -414,16 +414,16 @@
    },
    {
     "ministry": "Ministry of Post, Telecommunications & Information Technology",
-    "hhi": 228.4,
-    "vendors": 744,
-    "value_bdt": 54013900000.0,
+    "hhi": 228.3,
+    "vendors": 747,
+    "value_bdt": 54016230000.0,
     "top5_share": 0.2413
    },
    {
     "ministry": "Ministry of Fisheries & Livestock",
     "hhi": 200.3,
     "vendors": 1193,
-    "value_bdt": 53459430000.0,
+    "value_bdt": 53464840000.0,
     "top5_share": 0.2523
    },
    {
@@ -587,14 +587,6 @@
     "top_vendor": "NATIONTECH-BANGA (JV)"
    },
    {
-    "office": "Naogaon road Division",
-    "ministry": "Ministry of Road Transport and Bridges",
-    "top_vendor_share": 0.5434,
-    "value_bdt": 2559680000.0,
-    "count": 516,
-    "top_vendor": "Muhammad Aminul Haque (Pvt.) Ltd."
-   },
-   {
     "office": "Agency Program Director, BMDA Part, BMDA, Head Office, Rajshahi",
     "ministry": "Ministry of Agriculture",
     "top_vendor_share": 0.5421,
@@ -609,6 +601,14 @@
     "value_bdt": 1407020000.0,
     "count": 198,
     "top_vendor": "M/S Kamal Enterprise"
+   },
+   {
+    "office": "Add Chief Engr Office",
+    "ministry": "Ministry of Local Government, Rural Development and Co-operatives",
+    "top_vendor_share": 0.5205,
+    "value_bdt": 553380000.0,
+    "count": 165,
+    "top_vendor": "Taher Brothers Ltd. - Mazid Sons Construction Ltd. JV"
    }
   ],
   "thresholds": {
@@ -620,8 +620,8 @@
   "top_price_points": [
    {
     "value_bdt": 290000.0,
-    "count": 17611,
-    "ltm_share": 0.8638,
+    "count": 17612,
+    "ltm_share": 0.8637,
     "top_method": "LTM"
    },
    {
@@ -632,19 +632,19 @@
    },
    {
     "value_bdt": 280000.0,
-    "count": 14666,
-    "ltm_share": 0.8662,
+    "count": 14669,
+    "ltm_share": 0.866,
     "top_method": "LTM"
    },
    {
     "value_bdt": 470000.0,
-    "count": 13256,
+    "count": 13257,
     "ltm_share": 0.8789,
     "top_method": "LTM"
    },
    {
     "value_bdt": 480000.0,
-    "count": 12534,
+    "count": 12536,
     "ltm_share": 0.8656,
     "top_method": "LTM"
    },
@@ -662,20 +662,20 @@
    },
    {
     "value_bdt": 380000.0,
-    "count": 9595,
-    "ltm_share": 0.8444,
+    "count": 9596,
+    "ltm_share": 0.8443,
     "top_method": "LTM"
    },
    {
     "value_bdt": 500000.0,
-    "count": 9150,
-    "ltm_share": 0.3552,
+    "count": 9153,
+    "ltm_share": 0.3551,
     "top_method": "OTM"
    },
    {
     "value_bdt": 1420000.0,
-    "count": 8745,
-    "ltm_share": 0.9341,
+    "count": 8748,
+    "ltm_share": 0.9342,
     "top_method": "LTM"
    },
    {
@@ -698,19 +698,19 @@
    },
    {
     "value_bdt": 760000.0,
-    "count": 6902,
-    "ltm_share": 0.8432,
+    "count": 6903,
+    "ltm_share": 0.8433,
     "top_method": "LTM"
    },
    {
     "value_bdt": 1900000.0,
-    "count": 6776,
+    "count": 6777,
     "ltm_share": 0.9147,
     "top_method": "LTM"
    },
    {
     "value_bdt": 270000.0,
-    "count": 6454,
+    "count": 6455,
     "ltm_share": 0.1898,
     "top_method": "OTM"
    },
@@ -722,7 +722,7 @@
    },
    {
     "value_bdt": 1140000.0,
-    "count": 5712,
+    "count": 5713,
     "ltm_share": 0.8755,
     "top_method": "LTM"
    },
@@ -740,8 +740,8 @@
    },
    {
     "value_bdt": 1000000.0,
-    "count": 4967,
-    "ltm_share": 0.4824,
+    "count": 4970,
+    "ltm_share": 0.4825,
     "top_method": "LTM"
    },
    {
@@ -752,8 +752,8 @@
    },
    {
     "value_bdt": 100000.0,
-    "count": 4312,
-    "ltm_share": 0.288,
+    "count": 4318,
+    "ltm_share": 0.2876,
     "top_method": "OTM"
    },
    {
@@ -770,68 +770,68 @@
    }
   ],
   "top20_share_of_all_contracts": 0.2133,
-  "distinct_values": 18587,
+  "distinct_values": 18588,
   "ltm_share_overall": 0.4393,
   "histogram_lakh_bins": {
-   "0": 15304,
-   "1": 36734,
-   "2": 63076,
-   "3": 44866,
-   "4": 58898,
-   "5": 36904,
-   "6": 27198,
-   "7": 26870,
-   "8": 22406,
-   "9": 36564,
-   "10": 20207,
-   "11": 17826,
+   "0": 15309,
+   "1": 36757,
+   "2": 63092,
+   "3": 44874,
+   "4": 58903,
+   "5": 36912,
+   "6": 27199,
+   "7": 26874,
+   "8": 22411,
+   "9": 36567,
+   "10": 20210,
+   "11": 17827,
    "12": 13123,
-   "13": 13971,
-   "14": 19510,
+   "13": 13974,
+   "14": 19514,
    "15": 10264,
    "16": 8753,
-   "17": 9651,
+   "17": 9652,
    "18": 10656,
-   "19": 14543,
+   "19": 14544,
    "20": 8243,
-   "21": 6818,
-   "22": 7577,
+   "21": 6819,
+   "22": 7578,
    "23": 8587,
    "24": 7153,
-   "25": 5924,
-   "26": 5976,
+   "25": 5926,
+   "26": 5977,
    "27": 6251,
    "28": 7134,
    "29": 5513,
    "30": 4831,
-   "31": 4408,
-   "32": 4241,
-   "33": 4140,
+   "31": 4409,
+   "32": 4243,
+   "33": 4141,
    "34": 3998,
    "35": 4086,
    "36": 4100,
    "37": 3621,
-   "38": 4035,
+   "38": 4036,
    "39": 3555,
-   "40": 3746,
-   "41": 3052,
+   "40": 3747,
+   "41": 3053,
    "42": 3236,
    "43": 3131,
    "44": 3940,
    "45": 3420,
    "46": 2765,
-   "47": 3563,
-   "48": 2631,
+   "47": 3564,
+   "48": 2634,
    "49": 3180,
    "50": 2818,
    "51": 2359,
-   "52": 2388,
+   "52": 2389,
    "53": 2413,
    "54": 2500,
-   "55": 2136,
+   "55": 2137,
    "56": 2230,
-   "57": 2294,
-   "58": 2371,
+   "57": 2295,
+   "58": 2372,
    "59": 2173
   }
  },
@@ -855,13 +855,13 @@
    "ltm_share": 0.1707
   },
   "Elected Government (2026–)": {
-   "count": 79853,
-   "value_bdt": 548858420000.0,
-   "observed_span_days": 308,
-   "contracts_per_day": 259.26,
-   "value_bdt_per_day": 1782007857.14,
+   "count": 79989,
+   "value_bdt": 549903560000.0,
+   "observed_span_days": 309,
+   "contracts_per_day": 258.86,
+   "value_bdt_per_day": 1779623171.52,
    "otm_share": 0.8157,
-   "ltm_share": 0.1233
+   "ltm_share": 0.1234
   }
  }
 }

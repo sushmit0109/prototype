@@ -2,10 +2,10 @@
  "meta": {
   "plan_line_items": 750512,
   "plan_packages_with_estimate": 747363,
-  "contracts_scanned": 881959,
-  "matched_pairs": 120122,
+  "contracts_scanned": 882095,
+  "matched_pairs": 120123,
   "match_rate_of_plan": 0.1607,
-  "generic_refs_excluded": 4075,
+  "generic_refs_excluded": 4076,
   "pairs_excluded_generic": 2559,
   "pairs_excluded_sanity": 292
  },
@@ -19,7 +19,7 @@
   "buckets": {
    "<70%": 2755,
    "70-85%": 7588,
-   "85-95%": 64368,
+   "85-95%": 64369,
    "95-100%": 36909,
    "100-115%": 7564,
    ">115%": 938
@@ -55,7 +55,7 @@
    "0.87": 1672,
    "0.88": 2343,
    "0.89": 3728,
-   "0.90": 23921,
+   "0.90": 23922,
    "0.91": 2272,
    "0.92": 1599,
    "0.93": 8990,
@@ -98,7 +98,7 @@
   },
   "discount_spikes": {
    "at_10pct_below": {
-    "count": 23933,
+    "count": 23934,
     "share": 0.1992
    },
    "at_5pct_below": {
@@ -123,11 +123,11 @@
   }
  },
  "method_change": {
-  "unchanged": 119894,
+  "unchanged": 119895,
   "less_open_than_planned": 85,
   "more_open_than_planned": 143,
   "top_transitions": {
-   "OTM->OTM": 61096,
+   "OTM->OTM": 61097,
    "LTM->LTM": 55376,
    "RFQU->RFQU": 2083,
    "OSTETM->OSTETM": 934,
@@ -608,7 +608,7 @@
    },
    {
     "ministry": "Ministry of Road Transport and Bridges",
-    "matched_pairs": 27315,
+    "matched_pairs": 27316,
     "median_ratio": 0.9,
     "iqr": 0.0281,
     "share_above_115": 0.0052,
@@ -738,11 +738,11 @@
    },
    {
     "year": "2026",
-    "matched_pairs": 11775,
+    "matched_pairs": 11776,
     "median_ratio": 0.9429,
     "iqr": 0.0522,
     "share_above_115": 0.0017,
-    "share_at_10pct_below": 0.0607
+    "share_at_10pct_below": 0.0608
    }
   ],
   "by_era": [
@@ -764,11 +764,11 @@
    },
    {
     "era": "Elected Government (2026–)",
-    "matched_pairs": 9357,
+    "matched_pairs": 9358,
     "median_ratio": 0.9444,
     "iqr": 0.055,
     "share_above_115": 0.0017,
-    "share_at_10pct_below": 0.054
+    "share_at_10pct_below": 0.0541
    }
   ],
   "min_pairs_for_ministry": 30

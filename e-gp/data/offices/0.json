@@ -387,11 +387,11 @@
     "count": 8
    },
    {
-    "phrase": "Item Size Gm Sheets",
+    "phrase": "Size Gm Sheets Ream",
     "count": 8
    },
    {
-    "phrase": "Size Gm Sheets Ream",
+    "phrase": "Item Size Gm Sheets",
     "count": 8
    },
    {
@@ -407,7 +407,7 @@
     "count": 7
    },
    {
-    "phrase": "Printers Ink-jet Printers Fax",
+    "phrase": "Basic Weight Gsm Size",
     "count": 4
    }
   ],
@@ -647,7 +647,7 @@
     "count": 3
    },
    {
-    "phrase": "Goods Offset Paper Gsm",
+    "phrase": "Paper Gsm White Paper",
     "count": 3
    }
   ],
@@ -1186,15 +1186,15 @@
     "count": 4
    },
    {
+    "phrase": "Other Equipment Laptop Desktop",
+    "count": 3
+   },
+   {
     "phrase": "Computer and Other Equipment",
     "count": 3
    },
    {
     "phrase": "Equipment Laptop Desktop Computer",
-    "count": 3
-   },
-   {
-    "phrase": "Other Equipment Laptop Desktop",
     "count": 3
    },
    {
@@ -2969,20 +2969,20 @@
   ]
  },
  "7080": {
-  "value_bdt": 22340000.0,
-  "count": 20,
+  "value_bdt": 24850000.0,
+  "count": 21,
   "by_year": {
    "2025": {
     "value_bdt": 1180000.0,
     "count": 2
    },
    "2026": {
-    "value_bdt": 21160000.0,
-    "count": 18
+    "value_bdt": 23670000.0,
+    "count": 19
    }
   },
   "by_nature": {
-   "Goods": 3,
+   "Goods": 4,
    "Services": 3
   },
   "top_vendors": [
@@ -3002,26 +3002,26 @@
     "count": 1
    },
    {
-    "company": "KSF Trade Ltd.",
-    "value_bdt": 2420000.0,
+    "company": "Veracity Technologies (BD.) Ltd.",
+    "value_bdt": 2510000.0,
     "count": 1
    },
    {
-    "company": "Jomadder Enterprise",
-    "value_bdt": 2210000.0,
-    "count": 4
+    "company": "KSF Trade Ltd.",
+    "value_bdt": 2420000.0,
+    "count": 1
    }
   ],
   "top_districts": [
    {
     "district": "Dhaka",
-    "count": 20
+    "count": 21
    }
   ],
   "top_phrases": [
    {
     "phrase": "Single Work",
-    "count": 4
+    "count": 5
    }
   ],
   "top_contracts": [
@@ -3047,18 +3047,18 @@
     "description": "CAPI Application Software for Mouza listing Survey & cost of production 4 surveys"
    },
    {
+    "package_ref": "52.01.0000.352.07.012.25.1059",
+    "awarded_to": "Veracity Technologies (BD.) Ltd.",
+    "value_bdt": 2510000.0,
+    "contract_signing_date": "2026-12-23",
+    "description": "Single Work"
+   },
+   {
     "package_ref": "52.01.0000.352.11.001.2025.60",
     "awarded_to": "KSF Trade Ltd.",
     "value_bdt": 2420000.0,
     "contract_signing_date": "2026-03-08",
     "description": "Manpower Outsourcing"
-   },
-   {
-    "package_ref": "52.01.0000.352.07.010.25.275",
-    "awarded_to": "Dymaxx Engineering (Pvt.) Limited",
-    "value_bdt": 1800000.0,
-    "contract_signing_date": "2026-04-07",
-    "description": "Purchase of Survey Material-02 (Umbrella)"
    }
   ]
  },
