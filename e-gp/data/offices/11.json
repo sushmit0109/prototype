@@ -67,11 +67,7 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Development Site Office Boundary",
-    "count": 4
-   },
-   {
-    "phrase": "Boundary Wall River Training",
+    "phrase": "Site Office Boundary Wall",
     "count": 4
    },
    {
@@ -79,7 +75,7 @@
     "count": 4
    },
    {
-    "phrase": "Site Office Boundary Wall",
+    "phrase": "Boundary Wall River Training",
     "count": 4
    },
    {
@@ -87,11 +83,15 @@
     "count": 4
    },
    {
-    "phrase": "Office Boundary Wall River",
+    "phrase": "Development Site Office Boundary",
     "count": 4
    },
    {
     "phrase": "Wall River Training Etc",
+    "count": 4
+   },
+   {
+    "phrase": "Office Boundary Wall River",
     "count": 4
    },
    {
@@ -686,15 +686,15 @@
   ],
   "top_phrases": [
    {
+    "phrase": "Dm Tolerance Shots Ins",
+    "count": 1062
+   },
+   {
+    "phrase": "Ends Dm Tolerance Shots",
+    "count": 1062
+   },
+   {
     "phrase": "Maximum Sewn Hemmed Mouth",
-    "count": 1062
-   },
-   {
-    "phrase": "Dm Tolerance Moisture Regain",
-    "count": 1062
-   },
-   {
-    "phrase": "Shots Ins Picks Dm",
     "count": 1062
    },
    {
@@ -706,11 +706,11 @@
     "count": 1062
    },
    {
-    "phrase": "Ends Dm Tolerance Shots",
+    "phrase": "Shots Ins Picks Dm",
     "count": 1062
    },
    {
-    "phrase": "Dm Tolerance Shots Ins",
+    "phrase": "Picks Dm Tolerance Moisture",
     "count": 1062
    },
    {
@@ -2321,11 +2321,11 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Food Godown Ancillary Facilities",
+    "phrase": "New Food Godown Ancillary",
     "count": 31
    },
    {
-    "phrase": "New Food Godown Ancillary",
+    "phrase": "Food Godown Ancillary Facilities",
     "count": 31
    }
   ],
@@ -3520,16 +3520,21 @@
   ]
  },
  "10165": {
-  "value_bdt": 350000.0,
-  "count": 1,
+  "value_bdt": 1150000.0,
+  "count": 3,
   "by_year": {
    "2026": {
-    "value_bdt": 350000.0,
-    "count": 1
+    "value_bdt": 1150000.0,
+    "count": 3
    }
   },
   "by_nature": {},
   "top_vendors": [
+   {
+    "company": "M/S SUN CONSTRUCTION",
+    "value_bdt": 800000.0,
+    "count": 2
+   },
    {
     "company": "S M ENTERPRISE",
     "value_bdt": 350000.0,
@@ -3539,11 +3544,25 @@
   "top_districts": [
    {
     "district": "Mymensingh",
-    "count": 1
+    "count": 3
    }
   ],
   "top_phrases": [],
   "top_contracts": [
+   {
+    "package_ref": "02 Dress Up 2026-27",
+    "awarded_to": "M/S SUN CONSTRUCTION",
+    "value_bdt": 420000.0,
+    "contract_signing_date": "2026-12-24",
+    "description": "Procurement of Dress Up of 4th Class Employee 2026-27"
+   },
+   {
+    "package_ref": "03 Stencil 2026-27",
+    "awarded_to": "M/S SUN CONSTRUCTION",
+    "value_bdt": 380000.0,
+    "contract_signing_date": "2026-12-24",
+    "description": "Procurement of Stencil Red Hunderd Colour Flexo Thiner & Related Service"
+   },
    {
     "package_ref": "26-27-01",
     "awarded_to": "S M ENTERPRISE",

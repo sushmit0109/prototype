@@ -1,12 +1,12 @@
 {
  "meta": {
-  "generated_at": "2026-12-24T00:53:15.220256+00:00",
-  "contracts_scanned": 882095,
-  "debarment_records": 1029,
-  "flag_count": 1991,
+  "generated_at": "2026-12-25T00:47:29.830693+00:00",
+  "contracts_scanned": 882226,
+  "debarment_records": 1030,
+  "flag_count": 1992,
   "by_type": {
    "active_debarment_violation": 249,
-   "post_debarment_award": 1742
+   "post_debarment_award": 1743
   },
   "value_at_risk_bdt_active_violations": 703400000.0,
   "company_names_excluded_as_generic": 347,
@@ -7913,6 +7913,25 @@
    "debarment_reason": "You Submitted 12Nos. Fake Work Certificate in Tender ID No: 680770, 680771, 680772 and 680773 (Verified from EE, DHPE, Thakurgaon District. Submitted Fake Work Certificate Memo No: 1) 46.203.9400.061.02.005.16-467, date: 09-09-2021, 2) 46.203.9400.061.14.005.16-213, date: 29-04-2019, 3) 46.203.9400.061.02.005.16-735, date: 13-10-2019, 4) 46.203.9400.061.14.005.16-1035, date: 20-12-2020, 5) 46.203.9400.061.14.005.16 - 1054, date: 20-12-2020, 6) 46.203.9400.061.14.005.16-1055, date: 10-12-2020, 7) 46.203.9400.061.02.005.16-1065, date: 31-12-2020, 8) 46.203 .9400.061.02.005.16-142, date: 10-02-2021, 9) 46.203.9400.061.02.005.19-157, date: 22-02-2021, 10) 46. 203 .9400.061.02.005.16-201, date: 10-03-2021, 11) 46.203.9400.061.02.005.16-498, date: 15-09-2021 and 12) 46.203.9400.061.02.005.16-611, date: 08-11-2021.",
    "debarment_scope": "Unspecified",
    "era": "Interim Government (2024–2026)"
+  },
+  {
+   "flag_type": "post_debarment_award",
+   "severity": "medium",
+   "company": "Format Engineers",
+   "company_key": "format engineers",
+   "tender_id": "1315261",
+   "pkg_lot_id": "2070496",
+   "procuring_entity": "Office of the Executive Engineer,EED,Rangpur, District.",
+   "ministry": "Ministry of Education",
+   "district": "Rangpur",
+   "contract_signing_date": "2026-12-24",
+   "value_bdt": 14980000.0,
+   "debar_start": "08-Aug-2022",
+   "debar_end": "07-Aug-2024",
+   "debarred_by": "Organization Name: Local Government Engineering Department (LGED) ;",
+   "debarment_reason": "You Submitted 12Nos. Fake Work Certificate in Tender ID No: 680770, 680771, 680772 and 680773 (Verified from EE, DHPE, Thakurgaon District. Submitted Fake Work Certificate Memo No: 1) 46.203.9400.061.02.005.16-467, date: 09-09-2021, 2) 46.203.9400.061.14.005.16-213, date: 29-04-2019, 3) 46.203.9400.061.02.005.16-735, date: 13-10-2019, 4) 46.203.9400.061.14.005.16-1035, date: 20-12-2020, 5) 46.203.9400.061.14.005.16 - 1054, date: 20-12-2020, 6) 46.203.9400.061.14.005.16-1055, date: 10-12-2020, 7) 46.203.9400.061.02.005.16-1065, date: 31-12-2020, 8) 46.203 .9400.061.02.005.16-142, date: 10-02-2021, 9) 46.203.9400.061.02.005.19-157, date: 22-02-2021, 10) 46. 203 .9400.061.02.005.16-201, date: 10-03-2021, 11) 46.203.9400.061.02.005.16-498, date: 15-09-2021 and 12) 46.203.9400.061.02.005.16-611, date: 08-11-2021.",
+   "debarment_scope": "Unspecified",
+   "era": "Elected Government (2026–)"
   },
   {
    "flag_type": "post_debarment_award",

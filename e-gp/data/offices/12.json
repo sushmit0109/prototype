@@ -1,7 +1,7 @@
 {
  "869": {
-  "value_bdt": 642300000.0,
-  "count": 41,
+  "value_bdt": 644290000.0,
+  "count": 42,
   "by_year": {
    "2015": {
     "value_bdt": 11800000.0,
@@ -44,12 +44,12 @@
     "count": 3
    },
    "2026": {
-    "value_bdt": 43690000.0,
-    "count": 12
+    "value_bdt": 45680000.0,
+    "count": 13
    }
   },
   "by_nature": {
-   "Goods": 20,
+   "Goods": 21,
    "Works": 15
   },
   "top_vendors": [
@@ -82,7 +82,7 @@
   "top_districts": [
    {
     "district": "Dhaka",
-    "count": 41
+    "count": 42
    }
   ],
   "top_phrases": [
@@ -91,7 +91,7 @@
     "count": 13
    },
    {
-    "phrase": "Including Civil Sanitary Electrical",
+    "phrase": "Lonjoni Para Borua Khilkhet",
     "count": 4
    },
    {
@@ -99,7 +99,7 @@
     "count": 4
    },
    {
-    "phrase": "Lonjoni Para Borua Khilkhet",
+    "phrase": "Including Civil Sanitary Electrical",
     "count": 4
    },
    {
@@ -107,11 +107,11 @@
     "count": 4
    },
    {
-    "phrase": "Work Including Civil Sanitary",
+    "phrase": "Welfare Board Lonjoni Para",
     "count": 3
    },
    {
-    "phrase": "Earners Welfare Board Lonjoni",
+    "phrase": "Work Including Civil Sanitary",
     "count": 3
    },
    {
@@ -495,27 +495,27 @@
     "count": 3
    },
    {
-    "phrase": "Booklet File Folder Calendar",
-    "count": 3
-   },
-   {
     "phrase": "File Folder Calendar Etc",
     "count": 3
    },
    {
-    "phrase": "Printer Toner Photocopier Toner",
+    "phrase": "Booklet File Folder Calendar",
     "count": 3
    },
    {
-    "phrase": "Field Center Printer Toner",
-    "count": 3
-   },
-   {
-    "phrase": "Toner Keyboard Mouse Pen",
+    "phrase": "Toner Photocopier Toner Keyboard",
     "count": 3
    },
    {
     "phrase": "Keyboard Mouse Pen Drive",
+    "count": 3
+   },
+   {
+    "phrase": "Consumables for and Field",
+    "count": 3
+   },
+   {
+    "phrase": "Printer Toner Photocopier Toner",
     "count": 3
    }
   ],
@@ -620,15 +620,15 @@
     "count": 14
    },
    {
-    "phrase": "Equipment and Related Services",
-    "count": 14
-   },
-   {
     "phrase": "Services for Technical Training",
     "count": 14
    },
    {
     "phrase": "Related Services for Technical",
+    "count": 14
+   },
+   {
+    "phrase": "Equipment and Related Services",
     "count": 14
    },
    {
@@ -1047,11 +1047,11 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Training Materials Supply Work",
+    "phrase": "Teaching Training Materials Supply",
     "count": 4
    },
    {
-    "phrase": "Teaching Training Materials Supply",
+    "phrase": "Training Materials Supply Work",
     "count": 4
    },
    {
@@ -1327,11 +1327,11 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Raw Materials and Spare",
+    "phrase": "Materials and Spare Parts",
     "count": 3
    },
    {
-    "phrase": "Materials and Spare Parts",
+    "phrase": "Raw Materials and Spare",
     "count": 3
    },
    {
@@ -2257,16 +2257,16 @@
   ]
  },
  "7276": {
-  "value_bdt": 2330000.0,
-  "count": 6,
+  "value_bdt": 3010000.0,
+  "count": 7,
   "by_year": {
    "2025": {
     "value_bdt": 1580000.0,
     "count": 4
    },
    "2026": {
-    "value_bdt": 750000.0,
-    "count": 2
+    "value_bdt": 1430000.0,
+    "count": 3
    }
   },
   "by_nature": {},
@@ -2275,6 +2275,11 @@
     "company": "M/S Taki Enterprise",
     "value_bdt": 1430000.0,
     "count": 3
+   },
+   {
+    "company": "INNOVATIVE ENTERPRISE",
+    "value_bdt": 680000.0,
+    "count": 1
    },
    {
     "company": "M/S HUMAYRA CONSTRUCTION",
@@ -2290,7 +2295,7 @@
   "top_districts": [
    {
     "district": "Patuakhali",
-    "count": 6
+    "count": 7
    }
   ],
   "top_phrases": [
@@ -2308,6 +2313,13 @@
    }
   ],
   "top_contracts": [
+   {
+    "package_ref": "49.01.7800.000.07.001.25.182 Date:20/12/2026",
+    "awarded_to": "INNOVATIVE ENTERPRISE",
+    "value_bdt": 680000.0,
+    "contract_signing_date": "2026-12-24",
+    "description": "Supply of tools & equipment for new lab establishment of Beautification trade ."
+   },
    {
     "package_ref": "49.01.7800.000.07.001.25.167 Date:9/12/2026",
     "awarded_to": "M/S Taki Enterprise",
@@ -2335,13 +2347,6 @@
     "value_bdt": 350000.0,
     "contract_signing_date": "2025-12-09",
     "description": "Procurement of raw materials & spare parts for July-Sept/25 Session various trade at TTC patuakhali."
-   },
-   {
-    "package_ref": "49.01.7800.000.07.01.25.99 Date: 23/11/202",
-    "awarded_to": "M/S AKI ENTERPRISE",
-    "value_bdt": 300000.0,
-    "contract_signing_date": "2025-12-02",
-    "description": "Repair & Maintenance academic building at TTC Patuakhali."
    }
   ]
  },
@@ -2490,7 +2495,11 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Material for Training Masonry",
+    "phrase": "Training Masonry and Graphics",
+    "count": 3
+   },
+   {
+    "phrase": "Masonry and Graphics Occupation",
     "count": 3
    },
    {
@@ -2498,11 +2507,7 @@
     "count": 3
    },
    {
-    "phrase": "Training Masonry and Graphics",
-    "count": 3
-   },
-   {
-    "phrase": "Masonry and Graphics Occupation",
+    "phrase": "Material for Training Masonry",
     "count": 3
    },
    {
@@ -2615,11 +2620,11 @@
     "count": 4
    },
    {
-    "phrase": "Spare Parts for Different",
+    "phrase": "Parts for Different Trade",
     "count": 4
    },
    {
-    "phrase": "Parts for Different Trade",
+    "phrase": "Spare Parts for Different",
     "count": 4
    },
    {
@@ -2709,11 +2714,11 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Materials for Deferent Trade",
+    "phrase": "Raw Materials for Deferent",
     "count": 6
    },
    {
-    "phrase": "Raw Materials for Deferent",
+    "phrase": "Materials for Deferent Trade",
     "count": 6
    }
   ],
@@ -2804,11 +2809,11 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Tools Equipment and Raw",
+    "phrase": "Equipment and Raw Materials",
     "count": 4
    },
    {
-    "phrase": "Equipment and Raw Materials",
+    "phrase": "Tools Equipment and Raw",
     "count": 4
    },
    {
@@ -2905,11 +2910,11 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Tools and Equipment",
+    "phrase": "Equipment for Bogura",
     "count": 4
    },
    {
-    "phrase": "Equipment for Bogura",
+    "phrase": "Tools and Equipment",
     "count": 4
    },
    {

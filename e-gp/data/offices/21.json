@@ -1093,11 +1093,11 @@
     "count": 9
    },
    {
-    "phrase": "Factory Building Having Foundation",
+    "phrase": "Standard Factory Building Having",
     "count": 8
    },
    {
-    "phrase": "Standard Factory Building Having",
+    "phrase": "Factory Building Having Foundation",
     "count": 8
    },
    {
@@ -1250,11 +1250,11 @@
     "count": 6
    },
    {
-    "phrase": "Repair Painting",
+    "phrase": "External Repair",
     "count": 5
    },
    {
-    "phrase": "External Repair",
+    "phrase": "Repair Painting",
     "count": 5
    }
   ],
@@ -4019,15 +4019,15 @@
     "count": 3
    },
    {
+    "phrase": "Mujib Shilpa Nagar Development",
+    "count": 3
+   },
+   {
     "phrase": "Shilpa Nagar Development Project",
     "count": 3
    },
    {
     "phrase": "Bangabandhu Sheikh Mujib Shilpa",
-    "count": 3
-   },
-   {
-    "phrase": "Mujib Shilpa Nagar Development",
     "count": 3
    }
   ],
@@ -4183,11 +4183,11 @@
     "count": 4
    },
    {
-    "phrase": "Window Along Repair-painting",
+    "phrase": "Steel Window Along",
     "count": 3
    },
    {
-    "phrase": "Steel Window Along",
+    "phrase": "Window Along Repair-painting",
     "count": 3
    },
    {
@@ -4825,11 +4825,11 @@
     "count": 3
    },
    {
-    "phrase": "Network Group Patuakhali Project",
+    "phrase": "Distribution Network Group Patuakhali",
     "count": 3
    },
    {
-    "phrase": "Water Distribution Network Group",
+    "phrase": "Network Group Patuakhali Project",
     "count": 3
    }
   ],
@@ -4926,11 +4926,11 @@
     "count": 8
    },
    {
-    "phrase": "Sector Karnaphuli North Patenga",
+    "phrase": "Plot Sector Karnaphuli North",
     "count": 4
    },
    {
-    "phrase": "Plot Sector Karnaphuli North",
+    "phrase": "Sector Karnaphuli North Patenga",
     "count": 4
    },
    {
@@ -4942,7 +4942,7 @@
     "count": 3
    },
    {
-    "phrase": "Dense Bituminous Carpeting Plot",
+    "phrase": "Carpeting Plot Sector Karnaphuli",
     "count": 3
    },
    {
@@ -4950,7 +4950,7 @@
     "count": 3
    },
    {
-    "phrase": "Carpeting Plot Sector Karnaphuli",
+    "phrase": "Bituminous Carpeting Plot Sector",
     "count": 3
    }
   ],
@@ -5427,16 +5427,16 @@
   ]
  },
  "8024": {
-  "value_bdt": 41310000.0,
-  "count": 10,
+  "value_bdt": 44350000.0,
+  "count": 11,
   "by_year": {
    "2026": {
-    "value_bdt": 41310000.0,
-    "count": 10
+    "value_bdt": 44350000.0,
+    "count": 11
    }
   },
   "by_nature": {
-   "Goods": 5
+   "Goods": 6
   },
   "top_vendors": [
    {
@@ -5450,6 +5450,11 @@
     "count": 1
    },
    {
+    "company": "M/S. ISLAM ENTERPRISE",
+    "value_bdt": 3040000.0,
+    "count": 1
+   },
+   {
     "company": "Intimacy Computer & Solutions",
     "value_bdt": 2750000.0,
     "count": 1
@@ -5458,31 +5463,30 @@
     "company": "SIMPEX CORPORATION",
     "value_bdt": 2710000.0,
     "count": 1
-   },
-   {
-    "company": "R.K TRADE INTERNATIONAL",
-    "value_bdt": 980000.0,
-    "count": 2
    }
   ],
   "top_districts": [
    {
     "district": "Dhaka",
-    "count": 10
+    "count": 11
    }
   ],
   "top_phrases": [
+   {
+    "phrase": "Executive Office Dhanmondi Dhaka",
+    "count": 3
+   },
    {
     "phrase": "Complex Dhanmondi Dhaka",
     "count": 4
    },
    {
     "phrase": "Dhanmondi Dhaka",
-    "count": 6
+    "count": 7
    },
    {
     "phrase": "Executive Office",
-    "count": 4
+    "count": 5
    },
    {
     "phrase": "Various Electronics",
@@ -5505,6 +5509,13 @@
     "description": "Supply of Different types of Office Furniture at BEPZA Complex"
    },
    {
+    "package_ref": "03.06.2616.308.07.006.26-",
+    "awarded_to": "M/S. ISLAM ENTERPRISE",
+    "value_bdt": 3040000.0,
+    "contract_signing_date": "2026-12-24",
+    "description": "Supply of Toner for Printer & Photocopier at BEPZA Executive Office Dhanmondi Dhaka."
+   },
+   {
     "package_ref": "03.06.2616.308.07.171.2026-",
     "awarded_to": "Intimacy Computer & Solutions",
     "value_bdt": 2750000.0,
@@ -5517,13 +5528,6 @@
     "value_bdt": 2710000.0,
     "contract_signing_date": "2026-04-21",
     "description": "Supply of Camera to BEPZA Executive Office and Governed Zones & Projects."
-   },
-   {
-    "package_ref": "03.06.2616.308.07.238.26",
-    "awarded_to": "M/S. Ashraf Trading Corporation",
-    "value_bdt": 820000.0,
-    "contract_signing_date": "2026-06-14",
-    "description": "Supply of Liveries and Uniforms at BEPZA Executive Office Dhanmondi Dhaka"
    }
   ]
  },
