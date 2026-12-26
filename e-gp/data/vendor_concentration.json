@@ -1,7 +1,7 @@
 {
  "meta": {
   "method": "Herfindahl-Hirschman Index (sum of squared vendor value-shares, 0-1 scale) per district per calendar month, vendor identity via entity.normalize_company. Cells with fewer than 3 contracts are dropped as too thin to produce a meaningful concentration estimate (a single contract is HHI=1.0 by construction, regardless of anything about the district).",
-  "total_contracts": 882226,
+  "total_contracts": 882227,
   "district_month_cells_total": 10232,
   "district_month_cells_kept": 9821,
   "min_contracts_for_hhi": 3,
@@ -70363,11 +70363,11 @@
      "top_vendor_display": "Baset Prokousholi Limited-M/S Mominul Hoque JV"
     },
     "2026-12": {
-     "hhi": 0.3766,
+     "hhi": 0.3761,
      "n_vendors": 56,
-     "n_contracts": 76,
-     "total_value_bdt": 591990000.0,
-     "top_vendor_share": 0.6044,
+     "n_contracts": 77,
+     "total_value_bdt": 592390000.0,
+     "top_vendor_share": 0.604,
      "top_vendor_display": "M/S. Mostafa Kamal"
     }
    }

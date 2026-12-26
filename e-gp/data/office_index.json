@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated_office_count": 10384,
+  "generated_office_count": 10385,
   "ministry_count": 48,
   "division_count": 30,
-  "contracts_scanned": 882226,
+  "contracts_scanned": 882227,
   "nature_matched": 466029,
   "nature_match_rate": 0.5282
  },
@@ -67,9 +67,9 @@
   {
    "id": 13,
    "name": "Ministry of Agriculture",
-   "value_bdt": 116177330000.0,
-   "count": 26576,
-   "office_count": 701
+   "value_bdt": 116177730000.0,
+   "count": 26577,
+   "office_count": 702
   },
   {
    "id": 26,
@@ -79415,6 +79415,14 @@
   {
    "id": 10032,
    "name": "Deputy Director Office, Munsiganj",
+   "ministry_id": 13,
+   "division_id": null,
+   "value_bdt": 400000.0,
+   "count": 1
+  },
+  {
+   "id": 10384,
+   "name": "Upazila Agriculture Office, Jagannathpur, Sunamganj",
    "ministry_id": 13,
    "division_id": null,
    "value_bdt": 400000.0,
