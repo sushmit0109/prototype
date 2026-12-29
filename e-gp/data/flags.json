@@ -1,14 +1,14 @@
 {
  "meta": {
-  "generated_at": "2026-12-27T00:32:26.157858+00:00",
-  "contracts_scanned": 882227,
+  "generated_at": "2026-12-29T03:46:21.297477+00:00",
+  "contracts_scanned": 882746,
   "debarment_records": 1030,
-  "flag_count": 1992,
+  "flag_count": 1995,
   "by_type": {
-   "active_debarment_violation": 249,
-   "post_debarment_award": 1743
+   "active_debarment_violation": 250,
+   "post_debarment_award": 1745
   },
-  "value_at_risk_bdt_active_violations": 703400000.0,
+  "value_at_risk_bdt_active_violations": 704150000.0,
   "company_names_excluded_as_generic": 347,
   "active_violations_by_era": [
    {
@@ -23,8 +23,8 @@
    },
    {
     "era": "Elected Government (2026–)",
-    "count": 7,
-    "value_bdt": 19040000.0
+    "count": 8,
+    "value_bdt": 19790000.0
    }
   ]
  },
@@ -3281,6 +3281,25 @@
   {
    "flag_type": "active_debarment_violation",
    "severity": "critical",
+   "company": "M/S TALUKDER ENGINEERING AND NETWORK REMITTANCE SERVICE",
+   "company_key": "talukder engineering and network remittance service",
+   "tender_id": "1374844",
+   "pkg_lot_id": "2248906",
+   "procuring_entity": "Operation",
+   "ministry": "Ministry of Energy, Power and Mineral Resources",
+   "district": "Sirajganj",
+   "contract_signing_date": "2026-12-27",
+   "value_bdt": 750000.0,
+   "debar_start": "03-Sep-2026",
+   "debar_end": "11-May-2028",
+   "debarred_by": "Division Name: Power Division ;",
+   "debarment_reason": "The explanation and documents submitted by the tenderer is not satisfactory.",
+   "debarment_scope": "Unspecified",
+   "era": "Elected Government (2026–)"
+  },
+  {
+   "flag_type": "active_debarment_violation",
+   "severity": "critical",
    "company": "M/S Techno Trade International",
    "company_key": "techno trade international",
    "tender_id": "111645",
@@ -4981,6 +5000,25 @@
    "district": "Chattogram",
    "contract_signing_date": "2026-07-01",
    "value_bdt": 1490000.0,
+   "debar_start": "19-Nov-2023",
+   "debar_end": "18-Nov-2025",
+   "debarred_by": "Organization Name: Chittagong University of Engineering & Technology (CUET) ;",
+   "debarment_reason": "Your participation in Tender ID 882479 Tender Name Procurement of Supply and Installation of Passenger Elevator for CUET is under investigation due to the submission of fake experience certificates and manufacturer authorization certificates . This constitutes a clear violation of ITT clause 4 Corrupt Fraudulent Collusive Coercive or Obstructive in case of Development Partner Practices which obstructs the tender process. We demand an immediate explanation as to why we should not blacklist your company and forfeit your tender security for fraudulent practices. Your response is expected by 16/11/2023. Failure to provide a satisfactory response or a lack of response will result in the initiation of the blacklisting process through eGP and the forfeiture of your tender security for this tender package.",
+   "debarment_scope": "Unspecified",
+   "era": "Elected Government (2026–)"
+  },
+  {
+   "flag_type": "post_debarment_award",
+   "severity": "medium",
+   "company": "Asian Cabbles",
+   "company_key": "asian cabbles",
+   "tender_id": "1357208",
+   "pkg_lot_id": "2185116",
+   "procuring_entity": "Senior Procurement Officer",
+   "ministry": "Ministry of Shipping",
+   "district": "Chattogram",
+   "contract_signing_date": "2026-12-27",
+   "value_bdt": 500000.0,
    "debar_start": "19-Nov-2023",
    "debar_end": "18-Nov-2025",
    "debarred_by": "Organization Name: Chittagong University of Engineering & Technology (CUET) ;",
@@ -30707,6 +30745,25 @@
    "district": "Sylhet",
    "contract_signing_date": "2026-10-04",
    "value_bdt": 470000.0,
+   "debar_start": "11-Jan-2017",
+   "debar_end": "10-Jan-2018",
+   "debarred_by": "Organization Name: Local Government Engineering Department (LGED) ;",
+   "debarment_reason": "Dear Tenderer, With reference to your tender submitted on 19 October, 2016 (e-Tender ID No:64793; Contract Package No: e-Tender/PEDP-III/SLT/2016-17/W16.7) for Renovation and Extension of Sylhet Divisional Deputy Director Office(Primary Education), we would like to inform you that, it is clear from the verification report issued by the Manager (Executive Engineer), Sylhet 20 MW Power Station, Bangladesh Power Development Board, Kumargaon, Sylhet, Vide Memo No. : 6.12/2016-17/170 Dated: 2/11/2016, you have submitted a fraud work completion certificate with your tender. That means, you have done a Fraudulent Practice pursuant to Rules 127.2(b) of PPR-2008. In this situation please clarify the actual fact and explain why PE will not take further legal steps for submitting such fraud work completion certificate pursuant to the PPR-2008 and ITT clause 4.3 of TD, within 03(Three) working days.",
+   "debarment_scope": "Unspecified",
+   "era": "Elected Government (2026–)"
+  },
+  {
+   "flag_type": "post_debarment_award",
+   "severity": "low",
+   "company": "M/s. Monir Metal",
+   "company_key": "monir metal",
+   "tender_id": "1389959",
+   "pkg_lot_id": "2273895",
+   "procuring_entity": "Executive Engineer (I&C),Sylhet 225 MW Combined Cycle Power Plant, BPDB, Sylhet.",
+   "ministry": "Ministry of Energy, Power and Mineral Resources",
+   "district": "Sylhet",
+   "contract_signing_date": "2026-12-27",
+   "value_bdt": 280000.0,
    "debar_start": "11-Jan-2017",
    "debar_end": "10-Jan-2018",
    "debarred_by": "Organization Name: Local Government Engineering Department (LGED) ;",

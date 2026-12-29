@@ -379,7 +379,7 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Size Gm Sheets Ream",
+    "phrase": "Item Size Gm Sheets",
     "count": 8
    },
    {
@@ -387,11 +387,15 @@
     "count": 8
    },
    {
-    "phrase": "Gm Sheets Ream Offset",
+    "phrase": "Stationary Item Size Gm",
     "count": 8
    },
    {
-    "phrase": "Item Size Gm Sheets",
+    "phrase": "Size Gm Sheets Ream",
+    "count": 8
+   },
+   {
+    "phrase": "Gm Sheets Ream Offset",
     "count": 8
    },
    {
@@ -399,15 +403,11 @@
     "count": 8
    },
    {
-    "phrase": "Stationary Item Size Gm",
-    "count": 8
-   },
-   {
     "phrase": "Sheets Guarantee Each Ream",
     "count": 7
    },
    {
-    "phrase": "Malaysia Taiwan Selected Case",
+    "phrase": "Paper Type Copy Paper",
     "count": 4
    }
   ],
@@ -532,8 +532,8 @@
   ]
  },
  "1401": {
-  "value_bdt": 192870000.0,
-  "count": 103,
+  "value_bdt": 195220000.0,
+  "count": 104,
   "by_year": {
    "2016": {
     "value_bdt": 6670000.0,
@@ -576,12 +576,12 @@
     "count": 9
    },
    "2026": {
-    "value_bdt": 1950000.0,
-    "count": 3
+    "value_bdt": 4300000.0,
+    "count": 4
    }
   },
   "by_nature": {
-   "Goods": 85,
+   "Goods": 86,
    "Works": 17
   },
   "top_vendors": [
@@ -614,7 +614,7 @@
   "top_districts": [
    {
     "district": "Dhaka",
-    "count": 103
+    "count": 104
    }
   ],
   "top_phrases": [
@@ -624,6 +624,10 @@
    },
    {
     "phrase": "Stationary Goods Offset Paper",
+    "count": 5
+   },
+   {
+    "phrase": "Ball Pen Other Stationaries",
     "count": 4
    },
    {
@@ -635,19 +639,15 @@
     "count": 4
    },
    {
-    "phrase": "Ball Pen Other Stationaries",
+    "phrase": "Other Stationary Goods Offset",
+    "count": 4
+   },
+   {
+    "phrase": "Offset Paper Legal Ball",
     "count": 3
    },
    {
-    "phrase": "Repairing Maintenance and Servicing",
-    "count": 3
-   },
-   {
-    "phrase": "Th Class Employee Grade",
-    "count": 3
-   },
-   {
-    "phrase": "Offset Paper Gsm White",
+    "phrase": "Goods Offset Paper Legal",
     "count": 3
    }
   ],
@@ -1186,15 +1186,15 @@
     "count": 4
    },
    {
+    "phrase": "Computer and Other Equipment",
+    "count": 3
+   },
+   {
     "phrase": "Equipment Laptop Desktop Computer",
     "count": 3
    },
    {
     "phrase": "Other Equipment Laptop Desktop",
-    "count": 3
-   },
-   {
-    "phrase": "Computer and Other Equipment",
     "count": 3
    },
    {
@@ -3152,16 +3152,25 @@
   ]
  },
  "7222": {
-  "value_bdt": 640000.0,
-  "count": 2,
+  "value_bdt": 8190000.0,
+  "count": 3,
   "by_year": {
    "2025": {
     "value_bdt": 640000.0,
     "count": 2
+   },
+   "2026": {
+    "value_bdt": 7550000.0,
+    "count": 1
    }
   },
   "by_nature": {},
   "top_vendors": [
+   {
+    "company": "Engineering Staff College, Bangladesh",
+    "value_bdt": 7550000.0,
+    "count": 1
+   },
    {
     "company": "MD. AMIR HOSSAIN",
     "value_bdt": 360000.0,
@@ -3176,11 +3185,18 @@
   "top_districts": [
    {
     "district": "Dhaka",
-    "count": 2
+    "count": 3
    }
   ],
   "top_phrases": [],
   "top_contracts": [
+   {
+    "package_ref": "21.00.0000.000.393.25.0298.26",
+    "awarded_to": "Engineering Staff College, Bangladesh",
+    "value_bdt": 7550000.0,
+    "contract_signing_date": "2026-12-27",
+    "description": "Procurement of Consulting firm for Conducting Training on Public Procurement Act (PPA 2006) Public Procurement Rules (PPR 2026) Electronic Government Procuremen"
+   },
    {
     "package_ref": "21.00.0000.000.391.07.0092.25.1140",
     "awarded_to": "MD. AMIR HOSSAIN",

@@ -602,11 +602,11 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Divisional Social",
+    "phrase": "Office Khulna",
     "count": 3
    },
    {
-    "phrase": "Office Khulna",
+    "phrase": "Divisional Social",
     "count": 3
    }
   ],
@@ -764,18 +764,6 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Bed Sheets Pillows Covers",
-    "count": 4
-   },
-   {
-    "phrase": "Mattresses Blankets Bed Sheets",
-    "count": 4
-   },
-   {
-    "phrase": "Pillows Covers Mosquito Nets",
-    "count": 4
-   },
-   {
     "phrase": "Quilts Katha Prayer Mats",
     "count": 4
    },
@@ -784,15 +772,27 @@
     "count": 4
    },
    {
-    "phrase": "Curtains for Residents Living",
-    "count": 4
-   },
-   {
     "phrase": "Nets Thin Quilts Katha",
     "count": 4
    },
    {
+    "phrase": "Curtains for Residents Living",
+    "count": 4
+   },
+   {
+    "phrase": "Window Curtains for Residents",
+    "count": 4
+   },
+   {
+    "phrase": "Blankets Bed Sheets Pillows",
+    "count": 4
+   },
+   {
     "phrase": "Sheets Pillows Covers Mosquito",
+    "count": 4
+   },
+   {
+    "phrase": "Pillows Covers Mosquito Nets",
     "count": 4
    }
   ],
@@ -1079,6 +1079,120 @@
     "value_bdt": 70000.0,
     "contract_signing_date": "2026-12-09",
     "description": "Dressing Table"
+   }
+  ]
+ },
+ "10390": {
+  "value_bdt": 170000.0,
+  "count": 1,
+  "by_year": {
+   "2026": {
+    "value_bdt": 170000.0,
+    "count": 1
+   }
+  },
+  "by_nature": {},
+  "top_vendors": [
+   {
+    "company": "Afreen Enterprise",
+    "value_bdt": 170000.0,
+    "count": 1
+   }
+  ],
+  "top_districts": [
+   {
+    "district": "Dhaka",
+    "count": 1
+   }
+  ],
+  "top_phrases": [],
+  "top_contracts": [
+   {
+    "package_ref": "41.01.3000.000.000.07.0003.26.1201",
+    "awarded_to": "Afreen Enterprise",
+    "value_bdt": 170000.0,
+    "contract_signing_date": "2026-12-27",
+    "description": "publication"
+   }
+  ]
+ },
+ "10391": {
+  "value_bdt": 160000.0,
+  "count": 1,
+  "by_year": {
+   "2026": {
+    "value_bdt": 160000.0,
+    "count": 1
+   }
+  },
+  "by_nature": {},
+  "top_vendors": [
+   {
+    "company": "Hatil Complex Ltd",
+    "value_bdt": 160000.0,
+    "count": 1
+   }
+  ],
+  "top_districts": [
+   {
+    "district": "Khulna",
+    "count": 1
+   }
+  ],
+  "top_phrases": [],
+  "top_contracts": [
+   {
+    "package_ref": "Dss/ucd1/khl/26-27/GR-01",
+    "awarded_to": "Hatil Complex Ltd",
+    "value_bdt": 160000.0,
+    "contract_signing_date": "2026-12-27",
+    "description": "Procurement of furniture for UCD office-1 khulna."
+   }
+  ]
+ },
+ "10398": {
+  "value_bdt": 170000.0,
+  "count": 2,
+  "by_year": {
+   "2026": {
+    "value_bdt": 170000.0,
+    "count": 2
+   }
+  },
+  "by_nature": {},
+  "top_vendors": [
+   {
+    "company": "DK AGRO BD",
+    "value_bdt": 90000.0,
+    "count": 1
+   },
+   {
+    "company": "K M B D Traders",
+    "value_bdt": 80000.0,
+    "count": 1
+   }
+  ],
+  "top_districts": [
+   {
+    "district": "Kishoreganj",
+    "count": 2
+   }
+  ],
+  "top_phrases": [],
+  "top_contracts": [
+   {
+    "package_ref": "Pak/Social Service/26-27/ COMPUTER",
+    "awarded_to": "DK AGRO BD",
+    "value_bdt": 90000.0,
+    "contract_signing_date": "2026-12-27",
+    "description": "Buying of computer and computer Accessories for Office"
+   },
+   {
+    "package_ref": "Pak/Social Service/Revenue 26-27 Furniture",
+    "awarded_to": "K M B D Traders",
+    "value_bdt": 80000.0,
+    "contract_signing_date": "2026-12-27",
+    "description": "Buying of Furniture for Office"
    }
   ]
  }

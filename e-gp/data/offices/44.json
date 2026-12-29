@@ -458,18 +458,23 @@
   ]
  },
  "8317": {
-  "value_bdt": 4860000.0,
-  "count": 10,
+  "value_bdt": 29990000.0,
+  "count": 13,
   "by_year": {
    "2026": {
-    "value_bdt": 4860000.0,
-    "count": 10
+    "value_bdt": 29990000.0,
+    "count": 13
    }
   },
   "by_nature": {
-   "Goods": 4
+   "Goods": 7
   },
   "top_vendors": [
+   {
+    "company": "MR. COOK RESTAURANT AND CATERING",
+    "value_bdt": 24220000.0,
+    "count": 2
+   },
    {
     "company": "Techtack BD Corporation",
     "value_bdt": 2120000.0,
@@ -481,34 +486,43 @@
     "count": 3
    },
    {
+    "company": "Shah Builders",
+    "value_bdt": 910000.0,
+    "count": 1
+   },
+   {
     "company": "M/S. S H TRADERS",
     "value_bdt": 500000.0,
-    "count": 1
-   },
-   {
-    "company": "Advance Tech Solutions",
-    "value_bdt": 410000.0,
-    "count": 1
-   },
-   {
-    "company": "Capital Electric and Engineering",
-    "value_bdt": 310000.0,
     "count": 1
    }
   ],
   "top_districts": [
    {
     "district": "Dhaka",
-    "count": 10
+    "count": 13
    }
   ],
   "top_phrases": [
    {
     "phrase": "Procurement and Supply",
-    "count": 5
+    "count": 7
    }
   ],
   "top_contracts": [
+   {
+    "package_ref": "17.01.0000.103.002.001.26-480",
+    "awarded_to": "MR. COOK RESTAURANT AND CATERING",
+    "value_bdt": 19360000.0,
+    "contract_signing_date": "2026-12-27",
+    "description": "Supply of Foods"
+   },
+   {
+    "package_ref": "17.01.0000.103.002.001.26-480",
+    "awarded_to": "MR. COOK RESTAURANT AND CATERING",
+    "value_bdt": 4860000.0,
+    "contract_signing_date": "2026-12-27",
+    "description": "Procurement and supply of Bag & Crest"
+   },
    {
     "package_ref": "17.01.0000.000.112.07.0005.26-23",
     "awarded_to": "Techtack BD Corporation",
@@ -517,32 +531,18 @@
     "description": "Procurement and supply of 12 (Twelve) All in One PC"
    },
    {
+    "package_ref": "17.01.0000.103.002.001.26-480",
+    "awarded_to": "Shah Builders",
+    "value_bdt": 910000.0,
+    "contract_signing_date": "2026-12-27",
+    "description": "Procurement and supply of Stationery Items"
+   },
+   {
     "package_ref": "17.01.0000.000.112.07.0005.26-23",
     "awarded_to": "Confidence Computer & Network",
     "value_bdt": 750000.0,
     "contract_signing_date": "2026-07-21",
     "description": "Procurement and supply of Computer Accessories"
-   },
-   {
-    "package_ref": "17.01.0000.000.110.30.0010.25-148",
-    "awarded_to": "M/S. S H TRADERS",
-    "value_bdt": 500000.0,
-    "contract_signing_date": "2026-06-10",
-    "description": "Procurement of stationary items"
-   },
-   {
-    "package_ref": "17.01.0000.109.68.001.25-335 ETIGD-5",
-    "awarded_to": "Advance Tech Solutions",
-    "value_bdt": 410000.0,
-    "contract_signing_date": "2026-06-16",
-    "description": "Procurement of Uniform for office staff"
-   },
-   {
-    "package_ref": "17.01.0000.000.112.07.0005.26-23",
-    "awarded_to": "Techtack BD Corporation",
-    "value_bdt": 370000.0,
-    "contract_signing_date": "2026-05-20",
-    "description": "Procurement and Supply of Original Toners for ETI"
    }
   ]
  },
@@ -853,6 +853,40 @@
     "value_bdt": 70000.0,
     "contract_signing_date": "2026-12-17",
     "description": "Procurement of Jeep Accessories"
+   }
+  ]
+ },
+ "10395": {
+  "value_bdt": 370000.0,
+  "count": 1,
+  "by_year": {
+   "2026": {
+    "value_bdt": 370000.0,
+    "count": 1
+   }
+  },
+  "by_nature": {},
+  "top_vendors": [
+   {
+    "company": "M/S. Akhi Enterprise",
+    "value_bdt": 370000.0,
+    "count": 1
+   }
+  ],
+  "top_districts": [
+   {
+    "district": "Chapai Nawabganj",
+    "count": 1
+   }
+  ],
+  "top_phrases": [],
+  "top_contracts": [
+   {
+    "package_ref": "17.04.7000.000.20.002.25",
+    "awarded_to": "M/S. Akhi Enterprise",
+    "value_bdt": 370000.0,
+    "contract_signing_date": "2026-12-27",
+    "description": "procurement of Desktop Computer Laptop Computer Printer and Scanner"
    }
   ]
  }
