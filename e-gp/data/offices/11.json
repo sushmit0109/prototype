@@ -67,23 +67,11 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Wall River Training Etc",
-    "count": 4
-   },
-   {
-    "phrase": "Office Boundary Wall River",
-    "count": 4
-   },
-   {
-    "phrase": "Site Land Development Site",
-    "count": 4
-   },
-   {
     "phrase": "Land Development Site Office",
     "count": 4
    },
    {
-    "phrase": "Site Office Boundary Wall",
+    "phrase": "Development Site Office Boundary",
     "count": 4
    },
    {
@@ -91,7 +79,19 @@
     "count": 4
    },
    {
-    "phrase": "Development Site Office Boundary",
+    "phrase": "Site Land Development Site",
+    "count": 4
+   },
+   {
+    "phrase": "Site Office Boundary Wall",
+    "count": 4
+   },
+   {
+    "phrase": "Wall River Training Etc",
+    "count": 4
+   },
+   {
+    "phrase": "Office Boundary Wall River",
     "count": 4
    },
    {
@@ -686,11 +686,7 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Maximum Sewn Hemmed Mouth",
-    "count": 1064
-   },
-   {
-    "phrase": "Ends Dm Tolerance Shots",
+    "phrase": "Picks Dm Tolerance Moisture",
     "count": 1064
    },
    {
@@ -698,11 +694,15 @@
     "count": 1064
    },
    {
-    "phrase": "Ins Picks Dm Tolerance",
+    "phrase": "Tolerance Shots Ins Picks",
     "count": 1064
    },
    {
-    "phrase": "Shots Ins Picks Dm",
+    "phrase": "Dm Tolerance Moisture Regain",
+    "count": 1064
+   },
+   {
+    "phrase": "Maximum Sewn Hemmed Mouth",
     "count": 1064
    },
    {
@@ -710,11 +710,11 @@
     "count": 1064
    },
    {
-    "phrase": "Tolerance Shots Ins Picks",
+    "phrase": "Ends Dm Tolerance Shots",
     "count": 1064
    },
    {
-    "phrase": "Picks Dm Tolerance Moisture",
+    "phrase": "Ins Picks Dm Tolerance",
     "count": 1064
    }
   ],
@@ -960,19 +960,19 @@
     "count": 3
    },
    {
-    "phrase": "Conveyor Belt and Bucket",
-    "count": 3
-   },
-   {
     "phrase": "Belt and Bucket Elevator",
     "count": 3
    },
    {
-    "phrase": "Bucket Elevator Belt",
+    "phrase": "Conveyor Belt and Bucket",
     "count": 3
    },
    {
     "phrase": "Rubber Conveyor Belt",
+    "count": 3
+   },
+   {
+    "phrase": "Bucket Elevator Belt",
     "count": 3
    },
    {
@@ -2043,11 +2043,11 @@
     "count": 9
    },
    {
-    "phrase": "Boundary Wall",
+    "phrase": "Repair Re-construction",
     "count": 3
    },
    {
-    "phrase": "Repair Re-construction",
+    "phrase": "Boundary Wall",
     "count": 3
    }
   ],
@@ -2880,12 +2880,12 @@
   ]
  },
  "8708": {
-  "value_bdt": 14510000.0,
-  "count": 20,
+  "value_bdt": 18510000.0,
+  "count": 22,
   "by_year": {
    "2026": {
-    "value_bdt": 14510000.0,
-    "count": 20
+    "value_bdt": 18510000.0,
+    "count": 22
    }
   },
   "by_nature": {},
@@ -2911,28 +2911,36 @@
     "count": 4
    },
    {
-    "company": "M/S JALAL ENTERPRISE",
-    "value_bdt": 1500000.0,
-    "count": 2
+    "company": "M/S POLY ENTERPRISE",
+    "value_bdt": 2000000.0,
+    "count": 1
    }
   ],
   "top_districts": [
    {
     "district": "Brahmanbaria",
-    "count": 20
+    "count": 22
    }
   ],
   "top_phrases": [
    {
-    "phrase": "Parts for Ashuganj Silo",
-    "count": 8
+    "phrase": "Spare Parts for Ashuganj",
+    "count": 10
    },
    {
-    "phrase": "Spare Parts for Ashuganj",
-    "count": 8
+    "phrase": "Parts for Ashuganj Silo",
+    "count": 10
    },
    {
     "phrase": "Other Mechanical Spare Parts",
+    "count": 4
+   },
+   {
+    "phrase": "Types Mechanical Spare Parts",
+    "count": 4
+   },
+   {
+    "phrase": "Various Types Mechanical Spare",
     "count": 4
    },
    {
@@ -2941,19 +2949,11 @@
    },
    {
     "phrase": "Ashuganj Silo Brahmanbaria",
-    "count": 14
+    "count": 16
    },
    {
     "phrase": "Mechanical Spare Parts",
-    "count": 6
-   },
-   {
-    "phrase": "Several Electrical Items",
-    "count": 3
-   },
-   {
-    "phrase": "Sewing Machine",
-    "count": 4
+    "count": 8
    }
   ],
   "top_contracts": [
@@ -2972,25 +2972,25 @@
     "description": "Supply of sewing machine Self Aligning Ball Bear V- belt roller chain and other Mechanical spare parts for Ashuganj Silo Brahmanbaria."
    },
    {
+    "package_ref": "13.01.0000.290.49.006.26.566",
+    "awarded_to": "M/S POLY ENTERPRISE",
+    "value_bdt": 2000000.0,
+    "contract_signing_date": "2026-12-29",
+    "description": "Procurement of various types Mechanical Spare Parts for Ashuganj Silo Brahmanbaria."
+   },
+   {
+    "package_ref": "13.01.0000.290.49.006.26.565",
+    "awarded_to": "M/S NAYEM ENTERPRISE",
+    "value_bdt": 2000000.0,
+    "contract_signing_date": "2026-12-29",
+    "description": "Procurement of various types Mechanical Spare Parts for Ashuganj Silo Brahmanbaria."
+   },
+   {
     "package_ref": "ASNSILO/Mech/LTM/02",
     "awarded_to": "M/S SADIYA ENTERPRISE",
     "value_bdt": 1520000.0,
     "contract_signing_date": "2026-04-01",
     "description": "Supply of sewing machine spare parts for Ashuganj Silo Brahmanbaria."
-   },
-   {
-    "package_ref": "13.01.0000.290.55.013.26-416",
-    "awarded_to": "M/S JALAL ENTERPRISE",
-    "value_bdt": 1200000.0,
-    "contract_signing_date": "2026-10-04",
-    "description": "Procurement of several electrical items for Ashuganj Silo Brahmanbaria."
-   },
-   {
-    "package_ref": "ASNSILO/Mech/LTM/03",
-    "awarded_to": "M/S. Sajib Construction",
-    "value_bdt": 900000.0,
-    "contract_signing_date": "2026-05-06",
-    "description": "Supply of various types Mechanical spare parts for Ashuganj Silo Brahmanbaria."
    }
   ]
  },

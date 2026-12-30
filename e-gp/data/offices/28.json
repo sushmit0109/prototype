@@ -588,11 +588,11 @@
     "count": 5
    },
    {
-    "phrase": "Pourashava Construction",
+    "phrase": "South Side",
     "count": 3
    },
    {
-    "phrase": "South Side",
+    "phrase": "Pourashava Construction",
     "count": 3
    },
    {
@@ -818,11 +818,11 @@
     "count": 23
    },
    {
-    "phrase": "Pourashava Area Dist Dinajpur",
+    "phrase": "Hili Pourashava Area Dist",
     "count": 5
    },
    {
-    "phrase": "Hili Pourashava Area Dist",
+    "phrase": "Pourashava Area Dist Dinajpur",
     "count": 5
    },
    {
@@ -1450,11 +1450,11 @@
     "count": 3
    },
    {
-    "phrase": "Sheets for Mental Ability",
+    "phrase": "Examination and Answer Sheets",
     "count": 3
    },
    {
-    "phrase": "Examination and Answer Sheets",
+    "phrase": "Sheets for Mental Ability",
     "count": 3
    },
    {
@@ -2316,11 +2316,11 @@
     "count": 3
    },
    {
-    "phrase": "Related Equipment",
+    "phrase": "Equipment Etc",
     "count": 3
    },
    {
-    "phrase": "Equipment Etc",
+    "phrase": "Related Equipment",
     "count": 3
    }
   ],
@@ -2422,15 +2422,15 @@
   ],
   "top_phrases": [
    {
+    "phrase": "Other Buildings and Installations",
+    "count": 3
+   },
+   {
     "phrase": "Deputy Commissioner Narail Campus",
     "count": 3
    },
    {
     "phrase": "Buildings and Installations Office",
-    "count": 3
-   },
-   {
-    "phrase": "Other Buildings and Installations",
     "count": 3
    },
    {
@@ -3168,12 +3168,12 @@
   ]
  },
  "8004": {
-  "value_bdt": 7240000.0,
-  "count": 7,
+  "value_bdt": 7740000.0,
+  "count": 8,
   "by_year": {
    "2026": {
-    "value_bdt": 7240000.0,
-    "count": 7
+    "value_bdt": 7740000.0,
+    "count": 8
    }
   },
   "by_nature": {
@@ -3196,6 +3196,11 @@
     "count": 4
    },
    {
+    "company": "TIMPEX GLOBAL BD",
+    "value_bdt": 500000.0,
+    "count": 1
+   },
+   {
     "company": "Icon Infotech Limited",
     "value_bdt": 490000.0,
     "count": 1
@@ -3204,7 +3209,7 @@
   "top_districts": [
    {
     "district": "Dhaka",
-    "count": 7
+    "count": 8
    }
   ],
   "top_phrases": [
@@ -3229,6 +3234,13 @@
     "description": "Software Development Upgradation & maintenance of Welfare Software Knowledge Transfer & Professional Capacity Development and related services for two years"
    },
    {
+    "package_ref": "05.81.0000.000.007.07.0052.26",
+    "awarded_to": "TIMPEX GLOBAL BD",
+    "value_bdt": 500000.0,
+    "contract_signing_date": "2026-12-29",
+    "description": "Procurement of prizes and gifts for the BKKB annual sports 2026-2027."
+   },
+   {
     "package_ref": "05.81.0000.000.007.18.0137.22",
     "awarded_to": "Icon Infotech Limited",
     "value_bdt": 490000.0,
@@ -3240,13 +3252,6 @@
     "awarded_to": "SBSCORPORATION",
     "value_bdt": 360000.0,
     "contract_signing_date": "2026-08-19",
-    "description": "Design printing and supply of OMR Form (A4 size offset paper) for recruitment of 9-10 grade employees of BKKB"
-   },
-   {
-    "package_ref": "05.81.0000.007.07.029.26(1)",
-    "awarded_to": "SBSCORPORATION",
-    "value_bdt": 250000.0,
-    "contract_signing_date": "2026-08-17",
     "description": "Design printing and supply of OMR Form (A4 size offset paper) for recruitment of 9-10 grade employees of BKKB"
    }
   ]
@@ -3331,21 +3336,26 @@
   ]
  },
  "8481": {
-  "value_bdt": 1880000.0,
-  "count": 2,
+  "value_bdt": 2380000.0,
+  "count": 3,
   "by_year": {
    "2026": {
-    "value_bdt": 1880000.0,
-    "count": 2
+    "value_bdt": 2380000.0,
+    "count": 3
    }
   },
   "by_nature": {
-   "Goods": 1
+   "Goods": 2
   },
   "top_vendors": [
    {
     "company": "Rancon Infrastructures & Engineering Limited",
     "value_bdt": 1460000.0,
+    "count": 1
+   },
+   {
+    "company": "Intimacy Computer & Solutions",
+    "value_bdt": 500000.0,
     "count": 1
    },
    {
@@ -3357,7 +3367,7 @@
   "top_districts": [
    {
     "district": "Chapai Nawabganj",
-    "count": 2
+    "count": 3
    }
   ],
   "top_phrases": [],
@@ -3368,6 +3378,13 @@
     "value_bdt": 1460000.0,
     "contract_signing_date": "2026-06-29",
     "description": "SupplyInstallation Testing & Commisioning of 30 kWp Grid Tied Rooftop Solar PV Net Metering System at DC Office Chapainawabganj."
+   },
+   {
+    "package_ref": "Computer and accessories",
+    "awarded_to": "Intimacy Computer & Solutions",
+    "value_bdt": 500000.0,
+    "contract_signing_date": "2026-12-29",
+    "description": "Supplying SSD Monitor ScannerUPS Printer and Full Set Computer at Office of the Deputy Commissioner Chapainawabganj."
    },
    {
     "package_ref": "Photocopier",
@@ -5012,11 +5029,11 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Academy for Development Administration",
+    "phrase": "National Academy for Development",
     "count": 7
    },
    {
-    "phrase": "National Academy for Development",
+    "phrase": "Academy for Development Administration",
     "count": 7
    },
    {
