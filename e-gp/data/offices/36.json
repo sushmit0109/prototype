@@ -671,11 +671,11 @@
     "count": 3
    },
    {
-    "phrase": "Machineries Equipment",
+    "phrase": "Related Goods",
     "count": 4
    },
    {
-    "phrase": "Related Goods",
+    "phrase": "Machineries Equipment",
     "count": 4
    }
   ],
@@ -764,15 +764,19 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Bed Sheets Pillows Covers",
-    "count": 4
-   },
-   {
     "phrase": "Nets Thin Quilts Katha",
     "count": 4
    },
    {
-    "phrase": "Blankets Bed Sheets Pillows",
+    "phrase": "Covers Mosquito Nets Thin",
+    "count": 4
+   },
+   {
+    "phrase": "Window Curtains for Residents",
+    "count": 4
+   },
+   {
+    "phrase": "Curtains for Residents Living",
     "count": 4
    },
    {
@@ -788,11 +792,7 @@
     "count": 4
    },
    {
-    "phrase": "Covers Mosquito Nets Thin",
-    "count": 4
-   },
-   {
-    "phrase": "Thin Quilts Katha Prayer",
+    "phrase": "Blankets Bed Sheets Pillows",
     "count": 4
    }
   ],
@@ -1193,6 +1193,40 @@
     "value_bdt": 80000.0,
     "contract_signing_date": "2026-12-27",
     "description": "Buying of Furniture for Office"
+   }
+  ]
+ },
+ "10423": {
+  "value_bdt": 90000.0,
+  "count": 1,
+  "by_year": {
+   "2026": {
+    "value_bdt": 90000.0,
+    "count": 1
+   }
+  },
+  "by_nature": {},
+  "top_vendors": [
+   {
+    "company": "THE COMPUTER CREST",
+    "value_bdt": 90000.0,
+    "count": 1
+   }
+  ],
+  "top_districts": [
+   {
+    "district": "Khulna",
+    "count": 1
+   }
+  ],
+  "top_phrases": [],
+  "top_contracts": [
+   {
+    "package_ref": "Dss/Hsso-khulna-Mc/2026-27/GR-01",
+    "awarded_to": "THE COMPUTER CREST",
+    "value_bdt": 90000.0,
+    "contract_signing_date": "2026-12-30",
+    "description": "Procurement of Computer Materials for Hospital Social Services Office Khulna Medical College Hospital Khulna."
    }
   ]
  }

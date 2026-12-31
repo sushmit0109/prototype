@@ -1,7 +1,7 @@
 {
  "meta": {
-  "record_count": 882891,
-  "distinct_vendors": 57058
+  "record_count": 883076,
+  "distinct_vendors": 57074
  },
  "national_by_year": {
   "2011": {
@@ -65,8 +65,8 @@
    "value_bdt": 724502930000.0
   },
   "2026": {
-   "count": 103141,
-   "value_bdt": 710665150000.0
+   "count": 103326,
+   "value_bdt": 712363710000.0
   }
  },
  "procurement_method_by_year": {
@@ -414,40 +414,40 @@
   },
   "2026": {
    "OTM": {
-    "count": 44379,
-    "value_bdt": 546104300000.0
+    "count": 44458,
+    "value_bdt": 547504340000.0
    },
    "DPM": {
-    "count": 800,
-    "value_bdt": 5098180000.0
+    "count": 801,
+    "value_bdt": 5098450000.0
    },
    "LTM": {
-    "count": 39538,
-    "value_bdt": 102201440000.0
+    "count": 39591,
+    "value_bdt": 102327760000.0
    },
    "RFQL": {
-    "count": 997,
-    "value_bdt": 326800000.0
+    "count": 1000,
+    "value_bdt": 328690000.0
    },
    "RFQ": {
-    "count": 8696,
-    "value_bdt": 2653900000.0
+    "count": 8727,
+    "value_bdt": 2663010000.0
    },
    "RFQU": {
-    "count": 8378,
-    "value_bdt": 3292370000.0
+    "count": 8394,
+    "value_bdt": 3299270000.0
    },
    "OSTETM": {
-    "count": 166,
-    "value_bdt": 48914680000.0
+    "count": 167,
+    "value_bdt": 49036800000.0
    },
    "SSS": {
     "count": 48,
     "value_bdt": 625480000.0
    },
    "QCBS": {
-    "count": 37,
-    "value_bdt": 1049100000.0
+    "count": 38,
+    "value_bdt": 1081010000.0
    },
    "SFB": {
     "count": 7,
@@ -462,43 +462,43 @@
  "top_ministries_by_value": [
   {
    "ministry": "Ministry of Local Government, Rural Development and Co-operatives",
-   "value_bdt": 3071170950000.0
+   "value_bdt": 3071540470000.0
   },
   {
    "ministry": "Ministry of Road Transport and Bridges",
-   "value_bdt": 993837860000.0
+   "value_bdt": 994845340000.0
   },
   {
    "ministry": "Ministry of Education",
-   "value_bdt": 744370940000.0
+   "value_bdt": 744398120000.0
   },
   {
    "ministry": "Ministry of Water Resources",
-   "value_bdt": 697656490000.0
+   "value_bdt": 697660530000.0
   },
   {
    "ministry": "Ministry of Housing and Public Works",
-   "value_bdt": 621950450000.0
+   "value_bdt": 621954680000.0
   },
   {
    "ministry": "Ministry of Energy, Power and Mineral Resources",
-   "value_bdt": 304475330000.0
+   "value_bdt": 304570740000.0
   },
   {
    "ministry": "Ministry of Shipping",
-   "value_bdt": 168116400000.0
+   "value_bdt": 168119960000.0
   },
   {
    "ministry": "Ministry of Health and Family Welfare",
-   "value_bdt": 158849590000.0
+   "value_bdt": 158890760000.0
   },
   {
    "ministry": "Ministry of Agriculture",
-   "value_bdt": 115292060000.0
+   "value_bdt": 115345360000.0
   },
   {
    "ministry": "Ministry of Home Affairs",
-   "value_bdt": 91963630000.0
+   "value_bdt": 92036230000.0
   },
   {
    "ministry": "Ministry of Disaster Management & Relief",
@@ -506,11 +506,11 @@
   },
   {
    "ministry": "Ministry of Fisheries & Livestock",
-   "value_bdt": 54542640000.0
+   "value_bdt": 54545670000.0
   },
   {
    "ministry": "Ministry of Post, Telecommunications & Information Technology",
-   "value_bdt": 54095750000.0
+   "value_bdt": 54096670000.0
   },
   {
    "ministry": "Ministry of Civil Aviation & Tourism",
@@ -518,7 +518,7 @@
   },
   {
    "ministry": "Ministry of Railways",
-   "value_bdt": 46072610000.0
+   "value_bdt": 46072960000.0
   },
   {
    "ministry": "Ministry of Food",
@@ -530,7 +530,7 @@
   },
   {
    "ministry": "Ministry of Industries",
-   "value_bdt": 35430670000.0
+   "value_bdt": 35433260000.0
   },
   {
    "ministry": "Ministry of Primary and Mass Education",
@@ -538,7 +538,7 @@
   },
   {
    "ministry": "Prime Minister's Office",
-   "value_bdt": 33130970000.0
+   "value_bdt": 33131240000.0
   }
  ],
  "ministry_by_year": {
@@ -600,8 +600,8 @@
     "value_bdt": 271067860000.0
    },
    "2026": {
-    "count": 28464,
-    "value_bdt": 261740750000.0
+    "count": 28499,
+    "value_bdt": 262110270000.0
    }
   },
   "Ministry of Road Transport and Bridges": {
@@ -654,8 +654,8 @@
     "value_bdt": 83631110000.0
    },
    "2026": {
-    "count": 3888,
-    "value_bdt": 82724030000.0
+    "count": 3897,
+    "value_bdt": 83731510000.0
    }
   },
   "Ministry of Education": {
@@ -708,8 +708,8 @@
     "value_bdt": 86135380000.0
    },
    "2026": {
-    "count": 10845,
-    "value_bdt": 58693840000.0
+    "count": 10855,
+    "value_bdt": 58721020000.0
    }
   },
   "Ministry of Water Resources": {
@@ -770,8 +770,8 @@
     "value_bdt": 51559150000.0
    },
    "2026": {
-    "count": 4407,
-    "value_bdt": 48570830000.0
+    "count": 4412,
+    "value_bdt": 48574870000.0
    }
   },
   "Ministry of Housing and Public Works": {
@@ -820,8 +820,8 @@
     "value_bdt": 44556880000.0
    },
    "2026": {
-    "count": 11073,
-    "value_bdt": 39580610000.0
+    "count": 11079,
+    "value_bdt": 39584840000.0
    }
   },
   "Ministry of Energy, Power and Mineral Resources": {
@@ -882,8 +882,8 @@
     "value_bdt": 34992120000.0
    },
    "2026": {
-    "count": 10671,
-    "value_bdt": 40618290000.0
+    "count": 10691,
+    "value_bdt": 40713700000.0
    }
   },
   "Ministry of Shipping": {
@@ -928,8 +928,8 @@
     "value_bdt": 18434060000.0
    },
    "2026": {
-    "count": 2388,
-    "value_bdt": 18692900000.0
+    "count": 2390,
+    "value_bdt": 18696460000.0
    }
   },
   "Ministry of Health and Family Welfare": {
@@ -978,8 +978,8 @@
     "value_bdt": 24655160000.0
    },
    "2026": {
-    "count": 7039,
-    "value_bdt": 32049080000.0
+    "count": 7056,
+    "value_bdt": 32090250000.0
    }
   },
   "Ministry of Agriculture": {
@@ -1024,8 +1024,8 @@
     "value_bdt": 19100390000.0
    },
    "2026": {
-    "count": 4460,
-    "value_bdt": 15665230000.0
+    "count": 4485,
+    "value_bdt": 15718530000.0
    }
   },
   "Ministry of Home Affairs": {
@@ -1066,8 +1066,8 @@
     "value_bdt": 16676510000.0
    },
    "2026": {
-    "count": 7861,
-    "value_bdt": 30150840000.0
+    "count": 7885,
+    "value_bdt": 30223440000.0
    }
   },
   "Ministry of Disaster Management & Relief": {
@@ -1154,8 +1154,8 @@
     "value_bdt": 6745040000.0
    },
    "2026": {
-    "count": 941,
-    "value_bdt": 3888600000.0
+    "count": 947,
+    "value_bdt": 3891630000.0
    }
   },
   "Ministry of Post, Telecommunications & Information Technology": {
@@ -1204,8 +1204,8 @@
     "value_bdt": 2438370000.0
    },
    "2026": {
-    "count": 890,
-    "value_bdt": 4502390000.0
+    "count": 895,
+    "value_bdt": 4503310000.0
    }
   },
   "Ministry of Civil Aviation & Tourism": {
@@ -1292,8 +1292,8 @@
     "value_bdt": 6188850000.0
    },
    "2026": {
-    "count": 1329,
-    "value_bdt": 3091030000.0
+    "count": 1330,
+    "value_bdt": 3091380000.0
    }
   },
   "Ministry of Food": {
@@ -1426,8 +1426,8 @@
     "value_bdt": 5680830000.0
    },
    "2026": {
-    "count": 1066,
-    "value_bdt": 7471170000.0
+    "count": 1070,
+    "value_bdt": 7473760000.0
    }
   },
   "Ministry of Primary and Mass Education": {
@@ -1510,51 +1510,51 @@
     "value_bdt": 7156010000.0
    },
    "2026": {
-    "count": 289,
-    "value_bdt": 11143670000.0
+    "count": 290,
+    "value_bdt": 11143940000.0
    }
   }
  },
  "top_districts_by_value": [
   {
    "district": "Dhaka",
-   "count": 179118,
-   "value_bdt": 1881383610000.0
+   "count": 179165,
+   "value_bdt": 1881625560000.0
   },
   {
    "district": "Chattogram",
-   "count": 48529,
-   "value_bdt": 344524880000.0
+   "count": 48539,
+   "value_bdt": 344533740000.0
   },
   {
    "district": "Rajshahi",
-   "count": 21404,
-   "value_bdt": 242726520000.0
+   "count": 21407,
+   "value_bdt": 242729870000.0
   },
   {
    "district": "Mymensingh",
-   "count": 19742,
-   "value_bdt": 233798170000.0
+   "count": 19747,
+   "value_bdt": 233808170000.0
   },
   {
    "district": "Khulna",
-   "count": 21988,
-   "value_bdt": 216378140000.0
+   "count": 21993,
+   "value_bdt": 216380000000.0
   },
   {
    "district": "Sylhet",
-   "count": 20845,
-   "value_bdt": 193991940000.0
+   "count": 20850,
+   "value_bdt": 194003170000.0
   },
   {
    "district": "Cumilla",
-   "count": 22014,
-   "value_bdt": 191401170000.0
+   "count": 22021,
+   "value_bdt": 192268100000.0
   },
   {
    "district": "Rangpur",
-   "count": 13449,
-   "value_bdt": 157860500000.0
+   "count": 13456,
+   "value_bdt": 157865520000.0
   },
   {
    "district": "Gazipur",
@@ -1563,13 +1563,13 @@
   },
   {
    "district": "Barishal",
-   "count": 14124,
-   "value_bdt": 137308240000.0
+   "count": 14130,
+   "value_bdt": 137433290000.0
   },
   {
    "district": "Noakhali",
-   "count": 16368,
-   "value_bdt": 126367800000.0
+   "count": 16377,
+   "value_bdt": 126399620000.0
   },
   {
    "district": "Gopalganj",
@@ -1578,8 +1578,8 @@
   },
   {
    "district": "Bhola",
-   "count": 7828,
-   "value_bdt": 118199910000.0
+   "count": 7829,
+   "value_bdt": 118202040000.0
   },
   {
    "district": "Tangail",
@@ -1588,33 +1588,33 @@
   },
   {
    "district": "Sunamganj",
-   "count": 7726,
-   "value_bdt": 107152560000.0
+   "count": 7728,
+   "value_bdt": 107285610000.0
   },
   {
    "district": "Jamalpur",
-   "count": 10094,
-   "value_bdt": 106758070000.0
+   "count": 10104,
+   "value_bdt": 106824800000.0
   },
   {
    "district": "Cox's Bazar",
-   "count": 8679,
-   "value_bdt": 104209630000.0
+   "count": 8681,
+   "value_bdt": 104237060000.0
   },
   {
    "district": "Narayanganj",
-   "count": 13108,
-   "value_bdt": 100201000000.0
+   "count": 13111,
+   "value_bdt": 100201830000.0
   },
   {
    "district": "Dinajpur",
-   "count": 14777,
-   "value_bdt": 97239420000.0
+   "count": 14778,
+   "value_bdt": 97245420000.0
   },
   {
    "district": "Kishoreganj",
-   "count": 11072,
-   "value_bdt": 95568190000.0
+   "count": 11073,
+   "value_bdt": 95568390000.0
   }
  ],
  "top_vendors_by_value": [
@@ -2096,8 +2096,8 @@
   {
    "company_key": "maa enterprise",
    "company": "M/S Maa Enterprise",
-   "count": 1931,
-   "value_bdt": 8309030000.0,
+   "count": 1932,
+   "value_bdt": 8309330000.0,
    "distinct_procuring_entities": 433,
    "distinct_ministries": 17,
    "years_active": 14,
@@ -2283,9 +2283,9 @@
   {
    "company_key": "sheikh enterprise",
    "company": "M/S Sheikh Enterprise",
-   "count": 937,
-   "value_bdt": 9739290000.0,
-   "distinct_procuring_entities": 226,
+   "count": 938,
+   "value_bdt": 9740650000.0,
+   "distinct_procuring_entities": 227,
    "distinct_ministries": 12,
    "years_active": 14,
    "top_entity": "Office of the Executive Engineer, LGED, Shariatpur",
@@ -2305,8 +2305,8 @@
   {
    "company_key": "nahar enterprise",
    "company": "M/S Nahar Enterprise",
-   "count": 882,
-   "value_bdt": 2320600000.0,
+   "count": 883,
+   "value_bdt": 2321760000.0,
    "distinct_procuring_entities": 268,
    "distinct_ministries": 18,
    "years_active": 14,
@@ -2448,8 +2448,8 @@
   {
    "company_key": "sadia enterprise",
    "company": "M/S Sadia Enterprise",
-   "count": 710,
-   "value_bdt": 3453330000.0,
+   "count": 712,
+   "value_bdt": 3462420000.0,
    "distinct_procuring_entities": 231,
    "distinct_ministries": 16,
    "years_active": 12,

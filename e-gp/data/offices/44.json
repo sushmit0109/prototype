@@ -458,16 +458,16 @@
   ]
  },
  "8317": {
-  "value_bdt": 29990000.0,
-  "count": 13,
+  "value_bdt": 31250000.0,
+  "count": 14,
   "by_year": {
    "2026": {
-    "value_bdt": 29990000.0,
-    "count": 13
+    "value_bdt": 31250000.0,
+    "count": 14
    }
   },
   "by_nature": {
-   "Goods": 7
+   "Goods": 8
   },
   "top_vendors": [
    {
@@ -481,6 +481,11 @@
     "count": 2
    },
    {
+    "company": "M/S Sreya Enterprise",
+    "value_bdt": 1260000.0,
+    "count": 1
+   },
+   {
     "company": "Confidence Computer & Network",
     "value_bdt": 1160000.0,
     "count": 3
@@ -489,17 +494,12 @@
     "company": "Shah Builders",
     "value_bdt": 910000.0,
     "count": 1
-   },
-   {
-    "company": "M/S. S H TRADERS",
-    "value_bdt": 500000.0,
-    "count": 1
    }
   ],
   "top_districts": [
    {
     "district": "Dhaka",
-    "count": 13
+    "count": 14
    }
   ],
   "top_phrases": [
@@ -532,17 +532,17 @@
    },
    {
     "package_ref": "17.01.0000.103.002.001.26-480",
+    "awarded_to": "M/S Sreya Enterprise",
+    "value_bdt": 1260000.0,
+    "contract_signing_date": "2026-12-30",
+    "description": "Procure and supply of Printing Items"
+   },
+   {
+    "package_ref": "17.01.0000.103.002.001.26-480",
     "awarded_to": "Shah Builders",
     "value_bdt": 910000.0,
     "contract_signing_date": "2026-12-27",
     "description": "Procurement and supply of Stationery Items"
-   },
-   {
-    "package_ref": "17.01.0000.000.112.07.0005.26-23",
-    "awarded_to": "Confidence Computer & Network",
-    "value_bdt": 750000.0,
-    "contract_signing_date": "2026-07-21",
-    "description": "Procurement and supply of Computer Accessories"
    }
   ]
  },

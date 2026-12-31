@@ -1450,11 +1450,11 @@
     "count": 3
    },
    {
-    "phrase": "Examination and Answer Sheets",
+    "phrase": "Sheets for Mental Ability",
     "count": 3
    },
    {
-    "phrase": "Sheets for Mental Ability",
+    "phrase": "Examination and Answer Sheets",
     "count": 3
    },
    {
@@ -1807,11 +1807,11 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Renewal and Modernization Work",
+    "phrase": "Repair Renewal and Modernization",
     "count": 3
    },
    {
-    "phrase": "Repair Renewal and Modernization",
+    "phrase": "Renewal and Modernization Work",
     "count": 3
    },
    {
@@ -2541,11 +2541,11 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Supply Englsh Others Khata",
+    "phrase": "Englsh Others Khata School",
     "count": 3
    },
    {
-    "phrase": "Englsh Others Khata School",
+    "phrase": "Supply Englsh Others Khata",
     "count": 3
    },
    {
@@ -3168,12 +3168,12 @@
   ]
  },
  "8004": {
-  "value_bdt": 7740000.0,
-  "count": 8,
+  "value_bdt": 8730000.0,
+  "count": 9,
   "by_year": {
    "2026": {
-    "value_bdt": 7740000.0,
-    "count": 8
+    "value_bdt": 8730000.0,
+    "count": 9
    }
   },
   "by_nature": {
@@ -3191,6 +3191,11 @@
     "count": 1
    },
    {
+    "company": "M/S Fardous Enterprise",
+    "value_bdt": 990000.0,
+    "count": 1
+   },
+   {
     "company": "SBSCORPORATION",
     "value_bdt": 830000.0,
     "count": 4
@@ -3199,17 +3204,12 @@
     "company": "TIMPEX GLOBAL BD",
     "value_bdt": 500000.0,
     "count": 1
-   },
-   {
-    "company": "Icon Infotech Limited",
-    "value_bdt": 490000.0,
-    "count": 1
    }
   ],
   "top_districts": [
    {
     "district": "Dhaka",
-    "count": 8
+    "count": 9
    }
   ],
   "top_phrases": [
@@ -3234,6 +3234,13 @@
     "description": "Software Development Upgradation & maintenance of Welfare Software Knowledge Transfer & Professional Capacity Development and related services for two years"
    },
    {
+    "package_ref": "05.81.0000.000.007.07.0050.26",
+    "awarded_to": "M/S Fardous Enterprise",
+    "value_bdt": 990000.0,
+    "contract_signing_date": "2026-12-30",
+    "description": "Procurement of event management service for BKKB annual sports 2026-2027."
+   },
+   {
     "package_ref": "05.81.0000.000.007.07.0052.26",
     "awarded_to": "TIMPEX GLOBAL BD",
     "value_bdt": 500000.0,
@@ -3246,13 +3253,6 @@
     "value_bdt": 490000.0,
     "contract_signing_date": "2026-10-05",
     "description": "Establishment and operational management of the BKKB Call Center including software supply & installation agent service technical support and system maintenance"
-   },
-   {
-    "package_ref": "05.81.0000.007.07.033.26",
-    "awarded_to": "SBSCORPORATION",
-    "value_bdt": 360000.0,
-    "contract_signing_date": "2026-08-19",
-    "description": "Design printing and supply of OMR Form (A4 size offset paper) for recruitment of 9-10 grade employees of BKKB"
    }
   ]
  },
@@ -5029,11 +5029,11 @@
   ],
   "top_phrases": [
    {
-    "phrase": "National Academy for Development",
+    "phrase": "Academy for Development Administration",
     "count": 7
    },
    {
-    "phrase": "Academy for Development Administration",
+    "phrase": "National Academy for Development",
     "count": 7
    },
    {
@@ -5967,6 +5967,52 @@
     "value_bdt": 960000.0,
     "contract_signing_date": "2026-12-22",
     "description": "procurement for office equipment"
+   }
+  ]
+ },
+ "10421": {
+  "value_bdt": 1480000.0,
+  "count": 2,
+  "by_year": {
+   "2026": {
+    "value_bdt": 1480000.0,
+    "count": 2
+   }
+  },
+  "by_nature": {},
+  "top_vendors": [
+   {
+    "company": "DESH ENGINEERING",
+    "value_bdt": 990000.0,
+    "count": 1
+   },
+   {
+    "company": "Muntaha Trade",
+    "value_bdt": 490000.0,
+    "count": 1
+   }
+  ],
+  "top_districts": [
+   {
+    "district": "Dhaka",
+    "count": 2
+   }
+  ],
+  "top_phrases": [],
+  "top_contracts": [
+   {
+    "package_ref": "05.87.0000.000.015.007.204.26-741",
+    "awarded_to": "DESH ENGINEERING",
+    "value_bdt": 990000.0,
+    "contract_signing_date": "2026-12-30",
+    "description": "Installation of Signboards for Sarkari Karmachari Medical College and Sarkari Karmachari Nursing College at RAJUK's Jhilmil Project Area Painting of Staircases "
+   },
+   {
+    "package_ref": "05.87.0000.000.015.007.198.26-742",
+    "awarded_to": "Muntaha Trade",
+    "value_bdt": 490000.0,
+    "contract_signing_date": "2026-12-30",
+    "description": "Procurement of refrigerator autoclave and surgical items for Sarkari Karmachari Hospital"
    }
   ]
  }

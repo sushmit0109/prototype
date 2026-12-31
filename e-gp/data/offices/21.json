@@ -1250,11 +1250,11 @@
     "count": 6
    },
    {
-    "phrase": "Repair Painting",
+    "phrase": "External Repair",
     "count": 5
    },
    {
-    "phrase": "External Repair",
+    "phrase": "Repair Painting",
     "count": 5
    }
   ],
@@ -4015,7 +4015,7 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Shilpa Nagar Development Project",
+    "phrase": "Bangabandhu Sheikh Mujib Shilpa",
     "count": 3
    },
    {
@@ -4023,7 +4023,7 @@
     "count": 3
    },
    {
-    "phrase": "Bangabandhu Sheikh Mujib Shilpa",
+    "phrase": "Shilpa Nagar Development Project",
     "count": 3
    },
    {
@@ -4809,11 +4809,11 @@
     "count": 6
    },
    {
-    "phrase": "Solar Street Light Patuakhali",
+    "phrase": "Street Light Patuakhali Project",
     "count": 4
    },
    {
-    "phrase": "Street Light Patuakhali Project",
+    "phrase": "Solar Street Light Patuakhali",
     "count": 4
    },
    {
@@ -4829,7 +4829,7 @@
     "count": 3
    },
    {
-    "phrase": "Network Group Patuakhali Project",
+    "phrase": "Water Distribution Network Group",
     "count": 3
    }
   ],
@@ -4926,11 +4926,11 @@
     "count": 8
    },
    {
-    "phrase": "Sector Karnaphuli North Patenga",
+    "phrase": "Plot Sector Karnaphuli North",
     "count": 4
    },
    {
-    "phrase": "Plot Sector Karnaphuli North",
+    "phrase": "Sector Karnaphuli North Patenga",
     "count": 4
    },
    {
@@ -4950,7 +4950,7 @@
     "count": 3
    },
    {
-    "phrase": "Bituminous Carpeting Plot Sector",
+    "phrase": "Carpeting Plot Sector Karnaphuli",
     "count": 3
    }
   ],
@@ -6301,12 +6301,12 @@
   ]
  },
  "10279": {
-  "value_bdt": 990000.0,
-  "count": 2,
+  "value_bdt": 1260000.0,
+  "count": 3,
   "by_year": {
    "2026": {
-    "value_bdt": 990000.0,
-    "count": 2
+    "value_bdt": 1260000.0,
+    "count": 3
    }
   },
   "by_nature": {},
@@ -6320,15 +6320,25 @@
     "company": "BRACNet Limited",
     "value_bdt": 490000.0,
     "count": 1
+   },
+   {
+    "company": "A.N.K Power Service Center",
+    "value_bdt": 270000.0,
+    "count": 1
    }
   ],
   "top_districts": [
    {
     "district": "Dhaka",
-    "count": 2
+    "count": 3
    }
   ],
-  "top_phrases": [],
+  "top_phrases": [
+   {
+    "phrase": "Invest Bangladesh Authority",
+    "count": 3
+   }
+  ],
   "top_contracts": [
    {
     "package_ref": "03.15.2680.000.210.07.0002.26-",
@@ -6343,6 +6353,13 @@
     "value_bdt": 490000.0,
     "contract_signing_date": "2026-12-15",
     "description": "Supply of 200 Mbps (Additional) Internet Bandwidth for Invest Bangladesh Authority"
+   },
+   {
+    "package_ref": "03.15.2680.000.210.07.0001.26-63",
+    "awarded_to": "A.N.K Power Service Center",
+    "value_bdt": 270000.0,
+    "contract_signing_date": "2026-12-30",
+    "description": "Supply of Engine Oil Water Coolant Oil Filter Fuel Filter Air Filter New Batteries and Related Services for 02 Nos Generator of Invest Bangladesh Authority"
    }
   ]
  }

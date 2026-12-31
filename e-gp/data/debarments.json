@@ -1,21 +1,21 @@
 {
  "meta": {
   "source": "https://www.eprocure.gov.bd/resources/common/DebarmentRpt.jsp",
-  "generated_at": "2026-12-30T01:59:33.145875+00:00",
-  "record_count": 1030
+  "generated_at": "2026-12-31T01:44:22.672419+00:00",
+  "record_count": 1033
  },
  "summary": {
   "by_severity": {
+   "medium": 286,
    "high": 225,
    "low": 178,
-   "medium": 283,
    "critical": 344
   },
   "by_reason": {
-   "unspecified": 594,
+   "unspecified": 596,
+   "corruption": 12,
    "forgery_false_document": 78,
    "fraud": 404,
-   "corruption": 11,
    "misrepresentation": 6,
    "collusion": 6,
    "non_performance": 2
@@ -107,6 +107,63 @@
   ]
  },
  "records": [
+  {
+   "company": "Teamwork Solutions Limited",
+   "country": "Bangladesh",
+   "address": "41 keaml Attaturk Avenue, Dhaka-1213,Dhaka North City Corporation,Dhaka.",
+   "debarred_by": "Debarment for Procurement Proceedings",
+   "debar_start": "09-Sep-2026",
+   "debar_end": "08-Sep-2028",
+   "stay_order_note": null,
+   "scope": "Election Commission Secretariat , Election Commission Secretariat",
+   "reason": "Declared ineligible to participate in all government procurement activities for a period of two (2) years.",
+   "company_key": "teamwork solutions",
+   "scope_label": "Unspecified",
+   "reason_tags": [
+    "unspecified"
+   ],
+   "duration_days": 730,
+   "repeat_offender_count": 1,
+   "severity": "medium"
+  },
+  {
+   "company": "TEAMWORK ENGINEERING AND SOLUTION",
+   "country": "Bangladesh",
+   "address": "Level-3, shop-193, Guas-e-pak biponi bitan, Toynobee circular Road, Motijheel, Dhaka-1000,Dhaka South City Corporation,Dhaka.",
+   "debarred_by": "Debarment for Procurement Proceedings",
+   "debar_start": "09-Sep-2026",
+   "debar_end": "08-Sep-2028",
+   "stay_order_note": null,
+   "scope": "Election Commission Secretariat , Election Commission Secretariat",
+   "reason": "During the implementation of the contract, Teamwork Engineering and Solution was found to have been involved in corrupt practices. Therefore, in accordance with Section 64 of the Public Procurement Act, 2006 (PPA, 2006) and Rule 149 of the Public Procurement Rules, 2025 (PPR, 2025), and with the approval of the competent authority, Teamwork Engineering and Solution is hereby declared debarred and ineligible to participate in any government procurement activities for a period of two (2) years.",
+   "company_key": "teamwork engineering and solution",
+   "scope_label": "Unspecified",
+   "reason_tags": [
+    "corruption"
+   ],
+   "duration_days": 730,
+   "repeat_offender_count": 1,
+   "severity": "medium"
+  },
+  {
+   "company": "CSL Technologies Limited",
+   "country": "Bangladesh",
+   "address": "12B Ataturk Tower, 22 Kemal Ataturk Avenue, Banani, Dhaka-1213 ,Dhaka North City Corporation,Dhaka.",
+   "debarred_by": "Debarment for Procurement Proceedings",
+   "debar_start": "26-Oct-2026",
+   "debar_end": "25-Oct-2031",
+   "stay_order_note": null,
+   "scope": "Election Commission Secretariat , Election Commission Secretariat",
+   "reason": "The executed contract has been terminated, including forfeiture of the Performance Security, due to breach of fundamental terms of the contract. Pursuant to sub-sections (5) and (6) of section 64 of the Public Procurement Act, 2006, it has been declared ineligible to participate in the procurement proceedings.",
+   "company_key": "csl technologies",
+   "scope_label": "Unspecified",
+   "reason_tags": [
+    "unspecified"
+   ],
+   "duration_days": 1825,
+   "repeat_offender_count": 1,
+   "severity": "medium"
+  },
   {
    "company": "NATIONAL DEVELOPMENT ENGINEERS LTD.",
    "country": "Bangladesh",
@@ -6308,7 +6365,7 @@
   {
    "company": "M/S Bhuiyan Construction",
    "country": "Bangladesh",
-   "address": "House # 80, Bashail,Narshingdi Sadar,Norshingdi.",
+   "address": "House # 80, Bashail, Narsingdi Sadar, Narsingdi,Narshingdi Sadar,Norshingdi.",
    "debarred_by": "e-GP Portal",
    "debar_start": "06-Aug-2026",
    "debar_end": "06-Aug-2026",
@@ -8546,7 +8603,7 @@
   {
    "company": "Faruq Construction",
    "country": "Bangladesh",
-   "address": "Nakol,Sreepur,Magura.",
+   "address": "Parnunduali, Magura.,Sreepur,Magura.",
    "debarred_by": "e-GP Portal",
    "debar_start": "05-Nov-2023",
    "debar_end": "04-Nov-2025",

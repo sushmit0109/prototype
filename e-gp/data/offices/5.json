@@ -285,14 +285,6 @@
     "count": 25
    },
    {
-    "phrase": "Sadurarpool Road Road Division",
-    "count": 21
-   },
-   {
-    "phrase": "Joygonj-bhabanigonj-nilphamari Police Line Pachmatha-panchapukur-kishorgonj",
-    "count": 21
-   },
-   {
     "phrase": "Line Pachmatha-panchapukur-kishorgonj Sadurarpool Road",
     "count": 21
    },
@@ -301,7 +293,15 @@
     "count": 21
    },
    {
+    "phrase": "Joygonj-bhabanigonj-nilphamari Police Line Pachmatha-panchapukur-kishorgonj",
+    "count": 21
+   },
+   {
     "phrase": "Police Line Pachmatha-panchapukur-kishorgonj Sadurarpool",
+    "count": 21
+   },
+   {
+    "phrase": "Sadurarpool Road Road Division",
     "count": 21
    },
    {
@@ -985,11 +985,11 @@
     "count": 58
    },
    {
-    "phrase": "Godarbazar-pangsha-habaspur Road Rajbari Road",
+    "phrase": "Jamtala Godarbazar-pangsha-habaspur Road Rajbari",
     "count": 47
    },
    {
-    "phrase": "Jamtala Godarbazar-pangsha-habaspur Road Rajbari",
+    "phrase": "Godarbazar-pangsha-habaspur Road Rajbari Road",
     "count": 47
    },
    {
@@ -997,11 +997,11 @@
     "count": 38
    },
    {
-    "phrase": "Road Sub-division Rajbari Rajbari",
+    "phrase": "Sub-division Rajbari Rajbari Road",
     "count": 35
    },
    {
-    "phrase": "Sub-division Rajbari Rajbari Road",
+    "phrase": "Road Sub-division Rajbari Rajbari",
     "count": 35
    }
   ],
@@ -1321,11 +1321,11 @@
     "count": 306
    },
    {
-    "phrase": "Repairing the Existing Damaged",
+    "phrase": "Existing Damaged Road Pavement",
     "count": 82
    },
    {
-    "phrase": "Existing Damaged Road Pavement",
+    "phrase": "Repairing the Existing Damaged",
     "count": 82
    },
    {
@@ -1558,8 +1558,8 @@
   ]
  },
  "87": {
-  "value_bdt": 12532310000.0,
-  "count": 750,
+  "value_bdt": 13396240000.0,
+  "count": 751,
   "by_year": {
    "2013": {
     "value_bdt": 27790000.0,
@@ -1614,8 +1614,8 @@
     "count": 79
    },
    "2026": {
-    "value_bdt": 5267670000.0,
-    "count": 37
+    "value_bdt": 6131600000.0,
+    "count": 38
    }
   },
   "by_nature": {
@@ -1634,14 +1634,14 @@
     "count": 79
    },
    {
+    "company": "Moshiur Rahman Chowdhury",
+    "value_bdt": 1395520000.0,
+    "count": 3
+   },
+   {
     "company": "Oyster Construction and Shipping Company Ltd.-Turna Enterprise (Pvt.) Ltd. (JV)",
     "value_bdt": 753450000.0,
     "count": 1
-   },
-   {
-    "company": "Moshiur Rahman Chowdhury",
-    "value_bdt": 531590000.0,
-    "count": 2
    },
    {
     "company": "M/S Zaman Enterprise-J Enterprise (JV)",
@@ -1652,7 +1652,7 @@
   "top_districts": [
    {
     "district": "Cumilla",
-    "count": 490
+    "count": 491
    },
    {
     "district": "Comilla",
@@ -1709,6 +1709,13 @@
     "description": "Construction of 17 nos (56.00 m) RCC Box Culvert with other ancillary works for Road Pavement into appropriate standard & width from ch. 0+000 k.m to ch. 23+700"
    },
    {
+    "package_ref": "e-GP/CRD/ADP/CSK/WP-01/2026-2027",
+    "awarded_to": "Moshiur Rahman Chowdhury",
+    "value_bdt": 863930000.0,
+    "contract_signing_date": "2026-12-30",
+    "description": "Construction of New Pavement Rigid Pavement 6 Nos (40.00 M) Culvert Earthwork and others ancillary work at Ch. 00+000 km to Ch. 6+500 km of Cumilla-Shalda-Kashb"
+   },
+   {
     "package_ref": "e-GP/CRD/ADP/4 Nos District Highway/WD-02",
     "awarded_to": "Hassan Techno Builders Ltd.",
     "value_bdt": 832400000.0,
@@ -1721,13 +1728,6 @@
     "value_bdt": 753450000.0,
     "contract_signing_date": "2025-03-25",
     "description": "Strengthening of Existing Pavement DBS Base course DBS Wearing course Rigid Pavement Construction of R.C.C Girder Bridge Construction of P.C Girder Bridge Const"
-   },
-   {
-    "package_ref": "e-GP/CRD/ADP/EMRB/WP-02/2023-2024",
-    "awarded_to": "Moshiur Rahman Chowdhury",
-    "value_bdt": 483000000.0,
-    "contract_signing_date": "2025-08-04",
-    "description": "Strengthening of Existing Pavement Construction of new pavement DBS Base course DBS Wearing course Rigid Pavement Earth work in Road Embankment Protective work "
    }
   ]
  },
@@ -1851,11 +1851,11 @@
     "count": 53
    },
    {
-    "phrase": "Coat Including Necessary Repair",
+    "phrase": "Seal Coat Including Necessary",
     "count": 52
    },
    {
-    "phrase": "Seal Coat Including Necessary",
+    "phrase": "Coat Including Necessary Repair",
     "count": 52
    },
    {
@@ -2175,11 +2175,11 @@
     "count": 357
    },
    {
-    "phrase": "Sub-division Mymensingh Road Division",
+    "phrase": "Road Sub-division Mymensingh Road",
     "count": 67
    },
    {
-    "phrase": "Road Sub-division Mymensingh Road",
+    "phrase": "Sub-division Mymensingh Road Division",
     "count": 67
    },
    {
@@ -3037,11 +3037,11 @@
     "count": 73
    },
    {
-    "phrase": "Steel Road Safety Convex",
+    "phrase": "Stainless Steel Road Safety",
     "count": 40
    },
    {
-    "phrase": "Stainless Steel Road Safety",
+    "phrase": "Steel Road Safety Convex",
     "count": 40
    },
    {
@@ -3389,7 +3389,7 @@
     "count": 5
    },
    {
-    "phrase": "Installation Guard Rail Beam",
+    "phrase": "Box Culvert Number Road",
     "count": 4
    }
   ],
@@ -3543,11 +3543,11 @@
     "count": 5
    },
    {
-    "phrase": "Providing Double Layer Brick",
+    "phrase": "Existing Pavement Providing Double",
     "count": 5
    },
    {
-    "phrase": "Soling and Herring Bond",
+    "phrase": "Layer Brick Flat Soling",
     "count": 5
    }
   ],
@@ -3835,7 +3835,7 @@
     "count": 26
    },
    {
-    "phrase": "Class Bricks Local Sand",
+    "phrase": "St Class Bricks Local",
     "count": 26
    }
   ],
@@ -4048,8 +4048,8 @@
   ]
  },
  "126": {
-  "value_bdt": 2913750000.0,
-  "count": 315,
+  "value_bdt": 2920140000.0,
+  "count": 317,
   "by_year": {
    "2013": {
     "value_bdt": 3980000.0,
@@ -4104,8 +4104,8 @@
     "count": 36
    },
    "2026": {
-    "value_bdt": 438520000.0,
-    "count": 24
+    "value_bdt": 444910000.0,
+    "count": 26
    }
   },
   "by_nature": {
@@ -4143,13 +4143,13 @@
   "top_districts": [
    {
     "district": "Narail",
-    "count": 315
+    "count": 317
    }
   ],
   "top_phrases": [
    {
     "phrase": "Road Road Division Narail",
-    "count": 158
+    "count": 159
    },
    {
     "phrase": "Best Quality Stone Chips",
@@ -4852,11 +4852,11 @@
     "count": 71
    },
    {
-    "phrase": "Type-ii Carpeting Seal Coat",
+    "phrase": "Base Type-ii Carpeting Seal",
     "count": 57
    },
    {
-    "phrase": "Base Type-ii Carpeting Seal",
+    "phrase": "Type-ii Carpeting Seal Coat",
     "count": 57
    }
   ],
@@ -5184,11 +5184,11 @@
     "count": 35
    },
    {
-    "phrase": "Coat Work Necessary Repair",
+    "phrase": "Seal Coat Work Necessary",
     "count": 27
    },
    {
-    "phrase": "Seal Coat Work Necessary",
+    "phrase": "Coat Work Necessary Repair",
     "count": 27
    },
    {
@@ -5915,8 +5915,8 @@
   ]
  },
  "149": {
-  "value_bdt": 2850800000.0,
-  "count": 682,
+  "value_bdt": 2853190000.0,
+  "count": 683,
   "by_year": {
    "2013": {
     "value_bdt": 1060000.0,
@@ -5971,13 +5971,13 @@
     "count": 64
    },
    "2026": {
-    "value_bdt": 1211240000.0,
-    "count": 74
+    "value_bdt": 1213630000.0,
+    "count": 75
    }
   },
   "by_nature": {
    "Works": 455,
-   "Goods": 161
+   "Goods": 162
   },
   "top_vendors": [
    {
@@ -6009,7 +6009,7 @@
   "top_districts": [
    {
     "district": "Pabna",
-    "count": 682
+    "count": 683
    }
   ],
   "top_phrases": [
@@ -6023,11 +6023,11 @@
    },
    {
     "phrase": "Sub-division Pabna Road Division",
-    "count": 85
+    "count": 86
    },
    {
     "phrase": "Road Sub-division Pabna Road",
-    "count": 71
+    "count": 72
    },
    {
     "phrase": "Routine Maintenance Work Different",
@@ -6366,11 +6366,11 @@
     "count": 38
    },
    {
-    "phrase": "Different Roads Road Division",
+    "phrase": "Roads Road Division Kushtia",
     "count": 38
    },
    {
-    "phrase": "Roads Road Division Kushtia",
+    "phrase": "Different Roads Road Division",
     "count": 38
    },
    {
@@ -6702,11 +6702,11 @@
     "count": 62
    },
    {
-    "phrase": "Coat Including Necessary Repair",
+    "phrase": "Seal Coat Including Necessary",
     "count": 44
    },
    {
-    "phrase": "Seal Coat Including Necessary",
+    "phrase": "Coat Including Necessary Repair",
     "count": 44
    },
    {
@@ -6936,8 +6936,8 @@
   ]
  },
  "169": {
-  "value_bdt": 5820870000.0,
-  "count": 1243,
+  "value_bdt": 5827070000.0,
+  "count": 1245,
   "by_year": {
    "2013": {
     "value_bdt": 2580000.0,
@@ -6992,12 +6992,12 @@
     "count": 117
    },
    "2026": {
-    "value_bdt": 1359850000.0,
-    "count": 95
+    "value_bdt": 1366050000.0,
+    "count": 97
    }
   },
   "by_nature": {
-   "Works": 1014,
+   "Works": 1016,
    "Goods": 139
   },
   "top_vendors": [
@@ -7030,7 +7030,7 @@
   "top_districts": [
    {
     "district": "Bogura",
-    "count": 938
+    "count": 940
    },
    {
     "district": "Bogra",
@@ -7040,18 +7040,18 @@
   "top_phrases": [
    {
     "phrase": "Road Road Division Bogura",
-    "count": 615
+    "count": 617
    },
    {
     "phrase": "Road Road Division Bogra",
     "count": 225
    },
    {
-    "phrase": "Type-ii Carpeting Seal Coat",
+    "phrase": "Base Type-ii Carpeting Seal",
     "count": 97
    },
    {
-    "phrase": "Base Type-ii Carpeting Seal",
+    "phrase": "Type-ii Carpeting Seal Coat",
     "count": 97
    },
    {
@@ -7218,7 +7218,7 @@
     "count": 16
    },
    {
-    "phrase": "Notakhola Kashinathpur Bogra Rangpur",
+    "phrase": "Kashinathpur Bogra Rangpur Beldanga",
     "count": 15
    },
    {
@@ -7226,7 +7226,7 @@
     "count": 15
    },
    {
-    "phrase": "Kashinathpur Bogra Rangpur Beldanga",
+    "phrase": "Notakhola Kashinathpur Bogra Rangpur",
     "count": 15
    },
    {
@@ -7748,7 +7748,7 @@
     "count": 44
    },
    {
-    "phrase": "Work Carpeting Seal Coat",
+    "phrase": "Surfacing Work Carpeting Seal",
     "count": 43
    }
   ],
@@ -7902,11 +7902,11 @@
     "count": 20
    },
    {
-    "phrase": "Ferry Ghat Barguna Road",
+    "phrase": "Ghat Barguna Road Division",
     "count": 19
    },
    {
-    "phrase": "Ghat Barguna Road Division",
+    "phrase": "Ferry Ghat Barguna Road",
     "count": 19
    },
    {
@@ -7961,8 +7961,8 @@
   ]
  },
  "183": {
-  "value_bdt": 3903150000.0,
-  "count": 480,
+  "value_bdt": 4025450000.0,
+  "count": 481,
   "by_year": {
    "2013": {
     "value_bdt": 2420000.0,
@@ -8017,12 +8017,12 @@
     "count": 68
    },
    "2026": {
-    "value_bdt": 1323610000.0,
-    "count": 92
+    "value_bdt": 1445910000.0,
+    "count": 93
    }
   },
   "by_nature": {
-   "Works": 330,
+   "Works": 331,
    "Goods": 95
   },
   "top_vendors": [
@@ -8055,7 +8055,7 @@
   "top_districts": [
    {
     "district": "Barishal",
-    "count": 362
+    "count": 363
    },
    {
     "district": "Barisal",
@@ -8077,7 +8077,7 @@
    },
    {
     "phrase": "Dhaka Jatrabari Mawa-bhanga-barishal-patuakhali Road",
-    "count": 36
+    "count": 37
    },
    {
     "phrase": "Barishal Barishal Road Division",
@@ -8089,7 +8089,7 @@
    },
    {
     "phrase": "Road Road Division Barishal",
-    "count": 30
+    "count": 31
    },
    {
     "phrase": "Seal Coat Including Necessary",
@@ -8911,11 +8911,11 @@
     "count": 47
    },
    {
-    "phrase": "Coat Including Necessary Repair",
+    "phrase": "Seal Coat Including Necessary",
     "count": 44
    },
    {
-    "phrase": "Seal Coat Including Necessary",
+    "phrase": "Coat Including Necessary Repair",
     "count": 44
    },
    {
@@ -9243,11 +9243,11 @@
     "count": 13
    },
    {
-    "phrase": "Magura-mohammadpur Road Road Division",
+    "phrase": "Repair Seal Coat Work",
     "count": 12
    },
    {
-    "phrase": "Repair Seal Coat Work",
+    "phrase": "Magura-mohammadpur Road Road Division",
     "count": 12
    }
   ],
@@ -9562,11 +9562,11 @@
     "count": 14
    },
    {
-    "phrase": "Periodic Maintenance Work Road-major",
+    "phrase": "Maintenance Work Road-major Providing",
     "count": 14
    },
    {
-    "phrase": "Maintenance Work Road-major Providing",
+    "phrase": "Periodic Maintenance Work Road-major",
     "count": 14
    },
    {
@@ -9692,15 +9692,15 @@
     "count": 9
    },
    {
-    "phrase": "Drain Toe Gide Wall",
-    "count": 5
-   },
-   {
-    "phrase": "Gide Wall Palasiding Sign",
-    "count": 5
-   },
-   {
     "phrase": "Earth Work Widening Strengthening",
+    "count": 5
+   },
+   {
+    "phrase": "Wall Palasiding Sign Signal",
+    "count": 5
+   },
+   {
+    "phrase": "Saucer Drain Toe Gide",
     "count": 5
    },
    {
@@ -9712,7 +9712,7 @@
     "count": 5
    },
    {
-    "phrase": "Wall Palasiding Sign Signal",
+    "phrase": "Gide Wall Palasiding Sign",
     "count": 5
    },
    {
@@ -10856,11 +10856,11 @@
     "count": 22
    },
    {
-    "phrase": "Strengthening Surfacing Rigid Pavement",
+    "phrase": "Widening Strengthening Surfacing Rigid",
     "count": 8
    },
    {
-    "phrase": "Widening Strengthening Surfacing Rigid",
+    "phrase": "Strengthening Surfacing Rigid Pavement",
     "count": 8
    },
    {
@@ -11026,11 +11026,11 @@
     "count": 535
    },
    {
-    "phrase": "Division Procurement Storage Division",
+    "phrase": "Ferry Division Procurement Storage",
     "count": 532
    },
    {
-    "phrase": "Ferry Division Procurement Storage",
+    "phrase": "Division Procurement Storage Division",
     "count": 532
    },
    {
@@ -11196,11 +11196,11 @@
     "count": 9
    },
    {
-    "phrase": "Materials for Maintenance Work",
+    "phrase": "Road Sub-division Tangail Road",
     "count": 8
    },
    {
-    "phrase": "Three Road Sub-division Tangail",
+    "phrase": "Materials for Maintenance Work",
     "count": 8
    }
   ],
@@ -11345,11 +11345,11 @@
     "count": 23
    },
    {
-    "phrase": "Signal Post Road Marking",
+    "phrase": "Sign Signal Post Road",
     "count": 20
    },
    {
-    "phrase": "Sign Signal Post Road",
+    "phrase": "Signal Post Road Marking",
     "count": 20
    },
    {
@@ -12011,11 +12011,11 @@
     "count": 434
    },
    {
-    "phrase": "Maintenance Sub-division Kanchpur Dhaka",
+    "phrase": "Ferry Maintenance Sub-division Kanchpur",
     "count": 257
    },
    {
-    "phrase": "Ferry Maintenance Sub-division Kanchpur",
+    "phrase": "Maintenance Sub-division Kanchpur Dhaka",
     "count": 257
    },
    {
@@ -12656,7 +12656,7 @@
     "count": 10
    },
    {
-    "phrase": "Rahman Bridge Patgati Bridge",
+    "phrase": "Incomplete Sheik Lutfar Rahman",
     "count": 8
    },
    {
@@ -12664,7 +12664,7 @@
     "count": 8
    },
    {
-    "phrase": "Pirojpur-gopalgonj Ghonapara Road Including",
+    "phrase": "Lutfar Rahman Bridge Patgati",
     "count": 8
    },
    {
@@ -12672,7 +12672,7 @@
     "count": 8
    },
    {
-    "phrase": "Incomplete Sheik Lutfar Rahman",
+    "phrase": "Pirojpur-gopalgonj Ghonapara Road Including",
     "count": 8
    }
   ],
@@ -13323,7 +13323,7 @@
     "count": 51
    },
    {
-    "phrase": "Cutting Soft Shoulder Repair",
+    "phrase": "Shoulder Repair Etc Work",
     "count": 33
    }
   ],
@@ -13825,7 +13825,7 @@
     "count": 83
    },
    {
-    "phrase": "Ferry Ghat Ferry Sub",
+    "phrase": "Ghat Ferry Sub Division",
     "count": 71
    }
   ],
@@ -14121,11 +14121,11 @@
     "count": 69
    },
    {
-    "phrase": "Line Workshop Sub-division Tangail",
+    "phrase": "St Line Workshop Sub-division",
     "count": 53
    },
    {
-    "phrase": "St Line Workshop Sub-division",
+    "phrase": "Line Workshop Sub-division Tangail",
     "count": 53
    },
    {
@@ -14610,15 +14610,15 @@
     "count": 4
    },
    {
-    "phrase": "Pipulbaria-sonamukhi-dhunot Road Road Division",
-    "count": 3
-   },
-   {
-    "phrase": "Monsur Ali Pipulbaria-sonamukhi-dhunot Road",
+    "phrase": "Ali Pipulbaria-sonamukhi-dhunot Road Road",
     "count": 3
    },
    {
     "phrase": "Shaheed Monsur Ali Pipulbaria-sonamukhi-dhunot",
+    "count": 3
+   },
+   {
+    "phrase": "Pipulbaria-sonamukhi-dhunot Road Road Division",
     "count": 3
    }
   ],
@@ -15253,11 +15253,11 @@
     "count": 62
    },
    {
-    "phrase": "Ferry Ghat Workshop Division",
+    "phrase": "Ghat Workshop Division Rangamati",
     "count": 50
    },
    {
-    "phrase": "Ghat Workshop Division Rangamati",
+    "phrase": "Ferry Ghat Workshop Division",
     "count": 50
    },
    {
@@ -15277,7 +15277,7 @@
     "count": 37
    },
    {
-    "phrase": "Spare Parts for Engine",
+    "phrase": "Parts for Engine Overhauling",
     "count": 36
    }
   ],
@@ -15880,15 +15880,15 @@
     "count": 3
    },
    {
+    "phrase": "Per Soil Classification",
+    "count": 3
+   },
+   {
     "phrase": "Road Master Plan",
     "count": 3
    },
    {
     "phrase": "Engineering Soil Mapping",
-    "count": 3
-   },
-   {
-    "phrase": "Per Soil Classification",
     "count": 3
    },
    {
@@ -15997,6 +15997,14 @@
   ],
   "top_phrases": [
    {
+    "phrase": "Ferry Construction Division Dhaka",
+    "count": 18
+   },
+   {
+    "phrase": "Pontoon Construction Rehabilitation Project",
+    "count": 18
+   },
+   {
     "phrase": "Ferry and Pontoon Construction",
     "count": 18
    },
@@ -16006,14 +16014,6 @@
    },
    {
     "phrase": "Phase-ii Ferry Construction Division",
-    "count": 18
-   },
-   {
-    "phrase": "Pontoon Construction Rehabilitation Project",
-    "count": 18
-   },
-   {
-    "phrase": "Ferry Construction Division Dhaka",
     "count": 18
    },
    {
@@ -16325,15 +16325,15 @@
   ],
   "top_phrases": [
    {
+    "phrase": "Road Division Workshop Division",
+    "count": 91
+   },
+   {
     "phrase": "Division Workshop Division Rajshahi",
     "count": 91
    },
    {
     "phrase": "Different Road Division Workshop",
-    "count": 91
-   },
-   {
-    "phrase": "Road Division Workshop Division",
     "count": 91
    },
    {
@@ -16345,11 +16345,11 @@
     "count": 87
    },
    {
-    "phrase": "Painting Other Repair Works",
+    "phrase": "Denting Painting Other Repair",
     "count": 84
    },
    {
-    "phrase": "Denting Painting Other Repair",
+    "phrase": "Painting Other Repair Works",
     "count": 84
    },
    {
@@ -16981,11 +16981,11 @@
     "count": 145
    },
    {
-    "phrase": "Engine Overhauling Fuel Pump",
+    "phrase": "Spare Parts for Engine",
     "count": 101
    },
    {
-    "phrase": "Spare Parts for Engine",
+    "phrase": "Engine Overhauling Fuel Pump",
     "count": 101
    },
    {
@@ -17151,11 +17151,11 @@
     "count": 5
    },
    {
-    "phrase": "Jatrabari Mawa-bhanga Barisal-patuakhali Road",
+    "phrase": "Barisal-patuakhali Road Barisal Road",
     "count": 4
    },
    {
-    "phrase": "Dhaka Jatrabari Mawa-bhanga Barisal-patuakhali",
+    "phrase": "Mawa-bhanga Barisal-patuakhali Road Barisal",
     "count": 4
    }
   ],
@@ -17449,19 +17449,19 @@
     "count": 5
    },
    {
-    "phrase": "Work Other Supporting Works",
-    "count": 4
-   },
-   {
-    "phrase": "Drain Protective Work Other",
-    "count": 4
-   },
-   {
     "phrase": "National Highway Road Division",
     "count": 4
    },
    {
     "phrase": "Necessary Drain Protective Work",
+    "count": 4
+   },
+   {
+    "phrase": "Work Other Supporting Works",
+    "count": 4
+   },
+   {
+    "phrase": "Drain Protective Work Other",
     "count": 4
    }
   ],
@@ -17595,11 +17595,11 @@
     "count": 3
    },
    {
-    "phrase": "Pavement Surfacing Wearing Course",
+    "phrase": "Box Culvert Saucer Drain",
     "count": 3
    },
    {
-    "phrase": "Box Culvert Saucer Drain",
+    "phrase": "Pavement Surfacing Wearing Course",
     "count": 3
    },
    {
@@ -17756,11 +17756,11 @@
     "count": 5
    },
    {
-    "phrase": "Including Drain Permanent Protection",
+    "phrase": "Retaining Wall Including Drain",
     "count": 4
    },
    {
-    "phrase": "Damaged Landslide Road Division",
+    "phrase": "Landslide Road Division Rangamati",
     "count": 4
    }
   ],
@@ -17909,15 +17909,15 @@
     "count": 5
    },
    {
-    "phrase": "Including Earth Work Wearing",
+    "phrase": "Earth Work Wearing Course",
     "count": 5
    },
    {
-    "phrase": "Existing Road Including Earth",
+    "phrase": "Drain Protective Work Traffic",
     "count": 5
    },
    {
-    "phrase": "Road Including Earth Work",
+    "phrase": "Saucer Drain Protective Work",
     "count": 5
    }
   ],
@@ -18216,11 +18216,11 @@
     "count": 7
    },
    {
-    "phrase": "Existing Pavement Road Surfacing",
+    "phrase": "Road Embankment Earth Work",
     "count": 6
    },
    {
-    "phrase": "Road Embankment Earth Work",
+    "phrase": "Existing Pavement Road Surfacing",
     "count": 6
    },
    {
@@ -18358,6 +18358,10 @@
   ],
   "top_phrases": [
    {
+    "phrase": "Arboriculturist Operation Division East",
+    "count": 111
+   },
+   {
     "phrase": "Operation Division East Dhaka",
     "count": 111
    },
@@ -18366,15 +18370,11 @@
     "count": 111
    },
    {
-    "phrase": "Arboriculturist Operation Division East",
-    "count": 111
-   },
-   {
-    "phrase": "Two Maintenance Work Different",
+    "phrase": "Maintenance Work Different Part",
     "count": 102
    },
    {
-    "phrase": "Maintenance Work Different Part",
+    "phrase": "Two Maintenance Work Different",
     "count": 102
    },
    {
@@ -18780,7 +18780,7 @@
     "count": 3
    },
    {
-    "phrase": "Reimbursable Item for Toll",
+    "phrase": "Item for Toll Operation",
     "count": 3
    }
   ],
@@ -19166,11 +19166,11 @@
     "count": 7
    },
    {
-    "phrase": "Road Road Division",
+    "phrase": "Road Division Rajbari",
     "count": 6
    },
    {
-    "phrase": "Road Division Rajbari",
+    "phrase": "Road Road Division",
     "count": 6
    },
    {
@@ -19392,19 +19392,11 @@
     "count": 7
    },
    {
-    "phrase": "Division Gopalgong the Package",
+    "phrase": "Post Protective Works Different",
     "count": 6
    },
    {
-    "phrase": "Post Guide Post Protective",
-    "count": 6
-   },
-   {
-    "phrase": "Pavement Surfacing Dbs-base Course",
-    "count": 6
-   },
-   {
-    "phrase": "Dbs-base Course Dbs-wearing Course",
+    "phrase": "Gonapara Road Road Road",
     "count": 6
    },
    {
@@ -19412,7 +19404,15 @@
     "count": 6
    },
    {
-    "phrase": "Existing Pavement Surfacing Dbs-base",
+    "phrase": "Post Guide Post Protective",
+    "count": 6
+   },
+   {
+    "phrase": "Dbs-base Course Dbs-wearing Course",
+    "count": 6
+   },
+   {
+    "phrase": "Pavement Surfacing Dbs-base Course",
     "count": 6
    }
   ],
@@ -19690,15 +19690,15 @@
     "count": 4
    },
    {
-    "phrase": "Jatrabari Cumilla Mainamati Chattogram",
-    "count": 4
-   },
-   {
     "phrase": "Dhaka Jatrabari Cumilla Mainamati",
     "count": 4
    },
    {
-    "phrase": "Keraniganj Syedpur Hashara-birtara-shingpara-kajalpur-nagerhat Road",
+    "phrase": "Jatrabari Cumilla Mainamati Chattogram",
+    "count": 4
+   },
+   {
+    "phrase": "Road Division the Package",
     "count": 3
    }
   ],
@@ -19812,15 +19812,15 @@
     "count": 9
    },
    {
-    "phrase": "Road Road Division Jhenaidah",
-    "count": 4
-   },
-   {
     "phrase": "Dbs-base Course Dbs-wearing Course",
     "count": 4
    },
    {
     "phrase": "Surfacing Dbs-base Course Dbs-wearing",
+    "count": 4
+   },
+   {
+    "phrase": "Road Road Division Jhenaidah",
     "count": 4
    },
    {
@@ -19832,11 +19832,11 @@
     "count": 4
    },
    {
-    "phrase": "Kushtia Trimohoni Meherpur Chuadanga",
+    "phrase": "Culvert New Jersey Barrier",
     "count": 4
    },
    {
-    "phrase": "Barrier U-drain Protective Work",
+    "phrase": "New Jersey Barrier U-drain",
     "count": 4
    }
   ],
@@ -19970,11 +19970,11 @@
     "count": 4
    },
    {
-    "phrase": "Post Installation Road Marking",
+    "phrase": "Installation Road Marking Work",
     "count": 4
    },
    {
-    "phrase": "Installation Road Marking Work",
+    "phrase": "Post Installation Road Marking",
     "count": 4
    },
    {
@@ -20207,11 +20207,11 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Management Capacity Development Project",
+    "phrase": "Bridge Management Capacity Development",
     "count": 3
    },
    {
-    "phrase": "Bridge Management Capacity Development",
+    "phrase": "Management Capacity Development Project",
     "count": 3
    }
   ],
@@ -20997,15 +20997,15 @@
   ],
   "top_phrases": [
    {
+    "phrase": "Operation Division West Rajshahi",
+    "count": 120
+   },
+   {
     "phrase": "Arboriculturist Operation Division West",
     "count": 120
    },
    {
     "phrase": "Executive Arboriculturist Operation Division",
-    "count": 120
-   },
-   {
-    "phrase": "Operation Division West Rajshahi",
     "count": 120
    },
    {
@@ -21017,11 +21017,11 @@
     "count": 82
    },
    {
-    "phrase": "Two Maintenance Work Different",
+    "phrase": "Maintenance Work Different Part",
     "count": 74
    },
    {
-    "phrase": "Maintenance Work Different Part",
+    "phrase": "Two Maintenance Work Different",
     "count": 74
    },
    {
@@ -21303,15 +21303,15 @@
     "count": 6
    },
    {
+    "phrase": "Vehicle Drivers",
+    "count": 4
+   },
+   {
     "phrase": "Highways Road",
     "count": 4
    },
    {
     "phrase": "Rest Area",
-    "count": 4
-   },
-   {
-    "phrase": "Vehicle Drivers",
     "count": 4
    },
    {
@@ -21473,11 +21473,11 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Dhaka-sylhet Corridor Road Improvement",
+    "phrase": "Corridor Road Improvement Project",
     "count": 5
    },
    {
-    "phrase": "Corridor Road Improvement Project",
+    "phrase": "Dhaka-sylhet Corridor Road Improvement",
     "count": 5
    },
    {
@@ -21569,11 +21569,11 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Jhenaidah-jashore Highway Improvement Project",
+    "phrase": "Wecare-phase Jhenaidah-jashore Highway Improvement",
     "count": 6
    },
    {
-    "phrase": "Wecare-phase Jhenaidah-jashore Highway Improvement",
+    "phrase": "Jhenaidah-jashore Highway Improvement Project",
     "count": 6
    }
   ],
@@ -22017,15 +22017,11 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Higher Version Profilometer Vehicle",
-    "count": 6
-   },
-   {
     "phrase": "International Roughness Index Survey",
     "count": 6
    },
    {
-    "phrase": "Survey Roughometer-iii Higher Version",
+    "phrase": "Roughometer-iii Higher Version Profilometer",
     "count": 6
    },
    {
@@ -22033,7 +22029,11 @@
     "count": 6
    },
    {
-    "phrase": "Roughometer-iii Higher Version Profilometer",
+    "phrase": "Higher Version Profilometer Vehicle",
+    "count": 6
+   },
+   {
+    "phrase": "Survey Roughometer-iii Higher Version",
     "count": 6
    },
    {
@@ -22045,7 +22045,7 @@
     "count": 4
    },
    {
-    "phrase": "Vehicle Preferred Single Lane",
+    "phrase": "Version Profilometer Vehicle Preferred",
     "count": 4
    }
   ],
@@ -22516,21 +22516,21 @@
   ]
  },
  "7122": {
-  "value_bdt": 309710000.0,
-  "count": 33,
+  "value_bdt": 311190000.0,
+  "count": 34,
   "by_year": {
    "2025": {
     "value_bdt": 1740000.0,
     "count": 3
    },
    "2026": {
-    "value_bdt": 307970000.0,
-    "count": 30
+    "value_bdt": 309450000.0,
+    "count": 31
    }
   },
   "by_nature": {
    "Goods": 22,
-   "Services": 3,
+   "Services": 4,
    "Works": 1
   },
   "top_vendors": [
@@ -22563,37 +22563,41 @@
   "top_districts": [
    {
     "district": "Dhaka",
-    "count": 33
+    "count": 34
    }
   ],
   "top_phrases": [
-   {
-    "phrase": "Mass Transit Company Limited",
-    "count": 3
-   },
    {
     "phrase": "Dhaka Mass Transit Company",
     "count": 3
    },
    {
-    "phrase": "Annual Maintenance Contract",
+    "phrase": "Mass Transit Company Limited",
     "count": 3
    },
    {
+    "phrase": "Installed Line Depot Electrical",
+    "count": 3
+   },
+   {
+    "phrase": "Line Depot Electrical Department",
+    "count": 3
+   },
+   {
+    "phrase": "Annual Maintenance Contract",
+    "count": 4
+   },
+   {
     "phrase": "Electrical Department",
-    "count": 10
+    "count": 11
    },
    {
     "phrase": "Related Services",
     "count": 4
    },
    {
-    "phrase": "Fire Protection",
-    "count": 3
-   },
-   {
     "phrase": "Installed Line",
-    "count": 3
+    "count": 4
    }
   ],
   "top_contracts": [
@@ -23065,11 +23069,11 @@
     "count": 6
    },
    {
-    "phrase": "Monitoring and Data Administration",
+    "phrase": "Months the Operation Division",
     "count": 6
    },
    {
-    "phrase": "Months the Operation Division",
+    "phrase": "Monitoring and Data Administration",
     "count": 6
    },
    {
@@ -23276,10 +23280,6 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Ferryghat Paira River Project",
-    "count": 5
-   },
-   {
     "phrase": "Road Pairakunju Ferryghat Paira",
     "count": 5
    },
@@ -23289,6 +23289,10 @@
    },
    {
     "phrase": "Pairakunju Ferryghat Paira River",
+    "count": 5
+   },
+   {
+    "phrase": "Ferryghat Paira River Project",
     "count": 5
    },
    {
@@ -23865,10 +23869,6 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Mymensingh Division Bangladesh Project",
-    "count": 5
-   },
-   {
     "phrase": "Resilient Bridges Mymensingh Division",
     "count": 5
    },
@@ -23877,11 +23877,15 @@
     "count": 5
    },
    {
+    "phrase": "Bridges Mymensingh Division Bangladesh",
+    "count": 5
+   },
+   {
     "phrase": "Five Climate Resilient Bridges",
     "count": 5
    },
    {
-    "phrase": "Bridges Mymensingh Division Bangladesh",
+    "phrase": "Mymensingh Division Bangladesh Project",
     "count": 5
    }
   ],
@@ -23963,6 +23967,40 @@
     "value_bdt": 210000.0,
     "contract_signing_date": "2026-12-22",
     "description": "Supply and Delivery of Laptops for DMTCL"
+   }
+  ]
+ },
+ "10424": {
+  "value_bdt": 4790000.0,
+  "count": 1,
+  "by_year": {
+   "2026": {
+    "value_bdt": 4790000.0,
+    "count": 1
+   }
+  },
+  "by_nature": {},
+  "top_vendors": [
+   {
+    "company": "Memory Trade International",
+    "value_bdt": 4790000.0,
+    "count": 1
+   }
+  ],
+  "top_districts": [
+   {
+    "district": "Dhaka",
+    "count": 1
+   }
+  ],
+  "top_phrases": [],
+  "top_contracts": [
+   {
+    "package_ref": "02",
+    "awarded_to": "Memory Trade International",
+    "value_bdt": 4790000.0,
+    "contract_signing_date": "2026-12-30",
+    "description": "Procurement of POS Machine for E-ticketing system"
    }
   ]
  }
