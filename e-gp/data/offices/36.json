@@ -602,11 +602,11 @@
   ],
   "top_phrases": [
    {
-    "phrase": "Office Khulna",
+    "phrase": "Divisional Social",
     "count": 3
    },
    {
-    "phrase": "Divisional Social",
+    "phrase": "Office Khulna",
     "count": 3
    }
   ],
@@ -764,6 +764,18 @@
   ],
   "top_phrases": [
    {
+    "phrase": "Quilts Katha Prayer Mats",
+    "count": 4
+   },
+   {
+    "phrase": "Window Curtains for Residents",
+    "count": 4
+   },
+   {
+    "phrase": "Pillows Covers Mosquito Nets",
+    "count": 4
+   },
+   {
     "phrase": "Nets Thin Quilts Katha",
     "count": 4
    },
@@ -772,27 +784,15 @@
     "count": 4
    },
    {
-    "phrase": "Window Curtains for Residents",
-    "count": 4
-   },
-   {
-    "phrase": "Curtains for Residents Living",
-    "count": 4
-   },
-   {
     "phrase": "Mattresses Blankets Bed Sheets",
     "count": 4
    },
    {
-    "phrase": "Sheets Pillows Covers Mosquito",
-    "count": 4
-   },
-   {
-    "phrase": "Quilts Katha Prayer Mats",
-    "count": 4
-   },
-   {
     "phrase": "Blankets Bed Sheets Pillows",
+    "count": 4
+   },
+   {
+    "phrase": "Sheets Pillows Covers Mosquito",
     "count": 4
    }
   ],
@@ -1117,12 +1117,12 @@
   ]
  },
  "10391": {
-  "value_bdt": 160000.0,
-  "count": 1,
+  "value_bdt": 220000.0,
+  "count": 2,
   "by_year": {
    "2026": {
-    "value_bdt": 160000.0,
-    "count": 1
+    "value_bdt": 220000.0,
+    "count": 2
    }
   },
   "by_nature": {},
@@ -1131,12 +1131,17 @@
     "company": "Hatil Complex Ltd",
     "value_bdt": 160000.0,
     "count": 1
+   },
+   {
+    "company": "ARIANA SYSTEMS",
+    "value_bdt": 60000.0,
+    "count": 1
    }
   ],
   "top_districts": [
    {
     "district": "Khulna",
-    "count": 1
+    "count": 2
    }
   ],
   "top_phrases": [],
@@ -1147,6 +1152,13 @@
     "value_bdt": 160000.0,
     "contract_signing_date": "2026-12-27",
     "description": "Procurement of furniture for UCD office-1 khulna."
+   },
+   {
+    "package_ref": "41.01.4785.041.000.25.0002.26-454",
+    "awarded_to": "ARIANA SYSTEMS",
+    "value_bdt": 60000.0,
+    "contract_signing_date": "2026-12-31",
+    "description": "Procurement of Sound system(Goods) for Urban Social Services Office-1 Khulna."
    }
   ]
  },

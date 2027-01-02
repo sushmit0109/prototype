@@ -2,11 +2,11 @@
  "meta": {
   "plan_line_items": 750512,
   "plan_packages_with_estimate": 747363,
-  "contracts_scanned": 883076,
-  "matched_pairs": 120128,
+  "contracts_scanned": 883204,
+  "matched_pairs": 120131,
   "match_rate_of_plan": 0.1607,
-  "generic_refs_excluded": 4077,
-  "pairs_excluded_generic": 2567,
+  "generic_refs_excluded": 4078,
+  "pairs_excluded_generic": 2574,
   "pairs_excluded_sanity": 292
  },
  "award_vs_estimate": {
@@ -19,8 +19,8 @@
   "buckets": {
    "<70%": 2755,
    "70-85%": 7588,
-   "85-95%": 64373,
-   "95-100%": 36910,
+   "85-95%": 64375,
+   "95-100%": 36911,
    "100-115%": 7564,
    ">115%": 938
   },
@@ -53,16 +53,16 @@
    "0.85": 1705,
    "0.86": 1096,
    "0.87": 1672,
-   "0.88": 2343,
+   "0.88": 2344,
    "0.89": 3728,
    "0.90": 23925,
    "0.91": 2273,
    "0.92": 1599,
-   "0.93": 8990,
+   "0.93": 8991,
    "0.94": 9207,
    "0.95": 23257,
    "0.96": 4398,
-   "0.97": 2164,
+   "0.97": 2165,
    "0.98": 2318,
    "0.99": 3955,
    "1.00": 13432,
@@ -123,11 +123,11 @@
   }
  },
  "method_change": {
-  "unchanged": 119900,
+  "unchanged": 119903,
   "less_open_than_planned": 85,
   "more_open_than_planned": 143,
   "top_transitions": {
-   "OTM->OTM": 61102,
+   "OTM->OTM": 61105,
    "LTM->LTM": 55376,
    "RFQU->RFQU": 2083,
    "OSTETM->OSTETM": 934,
@@ -608,7 +608,7 @@
    },
    {
     "ministry": "Ministry of Road Transport and Bridges",
-    "matched_pairs": 27320,
+    "matched_pairs": 27322,
     "median_ratio": 0.9,
     "iqr": 0.0281,
     "share_above_115": 0.0052,
@@ -616,11 +616,11 @@
    },
    {
     "ministry": "Ministry of Shipping",
-    "matched_pairs": 1172,
-    "median_ratio": 0.9867,
+    "matched_pairs": 1173,
+    "median_ratio": 0.9866,
     "iqr": 0.0635,
     "share_above_115": 0.0051,
-    "share_at_10pct_below": 0.0265
+    "share_at_10pct_below": 0.0264
    },
    {
     "ministry": "Ministry of Water Resources",
@@ -738,7 +738,7 @@
    },
    {
     "year": "2026",
-    "matched_pairs": 11781,
+    "matched_pairs": 11784,
     "median_ratio": 0.9429,
     "iqr": 0.0522,
     "share_above_115": 0.0017,
@@ -764,11 +764,11 @@
    },
    {
     "era": "Elected Government (2026–)",
-    "matched_pairs": 9363,
+    "matched_pairs": 9366,
     "median_ratio": 0.9444,
     "iqr": 0.055,
     "share_above_115": 0.0017,
-    "share_at_10pct_below": 0.0544
+    "share_at_10pct_below": 0.0543
    }
   ],
   "min_pairs_for_ministry": 30
